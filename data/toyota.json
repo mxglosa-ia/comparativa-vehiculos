@@ -69,7 +69,23 @@
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -126,7 +142,23 @@
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual",
               "Vestiduras de tela/piel sintética"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -183,7 +215,24 @@
               "Aire acondicionado manual",
               "Vestiduras de tela/piel sintética",
               "Faros de niebla LED"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         }
@@ -249,7 +298,29 @@
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual con filtro",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -303,7 +374,29 @@
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual con filtro",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -360,7 +453,29 @@
               "Sistema de audio AM/FM con reproductor para MP3/WMA/AAC, USB, pantalla táctil de 8\"",
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual con filtro"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -417,7 +532,29 @@
               "Sistema de audio AM/FM con reproductor para MP3/WMA/AAC, USB, pantalla táctil de 8\"",
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual con filtro"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -476,7 +613,28 @@
               "Aire acondicionado automático con filtro y salidas de aire traseras",
               "Vestiduras de tela y piel sintética",
               "Faros con encendido/apagado automático"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         }
@@ -545,7 +703,29 @@
               "Sistema de audio AM/FM con pantalla táctil de 8\", reproductor para MP3/WMA/AAC, USB y 6 bocinas",
               "Aire acondicionado manual",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Torque: la ficha técnica 2027 publica 147 lb-pie; la página del modelo dice 148 lb-pie. La página publica además «capacidad de carga 470 kg» sin indicar versión (no se registra por versión)."
         },
@@ -602,7 +782,29 @@
               "Sistema de audio AM/FM con pantalla táctil de 8\", reproductor para MP3/WMA/AAC, USB y 6 bocinas",
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado manual"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Torque: la ficha técnica 2027 publica 147 lb-pie; la página del modelo dice 148 lb-pie. La página publica además «capacidad de carga 470 kg» sin indicar versión (no se registra por versión)."
         },
@@ -662,7 +864,30 @@
               "Aire acondicionado automático",
               "Vestiduras de piel sintética",
               "Acceso Smart Key para puertas delanteras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Torque: la ficha técnica 2027 publica 147 lb-pie; la página del modelo dice 148 lb-pie. La página publica además «capacidad de carga 470 kg» sin indicar versión (no se registra por versión)."
         },
@@ -722,7 +947,30 @@
               "Parrilla frontal negro brillante tipo panal",
               "Luces diurnas (DRL) con tira LED en faros y facia",
               "Alerón"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Torque: la ficha técnica 2027 publica 147 lb-pie; la página del modelo dice 148 lb-pie. La página publica además «capacidad de carga 470 kg» sin indicar versión (no se registra por versión)."
         }
@@ -794,7 +1042,31 @@
               "Aire acondicionado automático de 1 zona con filtro y salidas de aire traseras",
               "Vestiduras de tela",
               "Sistema de llave inteligente (Smart Key) con encendido de botón"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 90 HP @ 5,500 rpm y 89 lb-pie @ 4,800 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». La ficha técnica nombra la versión «S HEV»; la página la lista como «Yaris Sedán HEV»."
         }
@@ -864,7 +1136,32 @@
               "Vestiduras de tela",
               "Acceso Smart Key para puertas delanteras",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 97 HP @ 5,200 rpm y 105 lb-pie @ 3,600 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 93 HP y 120 lb-pie. Batería híbrida de Ion Litio, 207.2 V y 4.08 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
         },
@@ -924,7 +1221,33 @@
               "Aire acondicionado automático con filtro",
               "Vestiduras de piel sintética",
               "Acceso Smart Key para puertas delanteras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 97 HP @ 5,200 rpm y 105 lb-pie @ 3,600 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 93 HP y 120 lb-pie. Batería híbrida de Ion Litio, 207.2 V y 4.08 Ah (la ficha no publica kWh)."
         }
@@ -995,7 +1318,35 @@
               "Pantalla 8” con AA y ACP inalámbricos",
               "Sistema de audio AM/FM con pantalla táctil de 8\", reproductor para MP3/WMA/AAC, USB y 6 bocinas",
               "Sistema Android Auto y Apple CarPlay inalámbricos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 97 HP @ 5,200 rpm y 105 lb-pie @ 3,600 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 94 HP y 136 lb-pie. Batería híbrida de Ion Litio, 207.2 V y 4.08 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
         },
@@ -1055,7 +1406,35 @@
               "Aire acondicionado automático con S-FLOW y salidas de aire traseras en piso",
               "Acceso Smart Key para puertas delanteras y cajuela",
               "Faros LED con encendido y apagado automático"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 97 HP @ 5,200 rpm y 105 lb-pie @ 3,600 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 94 HP y 136 lb-pie. Batería híbrida de Ion Litio, 207.2 V y 4.08 Ah (la ficha no publica kWh)."
         }
@@ -1127,7 +1506,34 @@
               "Acceso Smart Key para puertas delanteras y cajuela",
               "Cargador inalámbrico para celular Qi",
               "Faros y luces delanteras LED con encendido/apagado automático"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP @ 6,000 rpm y 163 lb-pie @ 3,600-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 251.6 V y 4.0 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
         },
@@ -1187,7 +1593,34 @@
               "Diseño deportivo",
               "Sistema de audio AM/FM con pantalla táctil de 12.3\", reproductor para MP3/WMA/AAC y 6 bocinas",
               "Aire acondicionado automático de dos zonas con sistema S-Flow"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP @ 6,000 rpm y 163 lb-pie @ 3,600-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 251.6 V y 4.0 Ah (la ficha no publica kWh)."
         },
@@ -1247,7 +1680,34 @@
               "Aire acondicionado automático de dos zonas con sistema S-Flow",
               "Vestiduras de piel",
               "Quemacocos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP @ 6,000 rpm y 163 lb-pie @ 3,600-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 251.6 V y 4.0 Ah (la ficha no publica kWh)."
         },
@@ -1307,7 +1767,34 @@
               "Volante con ajuste de altura",
               "Sistema de audio JBL",
               "Techo panorámico"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP @ 6,000 rpm y 163 lb-pie @ 3,600-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 251.6 V y 4.0 Ah (la ficha no publica kWh)."
         }
@@ -1372,7 +1859,22 @@
               "Sistema Android Auto y Apple CarPlay",
               "Sistema de audio AM/FM con pantalla táctil de 8\", USB, conectividad Bluetooth y 4 bocinas",
               "Aire acondicionado manual con filtro y salidas traseras"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Cajuela: 498 L con la 3ra. fila abatida según la ficha técnica; la página del modelo indica 487 para el mismo concepto."
         },
@@ -1426,7 +1928,23 @@
               "Sistema Android Auto y Apple CarPlay",
               "Sistema de audio AM/FM con pantalla táctil de 8\", USB, conectividad Bluetooth y 4 bocinas",
               "Aire acondicionado manual con filtro y salidas traseras"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Cajuela: 498 L con la 3ra. fila abatida según la ficha técnica; la página del modelo indica 487 para el mismo concepto."
         }
@@ -1495,7 +2013,25 @@
               "Sistema de audio AM/FM, USB, pantalla táctil de 8\", conectividad Bluetooth y 6 bocinas",
               "Aire acondicionado automático",
               "Vestiduras de tela con detalles en piel"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha técnica no publica el tipo de suspensión trasera ni el peso."
         },
@@ -1553,7 +2089,25 @@
               "Aire acondicionado automático",
               "Vestiduras de tela con detalles en piel",
               "Faros de niebla de halógeno"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha técnica no publica el tipo de suspensión trasera ni el peso."
         },
@@ -1611,7 +2165,25 @@
               "Vestiduras de tela con detalles en piel",
               "Faros de niebla de halógeno",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha técnica no publica el tipo de suspensión trasera ni el peso."
         }
@@ -1682,7 +2254,39 @@
               "Sistema de audio AM/FM con pantalla táctil de 8\", USB, conectividad Bluetooth, sistema Android Auto",
               "Aire acondicionado automático con salidas traseras y filtro",
               "Vestiduras en tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -1742,7 +2346,40 @@
               "Aire acondicionado automático con salidas traseras y filtro",
               "Quemacocos",
               "Acceso Smart Key"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         }
@@ -1813,7 +2450,34 @@
               "Sistema de audio AM/FM con pantalla táctil de 10.5\", USB, conectividad Bluetooth, 6 bocinas",
               "Aire acondicionado automático con filtro y salidas de aire traseras",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Diferencia entre documentos: el manual del propietario Corolla Cross HV 2026 (OM0A109S, sección 8-1) indica longitud total de 4,480 mm; la ficha técnica publica 4,490 mm (se conserva el valor de la ficha)."
         },
@@ -1872,7 +2536,35 @@
               "Quemacocos",
               "Sistema de audio AM/FM con pantalla táctil de 10.5\", USB, conectividad Bluetooth, 6 bocinas",
               "Aire acondicionado automático con filtro y salidas de aire traseras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh). Diferencia entre documentos: el manual del propietario Corolla Cross HV 2026 (OM0A109S, sección 8-1) indica longitud total de 4,480 mm; la ficha técnica publica 4,490 mm (se conserva el valor de la ficha)."
         }
@@ -1944,7 +2636,42 @@
               "Sistema de audio AM/FM, pantalla táctil de 10.5\", USB y 6 bocinas",
               "Sistema Android Auto y Apple CarPlay inalámbricos",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -2011,7 +2738,42 @@
               "Faros de niebla LED",
               "Cargador inalámbrico Qi",
               "4 Puertos USB tipo C"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -2079,7 +2841,41 @@
               "Tirón de arrastre (Tow Hitch)",
               "Tapetes de uso rudo",
               "Conector de 120v /1,500w"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -2146,7 +2942,42 @@
               "Techo panorámico",
               "Doble cargador inalámbrico",
               "Logo frontal iluminado"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -2225,7 +3056,36 @@
               "Acceso Smart Key",
               "Cargador inalámbrico Qi",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 186 HP @ 6,000 rpm y 173 lb-pie @ 4,400 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 180 HP y 199 lb-pie. Batería híbrida de Níquel-Hidruro Metálico (Ni-MH), 288 V y 6.5 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
         },
@@ -2285,7 +3145,37 @@
               "Aire acondicionado automático de tres zonas con filtro, S-Flow y controles independientes en sección trasera",
               "Acceso Smart Key",
               "Cargador inalámbrico Qi"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 186 HP @ 6,000 rpm y 173 lb-pie @ 4,400 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 180 HP y 199 lb-pie. Batería híbrida de Níquel-Hidruro Metálico (Ni-MH), 288 V y 6.5 Ah (la ficha no publica kWh)."
         }
@@ -2357,7 +3247,41 @@
               "Sistema Android Auto y Apple CarPlay inalámbricos",
               "Aire acondicionado automático de dos zonas, filtro, S-Flow y salidas de aire traseras",
               "Vestiduras de piel sintética con suede en color negro con costuras azules"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -2434,7 +3358,29 @@
               "Aire acondicionado automático de tres zonas con filtro, S-Flow y controles independientes en sección trasera",
               "Techo panorámico",
               "Acceso Smart Key"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true
+            }
           },
           "notas": "El sitio no enlaza ficha técnica en PDF para este modelo: solo se registran los datos de la página (motor, potencia, torque, transmisión, remolque y equipamiento); el resto queda en null. Año modelo 2027 tomado de los recursos oficiales de la página (videos «GrandHighlander2027_…»); la página no lo indica en texto. Potencia: «potencia híbrida» total de 245 HP. Torque: 177 lb-pie del motor de gasolina. Remolque: «hasta 1,587 kg» a nivel modelo. El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Tracción no publicada para esta versión (la página solo indica AWD en la versión Limited)."
         },
@@ -2482,7 +3428,16 @@
               "Asientos de Segunda fila tipo capitán calefactables",
               "Gancho de arrastre con capacidad de 1,587kg",
               "11 bocinas con JBL"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true
+            }
           },
           "notas": "El sitio no enlaza ficha técnica en PDF para este modelo: solo se registran los datos de la página (motor, potencia, torque, transmisión, remolque y equipamiento); el resto queda en null. Año modelo 2027 tomado de los recursos oficiales de la página (videos «GrandHighlander2027_…»); la página no lo indica en texto. Potencia: «potencia híbrida» total de 245 HP. Torque: 177 lb-pie del motor de gasolina. Remolque: «hasta 1,587 kg» a nivel modelo. La página solo publica el equipamiento destacado de esta versión (las listas de exterior, interior y seguridad aparecen incompletas)."
         }
@@ -2551,7 +3506,39 @@
               "Vestiduras de tela",
               "Acceso Smart Key",
               "Faros LED con encendido/apagado automático y luces diurnas (DRL)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": true,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido (244 HP). Torque: 175 lb-pie @ 4,400 rpm del motor de gasolina (la ficha no publica la potencia del motor de gasolina ni el torque combinado). Motor eléctrico: 180 HP. Batería híbrida de Níquel-Hidruro Metálico (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
         },
@@ -2611,7 +3598,39 @@
               "Aire acondicionado automático de 4 zonas con salidas de aire traseras",
               "Vestiduras de tela",
               "Acceso Smart Key"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": true,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido (244 HP). Torque: 175 lb-pie @ 4,400 rpm del motor de gasolina (la ficha no publica la potencia del motor de gasolina ni el torque combinado). Motor eléctrico: 180 HP. Batería híbrida de Níquel-Hidruro Metálico (la ficha no publica kWh)."
         },
@@ -2671,7 +3690,40 @@
               "Sistema Android Auto y Apple CarPlay",
               "Aire acondicionado automático de 4 zonas con salidas de aire traseras",
               "Acceso Smart Key"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido (244 HP). Torque: 175 lb-pie @ 4,400 rpm del motor de gasolina (la ficha no publica la potencia del motor de gasolina ni el torque combinado). Motor eléctrico: 180 HP. Batería híbrida de Níquel-Hidruro Metálico (la ficha no publica kWh)."
         },
@@ -2731,7 +3783,40 @@
               "Aire acondicionado automático de 4 zonas con salidas de aire traseras",
               "Vestiduras de piel genuina",
               "Quemacocos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido (244 HP). Torque: 175 lb-pie @ 4,400 rpm del motor de gasolina (la ficha no publica la potencia del motor de gasolina ni el torque combinado). Motor eléctrico: 180 HP. Batería híbrida de Níquel-Hidruro Metálico (la ficha no publica kWh)."
         }
@@ -2801,7 +3886,37 @@
               "Vestiduras de piel",
               "Cargador inalámbrico Qi",
               "Faros con encendido y apagado automático"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2873,7 +3988,37 @@
               "Sistema de audio JBL con radio AM/FM, pantalla táctil de 14”, USB, 12 bocinas + subwoofer + bocina portátil",
               "Sistema Android Auto y Apple CarPlay inalámbricos",
               "Aire acondicionado automático de 2 zonas, con salidas de aire traseras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2957,7 +4102,42 @@
               "Acceso Smart Key para puertas delanteras y cajuela",
               "Faros con encendido/apagado automático",
               "Sistema de audio con radio AM/FM, entrada USB y 8 bocinas"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_carga_kg": {
@@ -3024,7 +4204,42 @@
               "Acceso Smart Key para puertas delanteras y cajuela",
               "Faros con ajuste de altura automático",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "capacidad_carga_kg": {
@@ -3096,7 +4311,22 @@
               "Sistema Android Auto, Apple CarPlay, Bluetooth y Dispositivo Inteligente Vinculable (SDL)",
               "Aire acondicionado manual",
               "Vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Capacidad de carga: 810 kg publicada en los destacados de esta versión en la página (la ficha no la detalla). Diferencia entre documentos: el manual del propietario 2027 indica distancia entre ejes de 3,090 mm; la ficha técnica publica 3,085 mm (se conserva el valor de la ficha). Arrastre sin asignar: el manual publica 2500 kg con freno solo para modelos que no son 2WD y no recomienda remolcar con modelos 2WD."
         },
@@ -3151,7 +4381,22 @@
               "Con Android Auto, Apple Carplay",
               "Cruise Control",
               "Sistema Android Auto, Apple CarPlay, Bluetooth y Dispositivo Inteligente Vinculable (SDL)"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Diferencia entre documentos: el manual del propietario 2027 indica distancia entre ejes de 3,090 mm; la ficha técnica publica 3,085 mm (se conserva el valor de la ficha). Arrastre sin asignar: el manual publica 2500 kg con freno solo para modelos que no son 2WD y no recomienda remolcar con modelos 2WD."
         },
@@ -3205,7 +4450,22 @@
               "Aire acondicionado manual",
               "Vestiduras de tela",
               "Sistema de audio AM/FM, con reproductor MP3, WMA, AAC, USB, pantalla de 8\" con 4 bocinas"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "capacidad_arrastre_kg": {
@@ -3267,7 +4527,23 @@
               "Aire acondicionado automático",
               "Vestiduras de piel",
               "Cargador inalámbrico Qi"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Versión diésel con hibridación ligera (MHEV según el sitio); se clasifica como Diésel porque el esquema no contempla híbrido ligero. Tracción: la ficha publica «4WD part time»; se registra como 4x4. Arrastre sin asignar: el manual del propietario 2027 publicado en el sitio solo describe transmisión manual, por lo que no se toma como documento de esta versión."
         }
@@ -3333,7 +4609,23 @@
               "Aire acondicionado manual de una zona",
               "Vestiduras de tela",
               "Faros de halógeno con encendido/apagado automático"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Volumen del área de carga según ficha: 9.3 m³."
         },
@@ -3386,7 +4678,22 @@
               "Aire acondicionado manual de una zona",
               "Vestiduras de tela",
               "Faros de halógeno con encendido/apagado automático"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Motorización: la ficha asigna a Panel el motor 2.8 L (174 HP @ 3,400 rpm, 331 lb-pie @ 1,600-2,400 rpm) sin escribir «diésel»; la página del modelo publica un rendimiento «MT (Diesel)», por lo que se registra como Diésel. Volumen del área de carga según ficha: 9.3 m³."
         },
@@ -3441,7 +4748,22 @@
               "Sistema de audio AM/FM con pantalla táctil de 8\" y reproductor MP3/WMA/AAC/CD, entrada AUX, USB y 6 bocinas",
               "Sistema de conectividad Bluetooth, Android Auto y Apple CarPlay inalámbricos",
               "Aire acondicionado manual de dos zonas con controles independientes para la sección trasera"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "faros_niebla": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         }
@@ -3510,7 +4832,38 @@
               "Vestiduras de tela",
               "Acceso Smart Key en puerta de conductor",
               "Faros y luces delanteras LED"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -3568,7 +4921,38 @@
               "Aire acondicionado manual con salidas de aire traseras",
               "Vestiduras de tela",
               "Acceso Smart Key en puerta de conductor"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «4WD part time con caja de transferencia reductora»; se registra como 4x4."
         },
@@ -3627,7 +5011,39 @@
               "Vestiduras de tela",
               "Acceso Smart Key en puertas delanteras",
               "Faros de niebla LED"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -3686,7 +5102,39 @@
               "Sistema Android Auto y Apple CarPlay inalámbricos",
               "Vestiduras de tela",
               "Acceso Smart Key en puertas delanteras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «4WD part time con caja de transferencia reductora»; se registra como 4x4."
         },
@@ -3745,7 +5193,39 @@
               "8 bocinas + bocina portátil (JBL Flex) y cargador inalámbrico",
               "Sistema de audio AM/FM con pantalla táctil de 14”, reproductor para MP3/WMA/AAC, USB, 8 bocinas",
               "Sistema Android Auto y Apple CarPlay inalámbricos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «4WD part time con caja de transferencia reductora»; se registra como 4x4. Rendimiento: la página publica un solo valor para «AT (TRD 4WD)» sin distinguir TRD Sport 4x4 de TRD Off Road; se asigna a ambas."
         }
@@ -3817,7 +5297,40 @@
               "Aire acondicionado automático de 2 zonas, con salidas de aire traseras",
               "Quemacocos y rieles de techo",
               "Acceso Smart Key en puertas delanteras y cajuela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha técnica 2026 nombra esta versión «TRD SPORT 4X4 HEV». Potencia y torque: totales del sistema híbrido (326 HP y 465 lb-pie); motor de gasolina 278 HP y 317 lb-pie; motor eléctrico 48 HP y 184 lb-pie. Batería híbrida NiMH de 288 V (la ficha no publica kWh). Tracción: la ficha publica «4W part time con caja de transferencia reductora»; se registra como 4x4. Pasajeros: derivado de la «configuración de asientos 2/3» (la ficha no publica peso vehicular; peso bruto vehicular 3,055 kg)."
         },
@@ -3875,7 +5388,36 @@
               "Sistema Android Auto y Apple CarPlay inalámbricos",
               "Aire acondicionado automático de 2 zonas, con salidas de aire traseras",
               "Vestiduras de piel sintética"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "faros_niebla": true
+            }
           },
           "notas": "La ficha técnica 2026 enlazada por el sitio solo cubre la versión TRD Sport 4x4 HEV; para TRD PRO solo se registran los datos a nivel modelo de la página (motor 2.4 L, potencia total del sistema híbrido 326 HP, tracción 4WD part time) y su equipamiento. El resto queda en null."
         }
@@ -3945,7 +5487,30 @@
               "Vestiduras de piel sintética con insertos en tela sport, acentos y costuras rojas",
               "Sistema de Llave Inteligente (Smart Key) para puertas delanteras y cajuela",
               "Faros con encendido / apagado automático"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «4WD full time»; se registra como 4x4. La página y la portada de la ficha 2027 nombran la versión «Aero Performance Package»; la tabla de especificaciones de la misma ficha la rotula «Circuit Package». Arrastre: el manual del propietario publica «Capacidad de remolque: 0 kg» (Toyota no recomienda arrastrar remolque)."
         }
@@ -4015,7 +5580,35 @@
               "Asiento de piel en color negro con insertos en tela sport",
               "Sistema de llave inteligente (Smart Key) para puertas delanteras",
               "Cargador inalámbrico Qi"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «AWD System (GR-FOUR)»; se registra como AWD. Arrastre: el manual del propietario 2026 publica «Capacidad de arrastre: 0 kg» (Toyota no recomienda arrastrar remolque)."
         }
@@ -4087,7 +5680,33 @@
               "Cargador inalámbrico para celular Qi",
               "Faros Full LED con encendido y apagado automático",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio marca esta versión como «AGOTADO» y no publica precio; el modelo ya no aparece en el menú principal de vehículos (sí en el pie de página y con página propia). Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         },
@@ -4147,7 +5766,33 @@
               "Cargador inalámbrico para celular Qi",
               "Faros Full LED con encendido y apagado automático",
               "Botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio marca esta versión como «AGOTADO» y no publica precio; el modelo ya no aparece en el menú principal de vehículos (sí en el pie de página y con página propia). Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado."
         }

@@ -1,0 +1,60 @@
+{
+  "_nota": "Lista fija de equipamiento comparable: los mismos renglones para todas las marcas. Cada versión guarda en specs.equipo true (de serie), false (la ficha oficial dice que no lo trae) o lo omite (la marca no lo publica). Ver data/ESQUEMA.md.",
+  "grupos": [
+    {
+      "titulo": "Seguridad y asistencias",
+      "items": [
+        { "clave": "frenado_autonomo", "etiqueta": "Frenado autónomo de emergencia", "criterio": "El vehículo frena solo ante un posible choque (AEB, frenado pre-colisión). Una alerta de colisión sin frenado no cuenta." },
+        { "clave": "crucero_adaptativo", "etiqueta": "Control de crucero adaptativo", "criterio": "Mantiene la distancia con el vehículo de adelante (ACC, crucero dinámico por radar). El control de crucero convencional no cuenta." },
+        { "clave": "mantenimiento_carril", "etiqueta": "Asistente de mantenimiento de carril", "criterio": "Corrige el volante para mantener o centrar el carril (LKA, LTA, LKAS). La sola alerta de salida de carril (LDW) no cuenta." },
+        { "clave": "punto_ciego", "etiqueta": "Monitor de punto ciego", "criterio": "Detección de vehículos en el punto ciego (BSM, BSD, BLIS). Una cámara lateral tipo LaneWatch no cuenta." },
+        { "clave": "trafico_cruzado", "etiqueta": "Alerta de tráfico cruzado trasero", "criterio": "Avisa de vehículos que cruzan al salir en reversa (RCTA)." },
+        { "clave": "luces_altas_auto", "etiqueta": "Luces altas automáticas", "criterio": "Cambio automático entre luces altas y bajas (AHB, IHBC, luces altas inteligentes). El encendido automático de faros no cuenta." },
+        { "clave": "camara_reversa", "etiqueta": "Cámara de reversa", "criterio": "Cámara trasera. Si la versión trae cámara de 360°, también cuenta." },
+        { "clave": "camara_360", "etiqueta": "Cámara de 360°", "criterio": "Vista panorámica o periférica alrededor del vehículo (360°, 540°, vista de pájaro)." },
+        { "clave": "sensores_traseros", "etiqueta": "Sensores de estacionamiento traseros", "criterio": "Sensores de proximidad o sonar en la parte trasera." },
+        { "clave": "sensores_delanteros", "etiqueta": "Sensores de estacionamiento delanteros", "criterio": "Sensores de proximidad o sonar en la parte delantera." },
+        { "clave": "control_estabilidad", "etiqueta": "Control electrónico de estabilidad", "criterio": "ESC, ESP, VSC, VSA, VDC, StabiliTrak o equivalente." },
+        { "clave": "asistente_pendiente", "etiqueta": "Asistente de arranque en pendiente", "criterio": "HSA, HAC, HHC o equivalente." },
+        { "clave": "tpms", "etiqueta": "Monitor de presión de llantas", "criterio": "TPMS, directo o indirecto." },
+        { "clave": "isofix", "etiqueta": "Anclajes ISOFIX / LATCH", "criterio": "Anclajes para sillas infantiles ISOFIX o LATCH." },
+        { "clave": "freno_mano_electrico", "etiqueta": "Freno de estacionamiento eléctrico", "criterio": "Freno de mano electrónico (EPB)." }
+      ]
+    },
+    {
+      "titulo": "Confort",
+      "items": [
+        { "clave": "llave_inteligente", "etiqueta": "Acceso sin llave", "criterio": "Apertura de puertas con llave presencial o inteligente (smart key, keyless entry por proximidad). El control remoto con botones no cuenta." },
+        { "clave": "boton_encendido", "etiqueta": "Encendido por botón", "criterio": "Botón de arranque (push start)." },
+        { "clave": "clima_automatico", "etiqueta": "Aire acondicionado automático", "criterio": "Climatizador automático de una o más zonas. El aire acondicionado manual no cuenta." },
+        { "clave": "clima_bizona", "etiqueta": "Climatizador de dos o más zonas", "criterio": "Control de temperatura independiente para al menos dos zonas." },
+        { "clave": "salidas_aire_traseras", "etiqueta": "Salidas de aire para la segunda fila", "criterio": "Ventilas o salidas de aire acondicionado para los pasajeros traseros." },
+        { "clave": "vestiduras_piel", "etiqueta": "Vestiduras de piel o piel sintética", "criterio": "Asientos en piel, piel sintética, ecopiel o similar. La tela no cuenta; la combinación tela y piel sintética sí." },
+        { "clave": "asiento_electrico", "etiqueta": "Asiento del conductor eléctrico", "criterio": "Ajuste eléctrico del asiento del conductor." },
+        { "clave": "asientos_calefactables", "etiqueta": "Asientos delanteros con calefacción", "criterio": "Calefacción en los asientos delanteros." },
+        { "clave": "asientos_ventilados", "etiqueta": "Asientos delanteros ventilados", "criterio": "Ventilación o enfriamiento en los asientos delanteros." },
+        { "clave": "techo", "etiqueta": "Quemacocos o techo panorámico", "criterio": "Quemacocos, techo corredizo o techo panorámico (fijo o corredizo)." },
+        { "clave": "cajuela_electrica", "etiqueta": "Cajuela de apertura eléctrica", "criterio": "Cajuela, portón o tapa trasera con apertura o cierre eléctrico." },
+        { "clave": "sensor_lluvia", "etiqueta": "Limpiaparabrisas con sensor de lluvia", "criterio": "Limpiaparabrisas automáticos con sensor de lluvia. Los intermitentes con velocidad variable no cuentan." }
+      ]
+    },
+    {
+      "titulo": "Tecnología",
+      "items": [
+        { "clave": "carplay", "etiqueta": "Apple CarPlay", "criterio": "Con cable o inalámbrico." },
+        { "clave": "android_auto", "etiqueta": "Android Auto", "criterio": "Con cable o inalámbrico." },
+        { "clave": "cargador_inalambrico", "etiqueta": "Cargador inalámbrico para celular", "criterio": "Cargador por inducción." },
+        { "clave": "tablero_digital", "etiqueta": "Tablero de instrumentos digital", "criterio": "Cuadro de instrumentos formado por una pantalla de 7 pulgadas o más. Una pantalla de información pequeña entre relojes analógicos no cuenta." },
+        { "clave": "hud", "etiqueta": "Head-up display", "criterio": "Proyección de información en el parabrisas o en una lámina frente al conductor." }
+      ]
+    },
+    {
+      "titulo": "Exterior",
+      "items": [
+        { "clave": "faros_led", "etiqueta": "Faros principales LED", "criterio": "Faros delanteros de luz baja en LED. Solo luces diurnas LED no cuenta." },
+        { "clave": "faros_niebla", "etiqueta": "Faros de niebla", "criterio": "Faros de niebla delanteros." },
+        { "clave": "rines_aluminio", "etiqueta": "Rines de aluminio", "criterio": "Rines de aluminio o aleación. Los de acero con tapón no cuentan." }
+      ]
+    }
+  ]
+}

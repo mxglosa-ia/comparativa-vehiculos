@@ -74,7 +74,33 @@
               "Cristales eléctricos (un solo toque para conductor)",
               "2 USB tipo C y 1 tomacorriente de 12V",
               "Asientos en tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -143,7 +169,33 @@
               "Cristales eléctricos (un solo toque para conductor)",
               "2 USB tipo C y 1 tomacorriente de 12V",
               "Asientos en tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -212,7 +264,33 @@
               "Cristales eléctricos (un solo toque para conductor)",
               "2 USB tipo C y 1 tomacorriente de 12V",
               "Asientos en tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -281,7 +359,34 @@
               "Control Crucero (CC)",
               "Asiento trasero abatible 60:40",
               "4 USB y 1 tomacorriente de 12V"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -350,7 +455,34 @@
               "Control Crucero (CC)",
               "Asiento trasero abatible 60:40",
               "4 USB y 1 tomacorriente de 12V"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -419,7 +551,34 @@
               "Asientos con piel sintética",
               "Asiento trasero abatible 60:40",
               "Modo de manejo ECO"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -498,7 +657,35 @@
               "Asiento trasero abatible 60:40",
               "Cristales eléctricos frontales con apertura y cierre de un solo toque (conductor), con temporizador",
               "Vestiduras: Negro - Tela color negro"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -564,7 +751,35 @@
               "Asiento trasero abatible 60:40",
               "Cristales eléctricos frontales con apertura y cierre de un solo toque (conductor), con temporizador",
               "Vestiduras: Negro - Tela color negro"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -630,7 +845,35 @@
               "Asiento trasero abatible 60:40 con descansa brazos integrado y porta vasos",
               "Cristales eléctricos frontales con apertura y cierre de un solo toque (conductor), con temporizador",
               "Vestiduras: SR - Tela Edición SR"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -699,7 +942,35 @@
               "Ajuste eléctrico del asiento del conductor: deslizable, reclinable, altura y lumbar",
               "Asiento trasero abatible 60:40 con descansa brazos integrado y porta vasos",
               "Vestiduras: Negro - Piel sintética color negro"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -777,7 +1048,22 @@
               "Espejos exteriores con ajuste eléctrico",
               "Asientos en tela",
               "NissanConnect® Finder (opcional)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -844,7 +1130,22 @@
               "Espejos exteriores con ajuste eléctrico",
               "Asientos en tela",
               "NissanConnect® Finder (opcional)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -925,7 +1226,30 @@
               "Asientos calefactables con piel",
               "Cristales eléctricos con apertura y cierre de un sólo toque y sistema anti-opresión",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -994,7 +1318,30 @@
               "Asientos calefactables con piel",
               "Cristales eléctricos con apertura y cierre de un sólo toque y sistema anti-opresión",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1064,7 +1411,19 @@
               "Faros con Signature Lamps tipo LED",
               "Asiento trasero abatible",
               "Vestiduras: Negro - Tela"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "carplay": false,
+              "android_auto": false,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1124,7 +1483,19 @@
               "Asiento trasero abatible",
               "Cristales eléctricos con apertura y cierre de un solo toque (conductor); con sistema antiopresión",
               "Vestiduras: Negro - Tela"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1203,7 +1574,29 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1270,7 +1663,25 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1337,7 +1748,29 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1404,7 +1837,25 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1470,7 +1921,29 @@
               "Asistente de conductor con display 7\" a color (TFT) con indicador de temperatura exterior",
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1536,7 +2009,29 @@
               "Asistente de conductor con display 7\" a color (TFT) con indicador de temperatura exterior",
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1616,7 +2111,32 @@
               "Controles de audio al volante, manos libres, control crucero",
               "Freno de mano Electrónico (E-PKB) con funcion \"Auto-Hold\"",
               "Vestiduras: Negro - Tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio también agrupa este modelo en «Electrificación». Potencia y torque corresponden al motor eléctrico de tracción (catálogo PDF: 134 hp y 207 lb-pie); el motor a gasolina que actúa como generador entrega 80.46 hp y 75.98 lb-pie. El sitio rotula la capacidad de la batería como «2.06 kW». `ancho_mm` es con espejos (1,960) y `alto_mm` con rieles (1,615): únicas medidas publicadas. e-POWER no se conecta a la red (el motor a gasolina recarga la batería)."
         },
@@ -1677,7 +2197,32 @@
               "Controles de audio al volante, manos libres, control crucero",
               "Freno de mano Electrónico (E-PKB) con funcion \"Auto-Hold\"",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque corresponden al motor eléctrico de tracción (catálogo PDF: 134 hp y 207 lb-pie); el motor a gasolina que actúa como generador entrega 80.46 hp y 75.98 lb-pie. El sitio rotula la capacidad de la batería como «2.06 kW». `ancho_mm` es con espejos (1,960) y `alto_mm` con rieles (1,615): únicas medidas publicadas. e-POWER no se conecta a la red (el motor a gasolina recarga la batería)."
         },
@@ -1739,7 +2284,32 @@
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Freno de mano Electrónico (E-PKB) con funcion \"Auto-Hold\"",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque corresponden al motor eléctrico de tracción (catálogo PDF: 134 hp y 207 lb-pie); el motor a gasolina que actúa como generador entrega 80.46 hp y 75.98 lb-pie. El sitio rotula la capacidad de la batería como «2.06 kW». `ancho_mm` es con espejos (1,960) y `alto_mm` con rieles (1,615): únicas medidas publicadas. e-POWER no se conecta a la red (el motor a gasolina recarga la batería)."
         }
@@ -1812,7 +2382,41 @@
               "Monitor de asistencia al conductor de 12.3\" (TFT)",
               "NissanConnect Services",
               "Freno de mano eléctrico con función de Auto Hold"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1893,7 +2497,33 @@
               "Segunda fila de asientos abatible 60/40",
               "Cristales Eléctricos (4)",
               "Vestiduras: Tela interior Advance"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1962,7 +2592,33 @@
               "NissanConnect® Finder",
               "Segunda fila de asientos abatible 60/40",
               "Vestiduras: Tela interior Exclusive"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2031,7 +2687,33 @@
               "NissanConnect® Finder",
               "Segunda fila de asientos abatible 60/40",
               "Vestiduras: Piel Sintetica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2112,7 +2794,41 @@
               "Freno de estacionamiento electrónico con funcion Auto-hold (e-PKB)",
               "Asiento de segunda fila reclinable y abatible 60/40",
               "Vestiduras: Negro - Asientos con vestiduras de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2181,7 +2897,41 @@
               "Monitor Avanzado de Asistencia para el Conductor completamente digital 7\" (TFT)",
               "NissanConnect Services",
               "Vestiduras: Negro - Asientos con vestiduras de piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2250,7 +3000,41 @@
               "Monitor Avanzado de Asistencia para el Conductor completamente digital 12.3\" (TFT)",
               "NissanConnect Services",
               "Vestiduras: Negro - Asientos con vestiduras de piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2319,7 +3103,41 @@
               "Monitor Avanzado de Asistencia para el Conductor completamente digital 12.3\" (TFT)",
               "NissanConnect Services",
               "Vestiduras: Negro - Asientos con vestiduras de piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2400,7 +3218,41 @@
               "NissanConnect Services",
               "Freno de estacionamiento electrónico con funcion Auto-hold (e-PKB)",
               "Vestiduras: Negro - Asientos con vestiduras de piel e-POWER"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio también agrupa este modelo en «Electrificación». Potencia y torque corresponden a la motorización eléctrica de tracción; el motor a gasolina 1.5 L turbo que actúa como generador entrega 142 hp y 184 lb-pie. `cajuela_l` en null: el sitio solo publica 1,396 L (el catálogo lo refiere a asientos abatidos). Valores originales: 150 kW / 201 hp y 330 Nm / 243 lb-pie."
         },
@@ -2462,7 +3314,41 @@
               "Monitor Avanzado de Asistencia para el Conductor completamente digital (TFT) 12.3\"",
               "NissanConnect Services",
               "Vestiduras: Negro - Asientos con vestiduras de piel e-4ORCE"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque corresponden a la motorización eléctrica de tracción; el motor a gasolina 1.5 L turbo que actúa como generador entrega 142 hp y 184 lb-pie. `cajuela_l` en null: el sitio solo publica 1,396 L (el catálogo lo refiere a asientos abatidos). Valores originales combinados: 156 kW / 210 hp y 525 Nm / 387 lb-pie."
         }
@@ -2536,7 +3422,36 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Negro - Tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2605,7 +3520,37 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2674,7 +3619,37 @@
               "Asistente de conductor con display 12.3\" a color (TFT) con indicador de temperatura exterior",
               "NissanConnect Finder (Opcional)",
               "Vestiduras: Negro - Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -2748,7 +3723,18 @@
               "Monitor avanzado de asistencia monocromático",
               "Vestiduras: Gris - Tela",
               "Diferencial de deslizamiento limitado (LSD)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -2812,7 +3798,18 @@
               "Vestiduras: Gris - Tela",
               "Diferencial de deslizamiento limitado (LSD)",
               "Control de velocidad crucero con limitador de velocidad (ASL)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -2874,7 +3871,18 @@
               "Monitor avanzado de asistencia monocromático",
               "Vestiduras: Gris - Tela",
               "Diferencial de deslizamiento limitado (LSD)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -2955,7 +3963,40 @@
               "Monitor avanzado de asistencia al conductor con display (TFT) 10\"",
               "NissanConnect® Services",
               "Vestiduras: Piel Sintética"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio también agrupa este modelo en «Electrificación». Potencia y torque totales del sistema: 350 hp y 660 Nm (convertido a 487 lb-pie); motor a gasolina 141 hp / 220 Nm y motor eléctrico 209–210 hp / 350 Nm. Autonomía eléctrica 75 km: el catálogo PDF la rotula NEDC y la tabla del sitio la repite como «AER WLTP». Autonomía total publicada: 966 km (catálogo y página; la tabla del sitio dice 996). Rendimientos del catálogo PDF; la tabla del sitio da 14.28 ciudad / 13.15 carretera / 13.69 combinado. Batería: 20.24 kWh en la tabla del sitio («20 kWh» en el catálogo), garantía de batería publicada: 8 años o 160,000 km (SOH ≥ 70%). Carga: solo corriente alterna, 6.6 kW, puerto Tipo 2; el sitio no publica carga rápida en CD. Tracción publicada como «4WD con bloqueo de diferencial». Capacidad de carga 865 kg (la tabla del sitio también lista 845 kg)."
         },
@@ -3018,7 +4059,40 @@
               "Monitor avanzado de asistencia al conductor con display (TFT) 10\"",
               "NissanConnect® Services",
               "Vestiduras: Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque totales del sistema: 350 hp y 660 Nm (convertido a 487 lb-pie); motor a gasolina 141 hp / 220 Nm y motor eléctrico 209–210 hp / 350 Nm. Autonomía eléctrica 75 km: el catálogo PDF la rotula NEDC y la tabla del sitio la repite como «AER WLTP». Autonomía total publicada: 966 km (catálogo y página; la tabla del sitio dice 996). Rendimientos del catálogo PDF; la tabla del sitio da 14.28 ciudad / 13.15 carretera / 13.69 combinado. Batería: 20.24 kWh en la tabla del sitio («20 kWh» en el catálogo), garantía de batería publicada: 8 años o 160,000 km (SOH ≥ 70%). Carga: solo corriente alterna, 6.6 kW, puerto Tipo 2; el sitio no publica carga rápida en CD. Tracción publicada como «4WD con bloqueo de diferencial». Capacidad de carga 865 kg (la tabla del sitio también lista 845 kg)."
         }
@@ -3092,7 +4166,37 @@
               "Faros LED signature lamps, con encendido automatico",
               "Monitor avanzado de asistencia a color de 7\"",
               "Vestiduras: Piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Medidas publicadas: largo 5,338.1 mm, ancho sin espejos 1,896.5 mm, claro al piso mínimo 218.6 mm. Tracción publicada como «4WD parcialmente». Capacidad de arrastre: 2,822 kg según la tabla y la página del sitio; el catálogo PDF indica 3,093.5 kg (dato en duda)."
         }
@@ -3160,7 +4264,15 @@
               "Cristales eléctricos (puertas delanteras)",
               "Asientos de tela",
               "Cristales en 2a. y 3a. fila tintados de verde"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "tpms": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. Peso bruto vehicular publicado: 3,200 kg (el sitio no publica peso vehicular). Volumen de carga publicado: 9.2 m3."
         },
@@ -3215,7 +4327,15 @@
               "Aire acondicionado frontal",
               "Cristales eléctricos (puertas delanteras)",
               "Asientos de tela"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "tpms": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. Peso bruto vehicular publicado: 3,200 kg (el sitio no publica peso vehicular). Volumen de carga publicado: 9.2 m3."
         },
@@ -3272,7 +4392,19 @@
               "Cristales eléctricos (puertas delanteras)",
               "Tomacorriente de 12V",
               "Asientos de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. Peso bruto vehicular publicado: 3,200 kg (el sitio no publica peso vehicular). Catálogo de versiones de pasajeros: https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/urvan/my27/vlp/catalogos/nissan-2027-urvan-pasajeros-catalogo.pdf"
         },
@@ -3329,7 +4461,19 @@
               "Cristales eléctricos (puertas delanteras)",
               "Tomacorriente de 12V",
               "Asientos de tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_niebla": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. Peso bruto vehicular publicado: 3,200 kg (el sitio no publica peso vehicular). Catálogo de versiones de pasajeros: https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/urvan/my27/vlp/catalogos/nissan-2027-urvan-pasajeros-catalogo.pdf"
         }
@@ -3401,7 +4545,37 @@
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vidrios eléctricos de un solo toque lado conductor (antipellizco)",
               "Vestiduras: Negro - Asientos tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": false,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3470,7 +4644,37 @@
               "Estribos laterales",
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vestiduras: Negro - Asientos tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3538,7 +4742,37 @@
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vidrios eléctricos de un solo toque lado conductor (antipellizco)",
               "Vestiduras: Negro - Asientos tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": false,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3607,7 +4841,37 @@
               "Estribos laterales",
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vestiduras: Negro - Asientos tela"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "clima_bizona": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3677,7 +4941,37 @@
               "Panel de instrumentos digital de 12\"",
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3747,7 +5041,37 @@
               "Panel de instrumentos digital de 12\"",
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos de piel OFFROAD"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "bolsas_aire": {
@@ -3817,7 +5141,37 @@
               "Panel de instrumentos digital de 12\"",
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos piel"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": false,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "bolsas_aire": {

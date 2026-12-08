@@ -7,6 +7,10 @@
   const MOTORIZACIONES = ['Gasolina', 'Diésel', 'Híbrido', 'Híbrido enchufable', 'Eléctrico'];
   const MAX_COMPARAR = 4;
   const CLAVE = 'comparativa.seleccion';
+  const CLAVE_FIN = 'comparativa.financiamiento';
+  // Lista fija de equipamiento comparable: [{ titulo, items: [{ clave, etiqueta, criterio }] }]
+  const EQUIPO = (Array.isArray(window.EQUIPO) ? window.EQUIPO : []).filter((g) => g && Array.isArray(g.items));
+  const TOTAL_EQUIPO = EQUIPO.reduce((n, g) => n + g.items.length, 0);
 
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -85,6 +89,57 @@
     q: '', marcas: new Set(), tipos: new Set(), motores: new Set(), anios: new Set(),
     rango: '', orden: 'precio-asc', grupo: 'marca',
     comparar: [], soloDif: false, soloDifModelo: false,
+    modoComparar: 'tabla',
+    fin: null, finAbierto: false,
+  };
+
+  /* ---------- Mensualidad estimada ---------- */
+  // Supuestos que escribe quien usa la app. No son una oferta de ninguna marca ni financiera.
+  const PLAZOS = [12, 24, 36, 48, 60, 72];
+  const limpiarFin = (f) => {
+    const x = f && typeof f === 'object' ? f : {};
+    const entre = (v, min, max, base) => {
+      const n = v === '' || v == null ? NaN : Number(v);
+      return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : base;
+    };
+    return {
+      enganche: entre(x.enganche, 0, 90, 20),
+      plazo: PLAZOS.includes(Number(x.plazo)) ? Number(x.plazo) : 48,
+      tasa: entre(x.tasa, 0, 80, 14),
+      iva: x.iva !== false,
+    };
+  };
+  try { estado.fin = limpiarFin(JSON.parse(localStorage.getItem(CLAVE_FIN) || 'null')); } catch { estado.fin = limpiarFin(null); }
+  const guardarFin = () => { try { localStorage.setItem(CLAVE_FIN, JSON.stringify(estado.fin)); } catch { /* sin almacenamiento */ } };
+
+  // Crédito con pagos fijos sobre el precio de lista. El IVA se aplica a los intereses (16%).
+  function mensualidad(precioLista) {
+    if (!esNum(precioLista)) return null;
+    const { enganche, plazo, tasa, iva } = estado.fin;
+    const pagoInicial = (precioLista * enganche) / 100;
+    const monto = precioLista - pagoInicial;
+    const r = (tasa / 100 / 12) * (iva ? 1.16 : 1);
+    const pago = r > 0 ? (monto * r) / (1 - (1 + r) ** -plazo) : monto / plazo;
+    return { pagoInicial, monto, pago, total: pagoInicial + pago * plazo };
+  }
+  const supuestosFin = () => {
+    const f = estado.fin;
+    return `${fNum.format(f.enganche)}% de enganche, ${f.plazo} meses, tasa ${fNum.format(f.tasa)}% anual${f.iva ? ' más IVA de intereses' : ''}`;
+  };
+  const NOTA_FIN = ' La mensualidad es un cálculo aproximado con los supuestos indicados, que puedes cambiar; no es una oferta de la marca ni incluye seguro, comisiones o promociones.';
+  const panelFin = () => {
+    const f = estado.fin;
+    return `
+      <details class="fin" ${estado.finAbierto ? 'open' : ''}>
+        <summary class="fin-tit"><strong>Mensualidad estimada</strong><span class="fin-resumen">${esc(supuestosFin())}</span><span class="fin-cambiar">Cambiar supuestos</span></summary>
+        <div class="fin-campos">
+          <label class="campo">Enganche <input type="number" min="0" max="90" step="1" inputmode="decimal" value="${f.enganche}" data-accion="fin" data-campo="enganche"> %</label>
+          <label class="campo">Plazo <select data-accion="fin" data-campo="plazo">${PLAZOS.map((p) => `<option value="${p}" ${p === f.plazo ? 'selected' : ''}>${p} meses</option>`).join('')}</select></label>
+          <label class="campo">Tasa anual <input type="number" min="0" max="80" step="0.1" inputmode="decimal" value="${f.tasa}" data-accion="fin" data-campo="tasa"> %</label>
+          <label class="interruptor"><input type="checkbox" data-accion="fin" data-campo="iva" ${f.iva ? 'checked' : ''}> Sumar IVA de los intereses (16%)</label>
+        </div>
+        <p class="fin-nota">Cálculo aproximado de un crédito con pagos fijos sobre el precio de lista. La tasa es un supuesto que tú escribes: no es una oferta de la marca ni de una financiera. No incluye seguro, comisión por apertura, placas ni promociones. Pide la cotización formal al distribuidor.</p>
+      </details>`;
   };
 
   const limpiarSeleccion = (lista) => (Array.isArray(lista) ? lista : [])
@@ -197,7 +252,7 @@
     const anios = [...new Set(MODELOS.map((m) => String(m.anio)))].sort();
     return `
       <h1 class="titulo">Autos nuevos 2026 y 2027 en México</h1>
-      <p class="bajada">${plural(MODELOS.length, 'modelo', 'modelos')} de ${marcas.join(', ')}, con las versiones, precios de lista y fichas técnicas que publica cada marca en su página oficial. Elige hasta ${MAX_COMPARAR} para compararlos lado a lado.</p>
+      <p class="bajada">${plural(MODELOS.length, 'modelo', 'modelos')} de ${marcas.join(', ')}, con las versiones, precios de lista y fichas técnicas que publica cada marca en su página oficial. Elige hasta ${MAX_COMPARAR} para compararlos lado a lado, ver en qué gana cada uno contra sus rivales y estimar la mensualidad.</p>
       <section class="filtros" aria-label="Filtros">
         <div class="filtros-fila">
           <input class="buscar" id="buscar" type="search" placeholder="Buscar por marca, modelo o versión" value="${esc(estado.q)}" aria-label="Buscar">
@@ -345,6 +400,13 @@
     }).join('')}</ul>`;
   }
 
+  const selectorVersion = (it, pos) => {
+    const { m } = it; const v = m.versiones[it.vi] || m.versiones[0];
+    return m.versiones.length > 1
+      ? `<select data-accion="cambiar-version" data-pos="${pos}" aria-label="Versión de ${esc(m.nombre)}">${m.versiones.map((x, i) => `<option value="${i}" ${i === it.vi ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>`
+      : `<span class="col-version">${esc(v.nombre)}</span>`;
+  };
+
   function tablaComparativa(items, modo, soloDif) {
     const n = items.length;
     const vs = items.map((it) => it.m.versiones[it.vi] || it.m.versiones[0]);
@@ -391,7 +453,41 @@
     }
     cuerpo += fila('Promoción o nota de precio', vs.map((v) => v.precio_nota), texto);
 
+    // Mensualidad estimada con los supuestos del panel de financiamiento.
+    const fin = precios.map((p) => mensualidad(p));
+    const dinero = (v) => fMXN.format(v);
+    const filasFin = fila('Enganche', fin.map((f) => f?.pagoInicial), dinero)
+      + fila('Monto a financiar', fin.map((f) => f?.monto), dinero)
+      + fila('Mensualidad estimada', fin.map((f) => f?.pago), (v) => `<strong>${dinero(v)}</strong> al mes`, comparar ? 'min' : null)
+      + fila('Total a pagar', fin.map((f) => f?.total), dinero, comparar ? 'min' : null);
+    if (filasFin) cuerpo += `<tr class="sec sec-fin"><th colspan="${n + 1}">Mensualidad estimada · ${esc(supuestosFin())}</th></tr>${filasFin}`;
+
+    // Equipamiento comparable: los mismos renglones para todos, con sí, no o sin publicar.
+    const seccionEquipo = () => {
+      const eq = vs.map((v) => (v.specs.equipo && typeof v.specs.equipo === 'object' ? v.specs.equipo : null));
+      if (!EQUIPO.length || !eq.some((e) => e && Object.keys(e).length)) return '';
+      const celda = (x) => (x === true ? '<td class="eq-si">Sí</td>' : x === false ? '<td class="eq-no">No</td>' : '<td><span class="nd">—</span></td>');
+      let filas = '';
+      for (const g of EQUIPO) {
+        const propias = g.items.map((it) => {
+          const vals = eq.map((e) => (e ? e[it.clave] : undefined));
+          if (soloDif && n > 1 && vals.every((x) => x === vals[0])) return '';
+          return `<tr><th scope="row" title="${esc(it.criterio || '')}">${esc(it.etiqueta)}</th>${vals.map(celda).join('')}</tr>`;
+        }).join('');
+        if (propias) filas += `<tr class="sec sub"><th colspan="${n + 1}">${esc(g.titulo)}</th></tr>${propias}`;
+      }
+      if (!filas) return '';
+      const resumen = `<tr><th scope="row">Resumen</th>${eq.map((e) => {
+        if (!e || !Object.keys(e).length) return '<td><span class="nd">La marca no lo publica por versión</span></td>';
+        const claves = EQUIPO.flatMap((g) => g.items.map((it) => it.clave));
+        const si = claves.filter((k) => e[k] === true).length; const no = claves.filter((k) => e[k] === false).length;
+        return `<td><span class="eq-si">${si} sí</span> · ${no} no · <span class="nd">${TOTAL_EQUIPO - si - no} sin publicar</span></td>`;
+      }).join('')}</tr>`;
+      return `<tr class="sec"><th colspan="${n + 1}">Equipamiento comparable · sí o no según la ficha oficial</th></tr>${resumen}${filas}`;
+    };
+
     for (const [titulo, campos] of SECCIONES) {
+      if (titulo === 'Seguridad') cuerpo += seccionEquipo();
       const filas = campos.map(([clave, etq, fmt, criterio]) => fila(etq, vs.map((v) => v.specs[clave]), fmt, criterio, null, clave)).join('');
       if (filas) cuerpo += `<tr class="sec"><th colspan="${n + 1}">${esc(titulo)}</th></tr>${filas}`;
       if (titulo === 'Consumo y autonomía') cuerpo += seccionGobierno();
@@ -417,9 +513,7 @@
         return `<th scope="col"><span class="col-version">${esc(v.nombre)}</span>
           <div class="col-ctl"><button class="btn sec mini ${ya ? 'activo' : ''}" data-accion="agregar-version" data-id="${esc(m.id)}" data-vi="${it.vi}">${ya ? 'Agregada ✓' : 'Comparar esta versión'}</button></div></th>`;
       }
-      const selector = m.versiones.length > 1
-        ? `<select data-accion="cambiar-version" data-pos="${pos}" aria-label="Versión de ${esc(m.nombre)}">${m.versiones.map((x, i) => `<option value="${i}" ${i === it.vi ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>`
-        : `<span class="col-version">${esc(v.nombre)}</span>`;
+      const selector = selectorVersion(it, pos);
       return `<th scope="col">
         <div class="col-img">${imagen(m)}</div>
         <span class="col-marca">${esc(m.marca)} · ${esc(m.anio)}</span>
@@ -429,6 +523,140 @@
     }).join('');
 
     return `<div class="tabla-caja"><table class="comp"><thead><tr><th>${comparar ? 'Vehículo' : 'Versión'}</th>${cabeza}</tr></thead><tbody>${cuerpo}</tbody></table></div>${hayFuentes ? '<p class="leyenda">Las etiquetas <span class="fte fte-manual">Manual</span> <span class="fte fte-catalogo">Catálogo</span> <span class="fte fte-sitio">Sitio oficial</span> marcan datos que no vienen de la ficha técnica sino de otro documento del sitio oficial de la marca. El detalle de cada fuente está al final de la tabla.</p>' : ''}`;
+  }
+
+  /* ---------- Argumentario: en qué gana mi vehículo contra cada rival ---------- */
+  // [clave, etiqueta, formato, criterio, diferencia en unidades en lugar de porcentaje]
+  const ARG_CAMPOS = [
+    ['potencia_hp', 'Potencia', conUnidad('hp'), 'max'],
+    ['torque_lbpie', 'Torque', conUnidad('lb-pie'), 'max'],
+    ['aceleracion_0_100_s', 'Aceleración de 0 a 100 km/h', conUnidad('s', 1), 'min'],
+    ['autonomia_km', 'Autonomía eléctrica', conUnidad('km'), 'max'],
+    ['autonomia_total_km', 'Autonomía total combinada', conUnidad('km'), 'max'],
+    ['pasajeros', 'Pasajeros', numero, 'max', true],
+    ['cajuela_l', 'Cajuela', conUnidad('L'), 'max'],
+    ['distancia_ejes_mm', 'Distancia entre ejes', conUnidad('mm'), 'max'],
+    ['altura_piso_mm', 'Altura al piso', conUnidad('mm'), 'max'],
+    ['capacidad_carga_kg', 'Capacidad de carga', conUnidad('kg'), 'max'],
+    ['capacidad_arrastre_kg', 'Capacidad de arrastre', conUnidad('kg'), 'max'],
+    ['bolsas_aire', 'Bolsas de aire', numero, 'max', true],
+  ];
+  const pct = (p) => `${p < 10 ? p.toFixed(1) : Math.round(p)}%`;
+
+  // a es el vehículo propio y b el rival: { m, v }. Solo compara datos que publican los dos.
+  function argumentos(a, b) {
+    const gana = []; const pierde = []; const empata = []; const soloUno = [];
+    const poner = (etq, x, y, fmt, criterio, enUnidades, nota) => {
+      if (!esNum(x) || !esNum(y)) { if (esNum(x) !== esNum(y)) soloUno.push(etq); return; }
+      if (x === y) { empata.push(`${etq} (${fmt(x)})`); return; }
+      const mio = criterio === 'max' ? x > y : x < y;
+      const dif = Math.abs(x - y);
+      const base = Math.abs(mio ? y : x);
+      const rel = base ? (dif / base) * 100 : 0;
+      // Una diferencia menor al 1% no es argumento de venta: se cuenta como empate.
+      if (!enUnidades && rel < 1) { empata.push(`${etq} (prácticamente igual: ${fmt(x)} y ${fmt(y)})`); return; }
+      const palabra = criterio === 'max' ? 'más' : 'menos';
+      const cuanto = enUnidades === true ? `${fNum.format(dif)} ${palabra}`
+        : typeof enUnidades === 'function' ? `${enUnidades(dif)} ${palabra}, ${pct(rel)}`
+          : `${pct(rel)} ${palabra}`;
+      (mio ? gana : pierde).push({ etq, mejor: fmt(mio ? x : y), peor: fmt(mio ? y : x), cuanto, nota, peso: etq === 'Precio de lista' ? 1e9 : rel });
+    };
+
+    const pa = a.v.precio; const pb = b.v.precio;
+    const ma = mensualidad(pa); const mb = mensualidad(pb);
+    const notaMes = ma && mb && pa !== pb
+      ? `Unos ${fMXN.format(Math.abs(ma.pago - mb.pago))} menos al mes con ${supuestosFin()}.` : '';
+    poner('Precio de lista', pa, pb, (v) => fMXN.format(v), 'min', (d) => fMXN.format(d), notaMes);
+
+    for (const [clave, etq, fmt, criterio, enUnidades] of ARG_CAMPOS.slice(0, 3)) poner(etq, a.v.specs[clave], b.v.specs[clave], fmt, criterio, enUnidades);
+    // El rendimiento solo es comparable con el mismo método: se prefiere el del gobierno cuando los dos lo tienen.
+    const ga = a.v.gobierno?.combinado; const gb = b.v.gobierno?.combinado;
+    if (esNum(ga) && esNum(gb)) poner('Rendimiento combinado según el gobierno', ga, gb, conUnidad('km/l'), 'max');
+    else poner('Rendimiento combinado', a.v.specs.rendimiento_combinado_kml, b.v.specs.rendimiento_combinado_kml, conUnidad('km/l'), 'max', false, 'Cifra que publica cada marca; pueden venir de pruebas distintas.');
+    const NOTAS_ARG = { cajuela_l: 'Confirma que las dos cifras midan lo mismo: con o sin tercera fila en uso, hasta la cubierta o hasta el techo.' };
+    for (const [clave, etq, fmt, criterio, enUnidades] of ARG_CAMPOS.slice(3)) poner(etq, a.v.specs[clave], b.v.specs[clave], fmt, criterio, enUnidades, NOTAS_ARG[clave]);
+
+    const ea = a.v.specs.equipo; const eb = b.v.specs.equipo;
+    const eq = { gana: [], pierde: [], rivalCalla: [], yoCallo: [] };
+    for (const g of EQUIPO) for (const it of g.items) {
+      const x = ea?.[it.clave]; const y = eb?.[it.clave];
+      if (x === true && y === false) eq.gana.push(it.etiqueta);
+      else if (x === false && y === true) eq.pierde.push(it.etiqueta);
+      else if (x === true && y == null) eq.rivalCalla.push(it.etiqueta);
+      else if (y === true && x == null) eq.yoCallo.push(it.etiqueta);
+    }
+    const orden = (l) => l.sort((p, q) => q.peso - p.peso);
+    return { gana: orden(gana), pierde: orden(pierde), empata, soloUno, eq };
+  }
+
+  let textosArgumentos = [];
+  function tarjetaArgumentos(a, b, pos) {
+    const r = argumentos(a, b);
+    const nom = (o) => `${o.m.marca} ${o.m.nombre} ${o.v.nombre}`;
+    const corto = (o) => o.m.nombre;
+    const li = (i) => `<li><b>${esc(i.etq)}:</b> ${i.mejor} contra ${i.peor} <span class="arg-dif">${esc(i.cuanto)}</span>${i.nota ? `<small>${esc(i.nota)}</small>` : ''}</li>`;
+    const liEquipo = (titulo, l) => (l.length ? `<li><b>${esc(titulo)}:</b> ${esc(l.join(', '))}</li>` : '');
+    const columna = (clase, titulo, sub, l, equipo, vacia) => `
+      <div class="arg-col ${clase}">
+        <h3>${esc(titulo)} <span class="arg-n">${l.length + (equipo.length ? 1 : 0)}</span></h3>
+        ${sub ? `<p class="arg-sub">${esc(sub)}</p>` : ''}
+        ${l.length || equipo.length ? `<ul>${l.map(li).join('')}${liEquipo(clase === 'arg-mio' ? 'Equipo que trae y el rival no' : 'Equipo que trae el rival y el tuyo no', equipo)}</ul>` : `<p class="nd">${esc(vacia)}</p>`}
+      </div>`;
+    const pieArg = [
+      r.empata.length && `<p><b>Empates:</b> ${esc(r.empata.join(' · '))}</p>`,
+      r.eq.rivalCalla.length && `<p><b>Equipo que el tuyo trae y ${esc(b.m.marca)} no publica para esta versión:</b> ${esc(r.eq.rivalCalla.join(', '))}</p>`,
+      r.eq.yoCallo.length && `<p><b>Equipo que el rival trae y ${esc(a.m.marca)} no publica para esta versión:</b> ${esc(r.eq.yoCallo.join(', '))}</p>`,
+      r.soloUno.length && `<p><b>Solo una de las dos marcas publica:</b> ${esc(r.soloUno.join(', '))}</p>`,
+      (a.m.garantia || b.m.garantia) && `<p><b>Garantía:</b> ${esc(corto(a))}: ${esc(a.m.garantia || 'no publicada')} · ${esc(corto(b))}: ${esc(b.m.garantia || 'no publicada')}</p>`,
+    ].filter(Boolean).join('');
+
+    // Mismo contenido en texto simple, para pegarlo en un mensaje.
+    const plano = (i) => `- ${i.etq}: ${i.mejor} contra ${i.peor} (${i.cuanto})`;
+    const bloque = (titulo, l, etqEquipo, equipo) => (l.length || equipo.length
+      ? [`${titulo}:`, ...l.map(plano), ...(equipo.length ? [`- ${etqEquipo}: ${equipo.join(', ')}`] : []), ''] : []);
+    textosArgumentos[pos] = [
+      `${nom(a)} (${a.m.anio}) contra ${nom(b)} (${b.m.anio})`, '',
+      ...bloque(`Dónde gana ${corto(a)}`, r.gana, 'Equipo que trae y el rival no', r.eq.gana),
+      ...bloque(`Dónde gana ${corto(b)}`, r.pierde, 'Equipo que trae y el otro no', r.eq.pierde),
+      ...(r.empata.length ? [`Empates: ${r.empata.join(' · ')}`, ''] : []),
+      `Datos de las páginas oficiales de ${a.m.marca === b.m.marca ? a.m.marca : `${a.m.marca} y ${b.m.marca}`} México; precios de lista. Confirma precio y equipamiento con el distribuidor.`,
+    ].join('\n');
+
+    return `
+      <section class="arg">
+        <header class="arg-cab">
+          <div>
+            <p class="sobre">Tu vehículo contra el rival ${pos}</p>
+            <h2>${esc(nom(a))} <span>contra</span> ${esc(nom(b))}</h2>
+          </div>
+          <p class="arg-marcador"><b class="eq-si">Gana en ${r.gana.length + (r.eq.gana.length ? 1 : 0)}</b> · <b class="eq-no">pierde en ${r.pierde.length + (r.eq.pierde.length ? 1 : 0)}</b> · empata en ${r.empata.length}</p>
+          ${ENMARCADA ? '' : `<button class="btn sec mini" data-accion="copiar-arg" data-pos="${pos}">Copiar como texto</button>`}
+        </header>
+        <div class="arg-cols">
+          ${columna('arg-mio', `Dónde gana ${corto(a)}`, '', r.gana, r.eq.gana, 'Con los datos publicados no hay una ventaja medible. Apóyate en garantía, servicio y prueba de manejo.')}
+          ${columna('arg-rival', `Dónde gana ${corto(b)}`, 'Para preparar las objeciones del cliente.', r.pierde, r.eq.pierde, 'El rival no gana en ningún dato publicado.')}
+        </div>
+        ${pieArg ? `<div class="arg-pie">${pieArg}</div>` : ''}
+      </section>`;
+  }
+
+  function vistaArgumentos(items) {
+    textosArgumentos = [];
+    const lado = (it) => ({ m: it.m, v: it.m.versiones[it.vi] || it.m.versiones[0] });
+    const tira = `<div class="tira">${items.map((it, pos) => `
+      <div class="tira-item ${pos === 0 ? 'mio' : ''}">
+        <span class="col-marca">${pos === 0 ? 'Tu vehículo' : `Rival ${pos}`} · ${esc(it.m.marca)} ${esc(it.m.anio)}</span>
+        <a class="col-modelo" href="#modelo-${esc(it.m.id)}">${esc(it.m.nombre)}</a>
+        <div class="col-ctl">${selectorVersion(it, pos)}
+          ${pos > 0 ? `<button class="btn sec mini" data-accion="hacer-mio" data-pos="${pos}">Poner como mío</button>` : ''}
+          <button class="btn sec mini" data-accion="quitar-pos" data-pos="${pos}" aria-label="Quitar ${esc(it.m.nombre)}">Quitar</button></div>
+      </div>`).join('')}</div>`;
+    if (items.length < 2) {
+      return `${tira}<div class="vacio"><h2>Agrega al menos un rival</h2><p>El primero de la lista es tu vehículo; agrega con el selector de arriba los modelos contra los que quieres argumentar.</p></div>`;
+    }
+    const propio = lado(items[0]);
+    return `${tira}${items.slice(1).map((it, i) => tarjetaArgumentos(propio, lado(it), i + 1)).join('')}
+      <p class="leyenda">Solo se cuentan como ventaja los datos que publican las dos marcas. En equipamiento, una ventaja exige que la ficha oficial del rival diga que no lo trae; lo que el rival simplemente no publica se lista aparte. El rendimiento se compara con la cifra del gobierno cuando existe para los dos.${NOTA_FIN}</p>`;
   }
 
   /* ---------- Ficha de modelo ---------- */
@@ -480,12 +708,15 @@
         <h2>${m.versiones.length > 1 ? 'Versiones y ficha técnica' : 'Ficha técnica'}</h2>
         ${m.versiones.length > 1 ? `<label class="interruptor"><input type="checkbox" data-accion="solo-dif-modelo" ${estado.soloDifModelo ? 'checked' : ''}> Mostrar solo lo que cambia entre versiones</label>` : ''}
       </div>
+      ${m.versiones.some((v) => esNum(v.precio)) ? panelFin() : ''}
       ${tablaComparativa(items, 'modelo', estado.soloDifModelo && m.versiones.length > 1)}
+      <p class="leyenda">En equipamiento comparable, «No» significa que la ficha oficial indica que esa versión no lo trae; un guion (—), que la marca no lo publica.${NOTA_FIN}</p>
 
       ${comp.length ? `<section class="competencia">
         <div class="seccion-tit"><h2>Competencia directa</h2><span class="meta">${esc(m.tipo)} de otras marcas${esNum(m.precioDesde) ? ' con precio inicial parecido (±30%)' : ''}</span></div>
         <div class="rejilla">${comp.map(tarjeta).join('')}</div>
-        <div class="ficha-acciones"><button class="btn" data-accion="comparar-competencia" data-id="${esc(m.id)}">Comparar contra los ${Math.min(3, comp.length)} más cercanos en precio</button></div>
+        <div class="ficha-acciones"><button class="btn" data-accion="comparar-competencia" data-id="${esc(m.id)}">Comparar contra los ${Math.min(3, comp.length)} más cercanos en precio</button>
+          <button class="btn sec" data-accion="argumentar-competencia" data-id="${esc(m.id)}">Ver en qué gana contra ellos</button></div>
       </section>` : ''}`;
   }
 
@@ -506,24 +737,30 @@
         <p>Agrega hasta ${MAX_COMPARAR} desde el <a href="#catalogo">catálogo</a> o elige uno aquí:</p>
         <div class="herramientas" style="justify-content:center">${agregarCtl}</div></div>`;
     }
+    const enArg = estado.modoComparar === 'argumentos';
+    const pestana = (modo, titulo) => `<button role="tab" aria-selected="${estado.modoComparar === modo}" data-accion="modo-comparar" data-modo="${modo}">${titulo}</button>`;
     return `
-      <h1 class="titulo">Comparativa lado a lado</h1>
-      <p class="bajada">Cambia la versión de cada vehículo en su columna. Las celdas en verde marcan el mejor valor de la fila.${ENMARCADA ? ' Para enviar esta comparación, copia el enlace de la página estando aquí.' : ''}</p>
+      <h1 class="titulo">${enArg ? 'Argumentario' : 'Comparativa lado a lado'}</h1>
+      <p class="bajada">${enArg
+    ? 'En qué gana tu vehículo contra cada rival y en qué gana el rival, con los datos que publican las marcas. El primero de la lista es el tuyo.'
+    : 'Cambia la versión de cada vehículo en su columna. Las celdas en verde marcan el mejor valor de la fila.'}${ENMARCADA ? ' Para enviar esta vista, copia el enlace de la página estando aquí.' : ''}</p>
+      <div class="pestanas" role="tablist" aria-label="Vista de la comparación">${pestana('tabla', 'Tabla comparativa')}${pestana('argumentos', 'Argumentario')}</div>
       <div class="herramientas">
         ${agregarCtl}
-        <label class="interruptor"><input type="checkbox" data-accion="solo-dif" ${estado.soloDif ? 'checked' : ''}> Solo diferencias</label>
+        ${enArg ? '' : `<label class="interruptor"><input type="checkbox" data-accion="solo-dif" ${estado.soloDif ? 'checked' : ''}> Solo diferencias</label>`}
         <span class="espacio"></span>
         ${ENMARCADA ? '' : `<button class="btn sec" data-accion="copiar">Copiar enlace</button>
         <button class="btn sec" data-accion="imprimir">Imprimir o guardar PDF</button>`}
         <button class="btn sec" data-accion="vaciar">Vaciar</button>
       </div>
-      ${tablaComparativa(items, 'comparador', estado.soloDif)}
-      <p class="leyenda"><b>●</b> Mejor valor de la fila (menor precio, mayor potencia, mejor rendimiento, etc.). Un guion (—) indica que la página oficial no publica el dato.</p>`;
+      ${panelFin()}
+      ${enArg ? vistaArgumentos(items) : `${tablaComparativa(items, 'comparador', estado.soloDif)}
+      <p class="leyenda"><b>●</b> Mejor valor de la fila (menor precio, mayor potencia, mejor rendimiento, etc.). Un guion (—) indica que la página oficial no publica el dato. En equipamiento comparable, «No» significa que la ficha oficial indica que esa versión no lo trae.${NOTA_FIN}</p>`}`;
   }
 
   /* ---------- Bandeja, navegación y eventos ---------- */
   // Enlaces simples (solo letras, números y guiones) para que funcionen también en la página publicada.
-  const enlaceComparar = () => `#comparar${estado.comparar.map((x) => `--${x.id}-v${x.vi}`).join('')}`;
+  const enlaceComparar = () => `#${estado.modoComparar === 'argumentos' ? 'argumentario' : 'comparar'}${estado.comparar.map((x) => `--${x.id}-v${x.vi}`).join('')}`;
   const ENMARCADA = (() => { try { return window.self !== window.top; } catch { return true; } })();
   let silenciarCambio = false;
 
@@ -544,7 +781,8 @@
   function ruta() {
     const h = location.hash.replace(/^#\/?/, '');
     if (h.startsWith('modelo-')) return { nombre: 'modelo', arg: h.slice(7) };
-    if (h === 'comparar' || h.startsWith('comparar--')) return { nombre: 'comparar', arg: h.slice(10) };
+    if (h === 'comparar' || h.startsWith('comparar--')) return { nombre: 'comparar', modo: 'tabla', arg: h.slice(10) };
+    if (h === 'argumentario' || h.startsWith('argumentario--')) return { nombre: 'comparar', modo: 'argumentos', arg: h.slice(14) };
     return { nombre: 'catalogo', arg: '' };
   }
 
@@ -557,7 +795,8 @@
       const m = POR_ID.get(id);
       document.title = m ? `${m.marca} ${m.nombre} ${m.anio} · Comparativa de vehículos` : 'Comparativa de vehículos';
     } else if (r.nombre === 'comparar') {
-      // La selección solo se lee de la dirección al llegar por un enlace, no al repintar tras un cambio en pantalla.
+      // La selección y la pestaña solo se leen de la dirección al llegar por un enlace, no al repintar tras un cambio en pantalla.
+      if (!conservarScroll) estado.modoComparar = r.modo;
       if (r.arg && !conservarScroll) {
         const sel = r.arg.split('--').filter(Boolean).map((t) => {
           const p = /^(.+)-v(\d+)$/.exec(t);
@@ -570,7 +809,7 @@
       const destino = enlaceComparar();
       if (location.hash !== destino) { silenciarCambio = true; location.hash = destino; }
       vista.innerHTML = vistaComparar();
-      document.title = 'Comparar · Comparativa de vehículos';
+      document.title = `${estado.modoComparar === 'argumentos' ? 'Argumentario' : 'Comparar'} · Comparativa de vehículos`;
     } else {
       vista.innerHTML = vistaCatalogo();
       const o = $('#orden'); if (o) o.value = estado.orden;
@@ -620,6 +859,24 @@
       estado.comparar = [{ id, vi: versionBase(m) }, ...competidores(m).slice(0, 3).map((x) => ({ id: x.id, vi: versionBase(x) }))];
       guardar();
       location.hash = '#comparar';
+    } else if (accion === 'argumentar-competencia') {
+      const m = POR_ID.get(id);
+      estado.comparar = [{ id, vi: versionBase(m) }, ...competidores(m).slice(0, 3).map((x) => ({ id: x.id, vi: versionBase(x) }))];
+      guardar();
+      location.hash = '#argumentario';
+    } else if (accion === 'modo-comparar') {
+      estado.modoComparar = el.dataset.modo === 'argumentos' ? 'argumentos' : 'tabla';
+      render(true);
+    } else if (accion === 'hacer-mio') {
+      const [mio] = estado.comparar.splice(Number(el.dataset.pos), 1);
+      if (mio) estado.comparar.unshift(mio);
+      guardar();
+      render(true);
+    } else if (accion === 'copiar-arg') {
+      const t = textosArgumentos[Number(el.dataset.pos)];
+      (t && navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject(new Error('sin portapapeles')))
+        .then(() => avisar('Argumentos copiados. Pégalos en un mensaje o en tus notas.'))
+        .catch(() => avisar('No se pudo copiar el texto.'));
     } else if (accion === 'copiar') {
       const url = location.href.replace(/#.*$/, '') + enlaceComparar();
       (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject(new Error('sin portapapeles')))
@@ -637,6 +894,12 @@
     else if (el.id === 'grupo') { estado.grupo = el.value; pintarResultados(); }
     else if (el.id === 'agregar-modelo') { if (el.value) { agregar(el.value); render(true); } }
     else if (el.dataset.accion === 'cambiar-version') { estado.comparar[Number(el.dataset.pos)].vi = Number(el.value); guardar(); render(true); }
+    else if (el.dataset.accion === 'fin') {
+      const campo = el.dataset.campo;
+      estado.fin = limpiarFin({ ...estado.fin, [campo]: campo === 'iva' ? el.checked : el.value });
+      guardarFin();
+      render(true);
+    }
     else if (el.dataset.accion === 'solo-dif') { estado.soloDif = el.checked; render(true); }
     else if (el.dataset.accion === 'solo-dif-modelo') { estado.soloDifModelo = el.checked; render(true); }
   });
@@ -644,6 +907,11 @@
   document.addEventListener('input', (e) => {
     if (e.target.id === 'buscar') { estado.q = e.target.value; pintarResultados(); }
   });
+
+  // Recuerda si el panel de financiamiento está abierto, para que no se cierre al recalcular.
+  document.addEventListener('toggle', (e) => {
+    if (e.target.classList && e.target.classList.contains('fin')) estado.finAbierto = e.target.open;
+  }, true);
 
   // Si una imagen oficial no carga, se muestra la silueta en su lugar.
   document.addEventListener('error', (e) => {

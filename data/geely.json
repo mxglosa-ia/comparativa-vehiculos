@@ -77,7 +77,41 @@
               "Asiento del conductor eléctrico de 8 vías con memoria y masaje",
               "Asientos delanteros calefactados y ventilados",
               "Cajuela con apertura eléctrica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque combinados del sistema (ficha: 205 kW / 275 HP y 544 Nm). Motor a gasolina 106 kW / 142 HP y 230 Nm; motor eléctrico 120 kW / 161 HP y 343 Nm. Autonomía eléctrica 92 km (NEDC); autonomía combinada 1,200 km (NEDC). Consumo eléctrico 15.8 kWh/100 km (NEDC). Velocidad máxima 200 km/h. Altura al piso sin carga."
         },
@@ -140,7 +174,41 @@
               "Techo panorámico con vidrio corredizo",
               "Cargador inductivo de 15 W",
               "Conectividad con Geely App"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia y torque combinados del sistema (ficha: 250 kW / 335 HP y 667 Nm). Motor a gasolina 106 kW / 142 HP y 230 Nm; motores eléctricos 200 kW / 268 HP y 493 Nm. Tracción publicada como \"e-AWD\". Autonomía eléctrica 130 km (NEDC); autonomía combinada 1,095 km (NEDC). Consumo eléctrico 19.5 kWh/100 km (NEDC). Velocidad máxima 190 km/h. Altura al piso sin carga."
         }
@@ -215,7 +283,41 @@
               "Techo panorámico con vidrio corredizo",
               "Iluminación ambiental LED multicolor",
               "Integración con Geely App"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia combinada 259 HP (la ficha imprime solo \"259\" en el renglón \"Potencia (kW / HP)\"; la página del modelo dice \"Potencia combinada de 259HP\"). El torque es el del motor eléctrico (262 Nm); el sitio no publica torque combinado. Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Autonomía eléctrica 105 km (NEDC); autonomía combinada 1,000 km (NEDC). La tarjeta de versión en la página indica carga DC 30-80% en 31 min; la ficha 2027 indica 20 min. Velocidad máxima 170 km/h. Altura al piso sin carga. Cajuela 428 L (2,065 L con asientos plegados). La ficha 2027 también describe una versión GL (rines 18\", 1,730 kg), pero el sitio solo publica precio de la GF para 2027."
         }
@@ -284,7 +386,38 @@
               "Asiento del copiloto con ajuste manual de 4 posiciones",
               "Cajuela con apertura manual",
               "Espejos laterales con plegado manual"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire tomados de la ficha técnica 2026 alojada en el CDN oficial de Geely México (la página del modelo no la enlaza); su portada dice \"PHEV 2026\" y su nota legal \"aplican para EX5 EM-i 2026\" (columna GL). Potencia combinada 259 HP; el torque es el del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Autonomía eléctrica 105 km y combinada 1,000 km (NEDC). Altura al piso sin carga (150 mm con carga). Cajuela 428 L (2,065 L con asientos plegados)."
         },
@@ -344,7 +477,38 @@
               "Techo panorámico con vidrio corredizo",
               "Iluminación ambiental LED multicolor",
               "Integración con Geely App"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire tomados de la ficha técnica 2026 alojada en el CDN oficial de Geely México (la página del modelo no la enlaza); su portada dice \"PHEV 2026\" y su nota legal \"aplican para EX5 EM-i 2026\" (columna GF). Potencia combinada 259 HP; el torque es el del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Autonomía eléctrica 105 km y combinada 1,000 km (NEDC). Altura al piso sin carga (150 mm con carga). Cajuela 428 L (2,065 L con asientos plegados). La tarjeta de versión del sitio indica 31 min para la carga DC de 30 a 80%; aquí se usa la cifra de la ficha (20 min)."
         }
@@ -416,7 +580,30 @@
               "Vestiduras de piel sintética",
               "Faros delanteros LED",
               "Conexión Vehicle to Load (V2L)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Potencia original 85 kW / 114 HP; torque original 150 Nm. Autonomía ciclo NEDC; consumo 11.8 kWh/100 km (NEDC). Batería LFP. Cajuela trasera 375 L (1,320 L con asientos plegados) más cajuela delantera de 70 L. Altura al piso sin carga. Velocidad máxima 130 km/h."
         },
@@ -477,7 +664,30 @@
               "Control y monitoreo con Geely App",
               "Espejos exteriores calefactados",
               "Conexión Vehicle to Load (V2L)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia original 85 kW / 114 HP; torque original 150 Nm. Autonomía ciclo NEDC; consumo 11.8 kWh/100 km (NEDC). Batería LFP. Cajuela trasera 375 L (1,320 L con asientos plegados) más cajuela delantera de 70 L. Altura al piso sin carga. Velocidad máxima 130 km/h."
         }
@@ -551,7 +761,38 @@
               "Cargador inductivo para smartphone",
               "Cajuela con apertura eléctrica",
               "Conexión V2L y V2V"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia original 160 kW / 214 HP; torque original 320 Nm. Autonomía ciclo NEDC; consumo 14 kWh/100 km (NEDC). La ficha imprime el tipo de batería como \"LIP\". Cajuela 461 L (1,877 L con asientos plegados). Altura al piso sin carga. Velocidad máxima 175 km/h."
         }
@@ -625,7 +866,41 @@
               "Techo panorámico con vidrio corredizo frontal",
               "Cargador inductivo para smartphone",
               "Control de amortiguación continuo (CCD)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 350 Nm. La ficha no indica número de cilindros (motor \"2.0T\", 1,969 cm3). Cajuela 562 L (1,320 L con asientos plegados). Altura al piso sin carga (180 mm con carga). Velocidad máxima 215 km/h."
         }
@@ -699,7 +974,43 @@
               "Techo panorámico con vidrio corredizo frontal",
               "Cargador inductivo de 15 W",
               "Cajuela con apertura eléctrica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 325 Nm. Cajuela 650 L (1,610 L con asientos plegados). Altura al piso sin carga (167 mm con carga). Velocidad máxima 215 km/h."
         }
@@ -773,7 +1084,40 @@
               "Cargador inductivo de 15 W",
               "Cajuela con apertura eléctrica",
               "Iluminación ambiental LED de 256 colores"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 290 Nm. Altura al piso sin carga (160 mm con carga). Velocidad máxima 190 km/h."
         }
@@ -846,7 +1190,38 @@
               "Faros delanteros LED",
               "Espejos exteriores calefactados con plegado eléctrico",
               "Llave inteligente y botón de encendido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "La ficha técnica nombra las versiones \"GL Plus\" y \"GF Plus\". Torque original 290 Nm. Cajuela 330 L (1,054 L con asientos plegados). Altura al piso sin carga (161 mm con carga). Velocidad máxima 200 km/h."
         },
@@ -908,7 +1283,38 @@
               "Asiento del conductor con ajuste eléctrico de 6 vías",
               "Iluminación ambiental multicolor LED",
               "Limpiaparabrisas con sensor de lluvia"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "La ficha técnica nombra las versiones \"GL Plus\" y \"GF Plus\". Torque original 290 Nm. Cajuela 330 L (1,054 L con asientos plegados). Altura al piso sin carga (161 mm con carga). Velocidad máxima 200 km/h."
         }
@@ -970,7 +1376,39 @@
               "Faros LED con luz diurna",
               "Control de velocidad crucero",
               "Motor 1.5 L turbo de 172 HP"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": false,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -1072,7 +1510,39 @@
               "Panel de instrumentos digital de 8.8\"",
               "Rines de aluminio de 18\"",
               "Espejos exteriores con calefacción y función eléctrica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "asientos_ventilados": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -1171,7 +1641,39 @@
               "Iluminación ambiental multicolor",
               "Cajuela eléctrica",
               "Alerón deportivo y diseño bi-tono"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -1290,7 +1792,24 @@
               "Volante multifuncional",
               "Vestiduras de piel sintética",
               "Rieles en el techo"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "boton_encendido": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 152 Nm. Cajuela 330 L (1,054 L con asientos plegados). Altura al piso sin carga (150 mm con carga)."
         },
@@ -1350,7 +1869,24 @@
               "Volante multifuncional",
               "Vestiduras de piel sintética",
               "Rieles en el techo"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 152 Nm. Cajuela 330 L (1,054 L con asientos plegados). Altura al piso sin carga (154 mm con carga)."
         }
@@ -1418,7 +1954,23 @@
               "Volante multifuncional",
               "Rieles en el techo",
               "2 puertos USB-A (1 delantero y 1 trasero)"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "torque_lbpie": {
@@ -1566,7 +2118,23 @@
               "Volante multifuncional",
               "Rieles en el techo",
               "2 puertos USB-A (1 delantero y 1 trasero)"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "torque_lbpie": {
@@ -1728,7 +2296,27 @@
               "Faros delanteros de halógeno",
               "Espejos exteriores con ajuste eléctrico",
               "Filtro de aire CN95"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": false,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 152 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,499 cm3)."
         },
@@ -1788,7 +2376,27 @@
               "Iluminación LED exterior",
               "Modos de manejo Eco, Comfort y Sport",
               "Función \"Follow Me Home\""
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": false,
+              "tablero_digital": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 152 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,499 cm3)."
         },
@@ -1849,7 +2457,27 @@
               "Techo corredizo",
               "Control de velocidad crucero",
               "Cajuela con apertura manos libres"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "carplay": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 152 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,499 cm3)."
         }
@@ -1923,7 +2551,40 @@
               "Cargador inductivo para smartphone",
               "Techo panorámico",
               "Llave inteligente"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Año modelo: la página del modelo y la portada de la ficha indican 2026, pero la nota legal de la misma ficha dice \"aplican para STARRAY 2025\" y el listado interno del sitio lo etiqueta 2025. Torque original 325 Nm. La ficha no indica número de cilindros (motor \"2.0T\", 1,969 cm3). Cajuela 650 L (1,610 L con asientos plegados). Altura al piso sin carga. La tarjeta de versión en la página dice \"Techo panorámico fijo\"; la ficha indica techo panorámico con vidrio corredizo frontal en ambas versiones."
         },
@@ -1985,7 +2646,40 @@
               "Cajuela con apertura eléctrica",
               "Cargador inductivo para smartphone",
               "Color exterior bi-tono"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 325 Nm. La ficha no indica número de cilindros (motor \"2.0T\", 1,969 cm3). Cajuela 650 L (1,610 L con asientos plegados). Altura al piso sin carga."
         }
@@ -2059,7 +2753,38 @@
               "Techo panorámico con vidrio corredizo frontal",
               "Cajuela con apertura eléctrica",
               "Cargador inductivo para smartphone"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Año modelo: la página del modelo y la ficha indican 2026; el listado interno del sitio lo etiqueta 2025. La ficha tiene columnas GL y GF; el sitio solo ofrece la versión \"GF BITONO\", para la que se tomaron los valores de la columna GF. Torque original 290 Nm. La ficha no indica número de cilindros (motor \"1.5T\", 1,499 cm3). Cajuela 571 L (1,271 L con asientos plegados). Altura al piso sin carga."
         }
@@ -2131,7 +2856,23 @@
               "Control crucero",
               "Rieles en el techo",
               "Luz de marcha diurna LED"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Año modelo: la página del modelo, la promoción vigente y la portada de la ficha indican 2026, pero la nota legal de la misma ficha dice \"aplican para GX3 PRO 2025\" y el listado interno del sitio lo etiqueta 2025. Torque original 140 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,498 cm3). Altura al piso sin carga. Peso: se conserva el de la ficha 2026 (1,180 kg); el manual del propietario enlazado en el sitio (edición 2023, no indica año modelo) da 1,145 kg de masa en orden de marcha para la versión manual."
         },
@@ -2192,7 +2933,23 @@
               "Botón de encendido y llave inteligente",
               "Modos de manejo Eco, Comfort y Sport",
               "Vidrios de un toque con función anti-aprisionamiento"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Torque original 140 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,498 cm3). Altura al piso sin carga."
         }
@@ -2266,7 +3023,39 @@
               "Asiento del conductor eléctrico con memoria",
               "Techo panorámico con vidrio corredizo frontal",
               "Cajuela con apertura eléctrica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Año modelo: la página del modelo, la promoción vigente y la ficha indican 2026; el listado interno del sitio lo etiqueta 2025. La ficha nombra la versión \"GF Suite\". Torque original 325 Nm (la tarjeta de versión en la página dice \"240 Nm\", cifra que coincide con la conversión a lb-pie). La ficha no indica número de cilindros (motor \"2.0T\", 1,969 cm3). Cajuela 227 L detrás de la 3a fila, 628 L con la 3a fila plegada y 2,360 L con 2a y 3a filas plegadas. Altura al piso sin carga (168 mm con carga)."
         }

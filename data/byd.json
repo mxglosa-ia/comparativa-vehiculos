@@ -75,7 +75,40 @@
               "Apertura eléctrica del maletero con sensor de patada",
               "Función de descarga VTOL",
               "Aire acondicionado de doble zona con bomba de calor"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -154,7 +187,26 @@
               "Función de carga reversible (VTOL)",
               "Cargador de pared de 7 kW",
               "4 altavoces"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -222,7 +274,26 @@
               "Entrada y encendido sin llave",
               "Función de carga reversible (VTOL)",
               "Cargador de pared de 7 kW"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -301,7 +372,28 @@
               "Luces delanteras LED",
               "Calefacción por bomba de calor",
               "6 altavoces"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -381,7 +473,40 @@
               "10 altavoces",
               "Aire acondicionado automático de zona dual con bomba de calor",
               "Cargador de pared de 7 kW (AC)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -450,7 +575,42 @@
               "Luz de ambiente interior multicolor",
               "Amortiguador de frecuencia variable y sistema iTAC",
               "Aire acondicionado automático de zona dual con bomba de calor"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -531,7 +691,38 @@
               "Aire acondicionado automático de doble zona",
               "Acceso y encendido sin llave",
               "Cargador de pared de 7 kW"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": false,
+              "techo": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -601,7 +792,38 @@
               "Función de descarga VTOL",
               "Limpiaparabrisas con sensor de lluvia",
               "Carga inalámbrica de 15 W"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -683,7 +905,31 @@
               "Aire acondicionado automático",
               "6 altavoces",
               "Cargador de pared de 7 kW"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -765,7 +1011,39 @@
               "Aire acondicionado de tres zonas",
               "Función de descarga VTOL",
               "Cargador de pared de 7 kW"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -846,7 +1124,31 @@
               "Aire acondicionado de tres zonas",
               "Apertura eléctrica del maletero",
               "Función de descarga VTOL"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -928,7 +1230,39 @@
               "Carga inalámbrica del móvil",
               "Apertura eléctrica del portón trasero",
               "Cargador de pared de 7 kW y función VTOL (220 V)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1009,7 +1343,41 @@
               "Aire acondicionado automático de zona dual",
               "Toma de corriente AC de 220 V y carga reversible (VTOL)",
               "Modos de terreno: lodo, arena y nieve"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": false,
+              "asientos_ventilados": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1079,7 +1447,41 @@
               "Jaula antivuelco en la batea",
               "Toma de corriente AC de 220 V y carga reversible (VTOL)",
               "Modos de terreno: lodo, arena y nieve"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "garantia": {
@@ -1160,7 +1562,28 @@
               "Aire acondicionado automático de zona dual",
               "6 altavoces",
               "Función de descarga VTOL y cargador de pared de 7 kW"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true
+            }
           },
           "fuentes": {
             "garantia": {

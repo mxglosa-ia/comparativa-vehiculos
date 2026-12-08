@@ -17,6 +17,11 @@ const TIPOS = ['Autos', 'SUVs y crossovers', 'Pickups', 'Vans, minivans y comerc
 let tipos = {};
 try { tipos = JSON.parse(readFileSync(join(carpeta, '_tipos.json'), 'utf8')); } catch { /* sin clasificación propia */ }
 
+// Lista fija de equipamiento comparable (sí / no / no publicado), igual para todas las marcas.
+let equipo = [];
+try { equipo = JSON.parse(readFileSync(join(carpeta, '_equipo.json'), 'utf8')).grupos ?? []; } catch { /* sin lista de equipamiento */ }
+const CLAVES_EQUIPO = new Set(equipo.flatMap((g) => g.items.map((i) => i.clave)));
+
 const avisos = [];
 const errores = [];
 const catalogo = [];
@@ -51,6 +56,14 @@ for (const archivo of readdirSync(carpeta).filter((f) => f.endsWith('.json') && 
       if (v.precio == null) avisos.push(`${donde} › ${v.nombre}: sin precio`);
       if (s.tipo_motorizacion != null && !MOTORIZACIONES.includes(s.tipo_motorizacion)) avisos.push(`${donde} › ${v.nombre}: motorización no reconocida "${s.tipo_motorizacion}"`);
       if (s.traccion != null && !TRACCIONES.includes(s.traccion)) avisos.push(`${donde} › ${v.nombre}: tracción no reconocida "${s.traccion}"`);
+      if (s.equipo != null) {
+        const limpio = {};
+        for (const [k, val] of Object.entries(typeof s.equipo === 'object' ? s.equipo : {})) {
+          if (CLAVES_EQUIPO.has(k) && (val === true || val === false)) limpio[k] = val;
+          else if (val != null) avisos.push(`${donde} › ${v.nombre}: equipo.${k} no válido (${JSON.stringify(val)}), se omite`);
+        }
+        if (Object.keys(limpio).length) s.equipo = limpio; else delete s.equipo;
+      }
       for (const k of NUMERICOS) {
         if (s[k] != null && !Number.isFinite(s[k])) { avisos.push(`${donde} › ${v.nombre}: ${k} no es número (${JSON.stringify(s[k])}), se deja vacío`); s[k] = null; }
       }
@@ -84,7 +97,8 @@ try {
   if (e.code !== 'ENOENT') errores.push(`Rendimiento de gobierno: ${e.message}`);
 }
 const seguro = (x) => JSON.stringify(x).split('<').join(String.fromCharCode(92) + 'u003c');
-const extras = `window.FUENTE_GOBIERNO = ${seguro(fuenteGobierno)};`;
+const extras = `window.FUENTE_GOBIERNO = ${seguro(fuenteGobierno)};
+window.EQUIPO = ${seguro(equipo)};`;
 
 const salida = `// Generado por tools/armar-catalogo.mjs. No editar a mano: edita data/<marca>.json y vuelve a generar.\nwindow.CATALOGO = ${JSON.stringify(catalogo)};\n${extras}\n`;
 writeFileSync(join(carpeta, 'catalogo.js'), salida, 'utf8');

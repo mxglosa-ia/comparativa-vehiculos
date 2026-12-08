@@ -118,3 +118,18 @@ El rendimiento del catálogo oficial de la CONUEE no se mezcla con el que public
 ```
 
 El generador solo aplica los cruces con `confianza: "alta"` y cuyo `anio` coincide con el año modelo. Un registro de 2026 no se usa para un modelo 2027.
+
+## Equipamiento comparable
+
+`specs.equipo` guarda, por versión, el equipamiento de la lista fija de `data/_equipo.json` (los mismos renglones para todas las marcas, cada uno con su criterio):
+
+```json
+"equipo": { "frenado_autonomo": true, "crucero_adaptativo": false, "camara_reversa": true }
+```
+
+- `true`: la ficha técnica o la página oficial de esa versión y año modelo lo indica como equipo de serie.
+- `false`: el documento oficial dice que esa versión no lo trae. Vale cuando la ficha lo marca con guion, «N/D» o «no disponible», o cuando la tabla por versión de la misma ficha lo lista solo para otras versiones del mismo modelo.
+- Clave omitida: la marca no lo publica para ese modelo. No se deduce un «no» de que el documento simplemente no lo mencione, ni un «sí» de lo que suele traer el segmento.
+- El equipo opcional o de paquete con costo no cuenta como `true`; se omite.
+
+Se captura en un archivo aparte y se integra con `node tools/equipo.mjs aplicar <archivo.json>`, que valida claves, modelos y nombres de versión. `node tools/equipo.mjs cobertura` muestra cuánto hay capturado por marca. Los renglones de texto libre `seguridad` y `equipamiento` se conservan como «destacados».

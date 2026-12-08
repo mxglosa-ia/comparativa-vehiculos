@@ -73,7 +73,20 @@
               "Aire acondicionado eléctrico",
               "1 puerto USB frontal",
               "Rieles en toldo"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 101 HP @ 5,500 rpm; torque 110 lb-ft @ 1,500-4,500 rpm; gasolina de 91 octanos mínimo. La ficha no publica peso ni número de cilindros. La ficha lista las medidas de neumático 205/55 R16 y 205/50 R17 en una sola celda; se asignó R16 a Comfort y R17 a Luxury por su posición bajo cada columna."
         },
@@ -133,7 +146,21 @@
               "Botón de encendido y sensor de proximidad para apertura y cierre de puertas",
               "Puertos USB: 2 frontales y 1 trasero",
               "Calipers color rojo y luz de cortesía al suelo en puertas delanteras"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 101 HP @ 5,500 rpm; torque 110 lb-ft @ 1,500-4,500 rpm; gasolina de 91 octanos mínimo. La ficha no publica peso ni número de cilindros. La ficha lista las medidas de neumático 205/55 R16 y 205/50 R17 en una sola celda; se asignó R16 a Comfort y R17 a Luxury por su posición bajo cada columna."
         }
@@ -205,7 +232,19 @@
               "Faros delanteros LED con encendido automático",
               "2 puertos USB delanteros",
               "Modos de manejo ECO / NORMAL / SPORT"
-            ]
+            ],
+            "equipo": {
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 144 HP @ 5,500 rpm; torque 154 lb-ft @ 1,750-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica un solo rendimiento para ambas versiones (CVT y DCT) y no indica el número de velocidades de la transmisión. Cajuela 340 L (1,225 L con asientos abatidos). La ficha no publica peso."
         },
@@ -265,7 +304,19 @@
               "Aire acondicionado táctil con salida de aire para la 2a fila",
               "Encendido remoto de motor y botón de encendido",
               "Puertos USB: 2 delanteros y 1 trasero tipo A"
-            ]
+            ],
+            "equipo": {
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 144 HP @ 5,500 rpm; torque 154 lb-ft @ 1,750-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica un solo rendimiento para ambas versiones (CVT y DCT) y no indica el número de velocidades de la transmisión. Cajuela 340 L (1,225 L con asientos abatidos). La ficha no publica peso."
         }
@@ -337,7 +388,19 @@
               "Faros delanteros LED con encendido automático",
               "2 puertos USB delanteros",
               "Modos de manejo ECO / NORMAL / SPORT"
-            ]
+            ],
+            "equipo": {
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El año modelo 2026 ya no aparece en el menú ni en el sitemap del sitio (el menú enlaza al 2027); su página (https://www.chirey.mx/autos/ice/tiggo-4-pro/) sigue publicada con ficha técnica 2026 pero sin sección de precios. Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"COMFORT\", clave CHITI4P2601). Potencia 144 HP @ 5,500 rpm; torque 154 lb-ft @ 1,750-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica un solo rendimiento para ambas versiones (CVT y DCT) y no indica el número de velocidades de la transmisión. Cajuela 340 L (1,225 L con asientos abatidos). La ficha no publica peso."
         },
@@ -397,7 +460,21 @@
               "Aire acondicionado táctil con salida de aire para la 2a fila",
               "Encendido remoto de motor y botón de encendido",
               "Puertos USB: 2 delanteros y 1 trasero tipo A"
-            ]
+            ],
+            "equipo": {
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "boton_encendido": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El año modelo 2026 ya no aparece en el menú ni en el sitemap del sitio (el menú enlaza al 2027); su página (https://www.chirey.mx/autos/ice/tiggo-4-pro/) sigue publicada con ficha técnica 2026 pero sin sección de precios. Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"LUXURY\", clave CHITI4P2602). Potencia 144 HP @ 5,500 rpm; torque 154 lb-ft @ 1,750-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica un solo rendimiento para ambas versiones (CVT y DCT) y no indica el número de velocidades de la transmisión. Cajuela 340 L (1,225 L con asientos abatidos). La ficha no publica peso."
         }
@@ -471,7 +548,32 @@
               "Aire acondicionado bi-zona con salida de aire para segunda fila",
               "Cajuela inteligente con apertura remota eléctrica",
               "Encendido remoto del motor"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 145 hp @ 5,500 rpm; torque 155 lb-ft @ 1,750-4,000 rpm. peso_kg corresponde al \"Peso vehicular total\" de la ficha. Cajuela 484 L (1,305 L con segunda fila abatida). Modos de manejo Eco / Normal / Sport. La ficha no publica número de cilindros. En el cotizador oficial el modelo aparece como \"TIGGO 7 ICE\" 2026."
         }
@@ -544,7 +646,26 @@
               "3 filas: 2a fila reclinable y deslizable, 3a fila abatible 50/50",
               "Luz ambiental multicolor",
               "Faros full LED con encendido automático"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 183 HP @ 5,500 rpm; torque 202 lb-ft @ 2,000-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica \"Capacidad de cajuela: 889 L\" sin aclarar la posición de la tercera fila, y 1,930 L con la segunda fila abatida. La ficha no publica peso. La versión Luxury no incluye las asistencias ADAS ni el techo panorámico (solo Premium)."
         },
@@ -606,7 +727,31 @@
               "Ajuste eléctrico del asiento delantero desde la 2a fila (Boss button)",
               "Aire acondicionado automático bi-zona con salidas para 2a y 3a fila",
               "Espejos laterales plegables eléctricamente y luces de niebla delanteras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Potencia 183 HP @ 5,500 rpm; torque 202 lb-ft @ 2,000-4,000 rpm; gasolina de 91 octanos mínimo. La ficha publica \"Capacidad de cajuela: 889 L\" sin aclarar la posición de la tercera fila, y 1,930 L con la segunda fila abatida. La ficha no publica peso."
         }
@@ -658,7 +803,8 @@
             "suspension_trasera": null,
             "bolsas_aire": null,
             "seguridad": [],
-            "equipamiento": []
+            "equipamiento": [],
+            "equipo": {}
           },
           "notas": "Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"1.6 T LUXURY\", clave CHITIG82701). El sitio no tiene página de modelo, ficha técnica ni imagen para el año modelo 2027 (la página del modelo y su ficha son 2026), por lo que las especificaciones quedan en null. tipo_motorizacion se toma del grupo \"Vehículos Gasolina\" del menú."
         },
@@ -698,7 +844,8 @@
             "suspension_trasera": null,
             "bolsas_aire": null,
             "seguridad": [],
-            "equipamiento": []
+            "equipamiento": [],
+            "equipo": {}
           },
           "notas": "Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"1.6 T PREMIUM\", clave CHITIG82702). El sitio no tiene página de modelo, ficha técnica ni imagen para el año modelo 2027 (la página del modelo y su ficha son 2026), por lo que las especificaciones quedan en null. tipo_motorizacion se toma del grupo \"Vehículos Gasolina\" del menú."
         }
@@ -773,7 +920,32 @@
               "Aire acondicionado automático bizona con salida de aire para segunda fila",
               "Cajuela inteligente con apertura remota eléctrica",
               "Batería LFP con función de descarga (CA 220V) y cargador de emergencia (CA 220V)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "autonomia_km es la autonomía eléctrica de la batería (100 km); autonomía combinada publicada: 1,200 km. Ni la ficha ni la página de este modelo indican el ciclo de homologación (NEDC/WLTP/CLTC). potencia_hp y torque_lbpie corresponden al motor eléctrico (201 HP @ 4,775-6,300 rpm; 229 lb-ft @ 0-4,775 rpm); el motor a gasolina entrega 134 HP @ 5,200 rpm y 162 lb-ft @ 2,500 rpm. El sitio no publica potencia combinada del sistema. peso_kg corresponde al \"Peso vehicular total\" de la ficha. Cajuela 565 L (1,396 L con segunda fila abatida). Velocidad máxima totalmente eléctrica 180 km/h. carga_rapida es el \"Tiempo de carga (30% a 80%)\" de la ficha; la página del modelo menciona además que la batería carga \"en solo 4 horas\"."
         },
@@ -813,7 +985,8 @@
             "suspension_trasera": null,
             "bolsas_aire": null,
             "seguridad": [],
-            "equipamiento": []
+            "equipamiento": [],
+            "equipo": {}
           },
           "notas": "Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"1.5T COMFORT\", clave CHIT7PV2602). Esta versión no aparece en la página del modelo ni en su ficha técnica (que solo cubren la versión Premium), por lo que las especificaciones quedan en null."
         }
@@ -865,7 +1038,8 @@
             "suspension_trasera": null,
             "bolsas_aire": null,
             "seguridad": [],
-            "equipamiento": []
+            "equipamiento": [],
+            "equipo": {}
           },
           "notas": "Año modelo, versión y precio de lista tomados del cotizador oficial (https://www.chirey.mx/forms/cotizador/; versión \"1.5T PREMIUM\", clave CHIT7PV2701). El sitio no tiene página de modelo, ficha técnica ni imagen para el año modelo 2027 (la página del modelo y su ficha son 2026), por lo que las especificaciones quedan en null."
         }
@@ -940,7 +1114,32 @@
               "Vestiduras de piel sintética; 3 filas de asientos (2+3+2)",
               "Aire acondicionado automático bizona con salida de aire para segunda fila",
               "Cargador de pared de 7 kW y cargador de emergencia 220V incluidos; puerto de carga tipo 2"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "hud": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "autonomia_km es la autonomía eléctrica (100 km, ciclo NEDC según la ficha y la página); autonomía combinada publicada: 1,200 km (NEDC). Una sección de la página del modelo menciona \"95 Km de autonomía EV\"; se usó el valor de la ficha. potencia_hp y torque_lbpie corresponden al motor eléctrico (201 HP @ 4,775-6,300 rpm; 229 lb-ft @ 0-4,775 rpm); el motor a gasolina entrega 134 HP @ 5,200 rpm y 162 lb-ft @ 2,500 rpm. El sitio no publica potencia combinada del sistema. peso_kg corresponde al \"Peso Vehicular Total\" de la ficha. cajuela_l es con las tres filas en uso (117 L); 889 L con la tercera fila abatida y 1,930 L con segunda y tercera abatidas. Velocidad máxima 180 km/h. Función de potencia externa 3.3 kW. La ficha no publica tiempo de carga ni rendimiento en ciudad/carretera."
         }

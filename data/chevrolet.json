@@ -73,7 +73,21 @@
               "Ventanas eléctricas con apertura desde control remoto",
               "Seguros eléctricos en todas las puertas",
               "Asientos traseros abatibles 60/40"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": false,
+              "android_auto": false,
+              "tablero_digital": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -180,7 +194,22 @@
               "Volante con controles de audio y ajuste de altura",
               "Ventanas eléctricas con apertura desde control remoto",
               "Asientos traseros abatibles 60/40"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -287,7 +316,22 @@
               "Aire acondicionado manual",
               "Sistema de audio de 4 bocinas",
               "Faros de halógeno con proyector y luces diurnas LED"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -394,7 +438,21 @@
               "Sistema de audio de 4 bocinas",
               "Faros de halógeno con proyector y luces diurnas LED",
               "Asientos traseros abatibles 60/40"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -510,7 +568,20 @@
               "Volante con controles de audio y ajuste de altura",
               "Asientos traseros de banca 100% abatibles",
               "Cajuela de 475 L"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "carplay": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -612,7 +683,20 @@
               "Asientos traseros abatibles 60/40",
               "Palanca de velocidades cubierta en piel",
               "Cajuela de 475 L"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -714,7 +798,19 @@
               "Faros de halógeno con proyector y luces diurnas LED",
               "Asientos traseros abatibles 60/40",
               "Cajuela de 475 L"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "vestiduras_piel": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -825,7 +921,23 @@
               "Asientos traseros abatibles 60/40",
               "Faros de halógeno",
               "Asientos en tela"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "techo": false,
+              "carplay": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -890,7 +1002,23 @@
               "Faros de halógeno",
               "Asientos en tela",
               "Descansabrazos delantero"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "techo": false,
+              "carplay": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -957,7 +1085,23 @@
               "Puerto USB de carga en 2.ª fila",
               "Controles de audio y teléfono al volante",
               "Aire acondicionado manual"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -1025,7 +1169,23 @@
               "Controles de audio y teléfono al volante",
               "Aire acondicionado manual",
               "Encendido remoto desde la app myChevrolet"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -1093,7 +1253,23 @@
               "Encendido remoto desde la app myChevrolet",
               "Faros de halógeno con proyector, luces diurnas y traseras LED",
               "Botón de encendido sin llave"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -1175,7 +1351,32 @@
               "Control crucero",
               "Rieles de techo",
               "Limpiaparabrisas con sensor de lluvia"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1264,7 +1465,31 @@
               "Acceso remoto sin llave y encendido con botón",
               "Rieles de techo",
               "Limpiaparabrisas con sensor de lluvia"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": false
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1349,7 +1574,32 @@
               "Spoiler trasero negro y líneas en rojo metálico",
               "Acceso remoto sin llave y encendido con botón",
               "Rieles de techo"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1446,7 +1696,32 @@
               "Control crucero",
               "Rieles de techo",
               "Limpiaparabrisas con sensor de lluvia"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1535,7 +1810,32 @@
               "Acceso remoto sin llave y encendido con botón",
               "Rieles de techo",
               "Limpiaparabrisas con sensor de lluvia"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1620,7 +1920,32 @@
               "Spoiler trasero negro y líneas en rojo metálico",
               "Acceso remoto sin llave y encendido con botón",
               "Rieles de techo"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -1714,7 +2039,29 @@
               "Faros de halógeno con luces diurnas LED y faros de niebla",
               "Barras de techo",
               "2.ª fila abatible 60/40"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -1811,7 +2158,29 @@
               "Faros de halógeno con luces diurnas LED y faros de niebla",
               "Barras de techo",
               "3.ª fila abatible 50/50 y 2.ª fila 60/40 reclinable"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": true,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -1907,7 +2276,29 @@
               "Sistema de audio de 6 bocinas (incluye 2 tweeters)",
               "Entrada sin llave en puertas y cajuela (PEPS)",
               "3.ª fila abatible 50/50 y 2.ª fila 60/40 reclinable"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -2005,7 +2396,29 @@
               "Sistema de audio de 6 bocinas (incluye 2 tweeters)",
               "Entrada sin llave en puertas y cajuela (PEPS)",
               "3.ª fila abatible 50/50 y 2.ª fila 60/40 reclinable"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -2117,7 +2530,31 @@
               "4 bocinas + 2 tweeters y 4 puertos USB",
               "Espejo retrovisor electrocrómico",
               "Rieles de techo decorativos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "pasajeros": {
@@ -2217,7 +2654,31 @@
               "4 bocinas + 2 tweeters y 4 puertos USB",
               "Espejo retrovisor electrocrómico",
               "Rieles de techo decorativos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "pasajeros": {
@@ -2327,7 +2788,28 @@
               "4 puertos USB y 6 bocinas",
               "Asientos en vinipiel negro",
               "Barras de techo en negro"
-            ]
+            ],
+            "equipo": {
+              "punto_ciego": false,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": false,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": false,
+              "sensor_lluvia": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2402,7 +2884,30 @@
               "Limpiaparabrisas con sensor de lluvia",
               "Espejo retrovisor electrocrómico",
               "OnStar con hotspot Wi-Fi (hasta 7 dispositivos)"
-            ]
+            ],
+            "equipo": {
+              "punto_ciego": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "techo": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2489,7 +2994,30 @@
               "6 bocinas y 4 puertos USB",
               "Freno de mano eléctrico",
               "Cancelación activa de sonido"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": false,
+              "clima_automatico": true,
+              "vestiduras_piel": false,
+              "asiento_electrico": false,
+              "asientos_calefactables": false,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2559,7 +3087,30 @@
               "Clúster multicolor de 8\"",
               "Aire acondicionado automático",
               "Faros LED con IntelliBeam y luces diurnas"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": false,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -2641,7 +3192,32 @@
               "Sistema de entrada sin llave",
               "6 bocinas y 4 puertos USB",
               "4 modos de manejo: ECO, ECO+, Normal y Deportivo"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": true,
+              "techo": false,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "pasajeros": {
@@ -2736,7 +3312,32 @@
               "Asiento del conductor con ajuste eléctrico de 6 vías",
               "Cajuela eléctrica",
               "6 bocinas y 4 puertos USB"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "pasajeros": {
@@ -2843,7 +3444,31 @@
               "Faros LED con IntelliBeam",
               "Cargador portátil dual de alta potencia (110 V / 220 V)",
               "Acceso con llave inteligente y encendido remoto"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio también lista este modelo en la categoría «Eléctricos». Autonomía: \"desde 513 km\" por carga completa, ciclo EPA. Potencia publicada como 180 kW (241 HP). El sitio no publica la capacidad de la batería en kWh (solo \"batería de 10 módulos\"). Volumen de cajuela de 1,620 L con la 2.ª fila abatida. Garantía de batería: 8 años o 160,000 km."
         },
@@ -2906,7 +3531,31 @@
               "Faros LED con IntelliBeam",
               "Cargador portátil dual de alta potencia (110 V / 220 V)",
               "Acceso con llave inteligente y encendido remoto"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "clima_automatico": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Autonomía: \"desde 513 km\" por carga completa, ciclo EPA. Potencia publicada como 180 kW (241 HP). El sitio no publica la capacidad de la batería en kWh (solo \"batería de 10 módulos\"). Volumen de cajuela de 1,620 L con la 2.ª fila abatida. Garantía de batería: 8 años o 160,000 km. Misma ficha que RS; cambia la pintura bitono."
         }
@@ -2981,7 +3630,26 @@
               "Sistema Smart Slide y 3.ª fila plegable 60/40",
               "Sistema de sonido con 6 bocinas",
               "Faros con iluminación LED"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "vestiduras_piel": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "La página 2027 no enlaza ficha técnica en PDF y su sección de equipamiento está vacía; los datos provienen de la página del modelo. Cajuela: 651.2 L detrás de la 3.ª fila; hasta 1,603 L con la 3.ª fila abatida y 2,764 L con la 2.ª fila abatida. Tanque: el manual 2027 indica 73.0 L con tracción delantera y 82.0 L con tracción en las cuatro ruedas; como el sitio no publica la tracción de la versión 2027, se dejó en null."
         }
@@ -3056,7 +3724,37 @@
               "Cargador inalámbrico para smartphone",
               "OnStar 4G LTE con hotspot Wi-Fi (7 dispositivos)",
               "Faros LED con IntelliBeam"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -3138,7 +3836,20 @@
               "OnStar 4G LTE con hotspot Wi-Fi (hasta 7 dispositivos)",
               "Volante deportivo calefactable",
               "Iluminación exterior 100% LED"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "techo": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true
+            }
           },
           "notas": "El sitio también lista este modelo en la categoría «Eléctricos». La página 2026 no enlaza ficha técnica en PDF; los datos provienen de la página del modelo y de su sección de equipamiento. Autonomía: \"desde 449 km\" por carga completa, ciclo EPA. El sitio no publica la capacidad de la batería en kWh. En la lista de precios aparece como \"Blazer EV\" (versión única RS)."
         }
@@ -3212,7 +3923,31 @@
               "Cargador inalámbrico",
               "2.ª fila de banca 60/40 y 3.ª fila 60/40 abatibles eléctricamente",
               "Estribos laterales fijos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "El sitio indica \"733 L de carga máxima y capacidad para hasta 8 pasajeros\" a nivel modelo; se registró en cajuela_l. Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         },
@@ -3274,7 +4009,31 @@
               "Cargador inalámbrico",
               "2.ª fila tipo capitán y 3.ª fila 60/40 abatibles eléctricamente",
               "Paquete Off-Road: skid plate, ganchos de arrastre rojos y bloqueo de diferencial"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Pasajeros: la ficha indica 2.ª fila tipo capitán pero no publica el número de plazas de esta versión. El sitio indica \"733 L de carga máxima y capacidad para hasta 8 pasajeros\" a nivel modelo; se registró en cajuela_l. Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         },
@@ -3336,7 +4095,31 @@
               "Asientos frontales ventilados y calefactables",
               "Estribos laterales retráctiles y cajuela con apertura electrónica",
               "2.ª fila tipo capitán y 3.ª fila 60/40 abatibles eléctricamente"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Pasajeros: la ficha indica 2.ª fila tipo capitán pero no publica el número de plazas de esta versión. El sitio indica \"733 L de carga máxima y capacidad para hasta 8 pasajeros\" a nivel modelo; se registró en cajuela_l. Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         }
@@ -3411,7 +4194,32 @@
               "Cargador inalámbrico",
               "2.ª y 3.ª fila abatibles eléctricamente",
               "Rieles de techo cromados y estribos laterales fijos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": false,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Tracción publicada: 4x2 (el sitio no especifica el eje motriz y el esquema no admite \"4x2\"; se dejó en null). Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         },
@@ -3474,7 +4282,32 @@
               "Cargador inalámbrico",
               "Techo panorámico",
               "Control de remolque con freno integrado y sistema de remolque"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": false,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         },
@@ -3537,7 +4370,32 @@
               "Techo panorámico",
               "Estribos laterales retráctiles y cajuela con apertura electrónica",
               "Asistente en descenso de pendientes y control de remolque con freno integrado"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Tanque: el manual 2026 (común a Tahoe y Suburban) indica 90.8 L para distancia entre ejes corta y 106.0 L para la larga, sin nombrar el modelo en la tabla; se dejó en null."
         }
@@ -3604,7 +4462,19 @@
               "Ventanas eléctricas, conductor con bajada express",
               "Faros de halógeno",
               "Dirección hidráulica"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "sensores_traseros": false,
+              "control_estabilidad": false,
+              "asistente_pendiente": false,
+              "llave_inteligente": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -3713,7 +4583,19 @@
               "Ventanas eléctricas, conductor con bajada express",
               "Luces de niebla traseras",
               "Escalones de acceso a la caja"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "sensores_traseros": true,
+              "control_estabilidad": false,
+              "asistente_pendiente": false,
+              "llave_inteligente": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -3824,7 +4706,20 @@
               "Caja de carga con 6 ganchos de sujeción y seguro en puerta",
               "Desempañador trasero",
               "Luces de niebla traseras"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -3936,7 +4831,22 @@
               "Asientos en tela gris, conductor con ajuste de 6 vías",
               "Faros de halógeno",
               "Dirección hidráulica"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": false,
+              "control_estabilidad": false,
+              "asistente_pendiente": false,
+              "isofix": false,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -4037,7 +4947,22 @@
               "Asientos en tela gris, conductor con ajuste de 6 vías",
               "Luces de niebla traseras",
               "Dirección hidráulica"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": true,
+              "control_estabilidad": false,
+              "asistente_pendiente": false,
+              "isofix": false,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": false,
+              "vestiduras_piel": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -4140,7 +5065,22 @@
               "Asientos en tela gris",
               "Desempañador trasero",
               "Luces de niebla traseras"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "llave_inteligente": false,
+              "boton_encendido": false,
+              "clima_automatico": false,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": false,
+              "android_auto": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -4241,7 +5181,23 @@
               "Spray-on bedliner",
               "Dirección electroasistida",
               "Llantas todo terreno 245/70R16"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -4349,7 +5305,26 @@
               "Luces diurnas LED y faros con encendido automático",
               "Barras de techo y parrilla cromada",
               "Cristales eléctricos de un toque en las 4 puertas"
-            ]
+            ],
+            "equipo": {
+              "punto_ciego": false,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": false,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -4417,7 +5392,27 @@
               "Parrilla RS en negro alto brillo",
               "Caja de carga con cubierta de lona, bedliner y lámpara",
               "6 bocinas (2 frontales, 2 traseras y 2 tweeters)"
-            ]
+            ],
+            "equipo": {
+              "punto_ciego": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": false,
+              "vestiduras_piel": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -4501,7 +5496,17 @@
               "Faros Intellibeam",
               "Asiento delantero tipo banca con descansabrazos plegable",
               "2 ganchos de arrastre delanteros"
-            ]
+            ],
+            "equipo": {
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "salidas_aire_traseras": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Tracción publicada: 4x2 (el sitio no especifica el eje motriz y el esquema no admite \"4x2\"; se dejó en null). Transmisión: la ficha técnica marca automática de 10 velocidades de serie; la página de versiones del sitio menciona 8 velocidades para Cabina Regular (se tomó la ficha). Ancho publicado sin espejos. La ficha no indica unidad para el peso vehicular (se asume kg); peso bruto vehicular 3,084. Volumen de la caja: 2,031 L."
         },
@@ -4562,7 +5567,17 @@
               "Asiento delantero tipo banca con descansabrazos plegable",
               "2 ganchos de arrastre delanteros",
               "Modos de manejo Normal y Nieve"
-            ]
+            ],
+            "equipo": {
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "salidas_aire_traseras": false,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "rines_aluminio": false
+            }
           },
           "notas": "Transmisión: la ficha técnica marca automática de 10 velocidades de serie; la página de versiones del sitio menciona 8 velocidades para Cabina Regular (se tomó la ficha). Ancho publicado sin espejos. La ficha no indica unidad para el peso vehicular (se asume kg); peso bruto vehicular 3,130. Volumen de la caja: 2,031 L."
         },
@@ -4623,7 +5638,18 @@
               "Asientos traseros abatibles 60/40",
               "Faros Intellibeam",
               "Caja de acero Durabed con Spray-On Bedliner y 12 arillos"
-            ]
+            ],
+            "equipo": {
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "clima_automatico": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": false,
+              "carplay": true,
+              "android_auto": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Ancho publicado sin espejos. La ficha no indica unidad para el peso vehicular (se asume kg); peso bruto vehicular 3,221. Volumen de la caja: 1,781 L."
         }
@@ -4697,7 +5723,28 @@
               "Bloqueo automático del diferencial trasero",
               "Control crucero",
               "Llantas All-Terrain y estribos fijos"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": false,
+              "mantenimiento_carril": true,
+              "camara_reversa": true,
+              "camara_360": false,
+              "tpms": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -4766,7 +5813,31 @@
               "Llantas Mud Terrain de 33\"",
               "Chasis off-road con placas protectoras (28.4 cm de distancia al piso)",
               "Modos de manejo Normal, Remolque, Off-Road, Terrain y Baja"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "crucero_adaptativo": true,
+              "mantenimiento_carril": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "tpms": true,
+              "llave_inteligente": true,
+              "boton_encendido": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -4846,7 +5917,30 @@
               "Faros IntelliBeam",
               "Caja Durabed con Spray-On Bedliner y 12 arillos",
               "Encendido remoto del motor"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": false,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": false,
+              "tablero_digital": true,
+              "faros_niebla": false,
+              "rines_aluminio": true
+            }
           },
           "notas": "Capacidades tomadas de la ficha técnica (832 kg de carga, 4,354 kg de arrastre); la página de versiones del sitio indica 934 kg de carga y 4,173 kg de arrastre."
         },
@@ -4908,7 +6002,31 @@
               "Escape dual y faros de niebla",
               "Estribos fijos en color negro",
               "Asistente en descenso de pendientes"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": false,
+              "techo": false,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Capacidades tomadas de la ficha técnica (753 kg de carga, 4,218 kg de arrastre); la página de versiones del sitio indica 853 kg de carga y 4,218 kg de arrastre."
         },
@@ -4971,7 +6089,32 @@
               "Volante calefactable con ajuste eléctrico",
               "Pantalla táctil de 13.4\" y clúster de 12.3\"",
               "Sistema avanzado de remolque"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Capacidades tomadas de la ficha técnica (616 kg de carga, 4,218 kg de arrastre); la página de versiones del sitio indica 853 kg de carga y 4,173 kg de arrastre."
         },
@@ -5034,7 +6177,32 @@
               "Pantalla táctil de 13.4\" y clúster de 12.3\"",
               "Cargador inalámbrico para smartphone",
               "Puerta de batea con apertura y cierre eléctrico"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": false,
+              "sensores_delanteros": false,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "cajuela_electrica": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Capacidades tomadas de la ficha técnica (526 kg de carga, 3,992 kg de arrastre); la página de versiones del sitio indica 689 kg de carga y 3,992 kg de arrastre. Ángulos publicados: aproximación 31.8°, salida 23.4°, quiebre 23.3°."
         },
@@ -5097,7 +6265,32 @@
               "Quemacocos eléctrico de 3 posiciones",
               "Asientos frontales ventilados y calefactables",
               "Pantalla táctil de 13.4\" y clúster de 12.3\""
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "salidas_aire_traseras": true,
+              "vestiduras_piel": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "techo": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "faros_niebla": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Capacidades tomadas de la ficha técnica (526 kg de carga, 4,218 kg de arrastre); la página de versiones del sitio indica 689 kg de carga y 3,992 kg de arrastre. Ángulos publicados: aproximación 31.8°, salida 23.4°, quiebre 23.3°."
         }
@@ -5165,7 +6358,15 @@
               "Seguros eléctricos y ventanas manuales",
               "Faros de halógeno con ajuste de altura",
               "Llave con control remoto"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "llave_inteligente": false,
+              "clima_automatico": false,
+              "vestiduras_piel": false,
+              "faros_led": false,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "traccion": {
@@ -5277,7 +6478,19 @@
               "Iluminación LED en el área de carga",
               "Modo de manejo Flex-Ride (normal y nieve)",
               "Volante con ajuste de altura y controles de audio"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "tpms": true,
+              "clima_automatico": false,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": true,
+              "rines_aluminio": false
+            }
           },
           "fuentes": {
             "traccion": {
@@ -5376,7 +6589,16 @@
               "Iluminación LED del compartimento de carga",
               "Modos de manejo Flex-Ride",
               "Conector Tipo 2 con adaptador de CCS1 a Tipo 2"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "tpms": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -5463,7 +6685,16 @@
               "Iluminación LED del compartimento de carga",
               "Modos de manejo Flex-Ride",
               "Conector Tipo 2 con adaptador de CCS1 a Tipo 2"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "tpms": true,
+              "carplay": true,
+              "android_auto": true,
+              "tablero_digital": false,
+              "faros_led": true,
+              "faros_niebla": true
+            }
           },
           "fuentes": {
             "largo_mm": {
@@ -5560,7 +6791,16 @@
               "Cargador inalámbrico para smartphone",
               "Techos removibles (transparente y al color de la carrocería)",
               "Modos de manejo Tour, Sport, Track, My Mode y Z-Mode"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "vestiduras_piel": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -5625,7 +6865,16 @@
               "Clúster reconfigurable de 14\" y pantalla auxiliar de 6.6\"",
               "Audio Bose de 14 bocinas con cancelación de ruido",
               "Asientos GT2 forrados en piel napa"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "vestiduras_piel": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -5690,7 +6939,16 @@
               "Clúster reconfigurable de 14\" y pantalla auxiliar de 6.6\"",
               "Audio Bose de 14 bocinas con cancelación de ruido",
               "Asientos GT2 forrados en piel napa"
-            ]
+            ],
+            "equipo": {
+              "camara_reversa": true,
+              "control_estabilidad": true,
+              "vestiduras_piel": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -5772,7 +7030,26 @@
               "Panel de techo desmontable en fibra de carbono visible",
               "Aire acondicionado automático de doble zona",
               "OnStar con conectividad 5G y Wi-Fi"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "tpms": true,
+              "clima_automatico": true,
+              "clima_bizona": true,
+              "asiento_electrico": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -5853,7 +7130,28 @@
               "Paquete aerodinámico de fibra de carbono (hasta 545 kg de carga aerodinámica)",
               "Llantas Michelin Pilot Sport Cup 2R",
               "OnStar con conectividad 5G y Wi-Fi"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true,
+              "rines_aluminio": true
+            }
           },
           "notas": "Peso publicado como \"peso en seco\" (1,588 kg). Ancho sin espejos. Cajuela: \"volumen de carga\" de 356.8 L. La ficha no indica el número de bolsas de aire (solo \"frontales para conductor y pasajero\"). Vía delantera 1,685 mm y trasera 1,678 mm."
         }
@@ -5915,7 +7213,14 @@
               "Control de tracción de alto desempeño (PTM) con PTM Pro",
               "Modos de manejo Tour, Sport, Track, Weather, MyMode y Z-Mode",
               "Paquete Z07 Performance disponible (frenos carbocerámicos y spoiler exclusivo)"
-            ]
+            ],
+            "equipo": {
+              "control_estabilidad": true,
+              "vestiduras_piel": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -6002,7 +7307,27 @@
               "Sistema de elevación delantera con memoria",
               "Dos cargadores inalámbricos",
               "Performance Data & Video Recorder (PDR)"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "trafico_cruzado": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "asiento_electrico": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "carplay": true,
+              "android_auto": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "faros_led": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -6078,7 +7403,18 @@
               "Control de tracción de alto desempeño (PTM) con PTM Pro",
               "Performance Data Recorder integrado",
               "Paquete ZTK Performance disponible"
-            ]
+            ],
+            "equipo": {
+              "frenado_autonomo": true,
+              "mantenimiento_carril": true,
+              "camara_reversa": true,
+              "camara_360": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -6162,7 +7498,18 @@
               "Asientos de competencia calefactables y ventilados",
               "Techo removible transparente",
               "Cargador inalámbrico para smartphone"
-            ]
+            ],
+            "equipo": {
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "camara_reversa": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true,
+              "rines_aluminio": true
+            }
           },
           "fuentes": {
             "tanque_l": {
@@ -6240,7 +7587,20 @@
               "Vectorización de torque por frenado regenerativo",
               "Head-Up Display a color reconfigurable",
               "OnStar con asistencia en seguridad 24/7"
-            ]
+            ],
+            "equipo": {
+              "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "camara_reversa": true,
+              "sensores_traseros": true,
+              "sensores_delanteros": true,
+              "control_estabilidad": true,
+              "asientos_calefactables": true,
+              "asientos_ventilados": true,
+              "cargador_inalambrico": true,
+              "tablero_digital": true,
+              "hud": true
+            }
           },
           "fuentes": {
             "torque_lbpie": {
