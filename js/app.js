@@ -33,7 +33,7 @@
     const c = norm(categoria);
     if (/pick/.test(c)) return 'Pickups';
     if (/suv|crossover|camioneta|todoterreno|4x4/.test(c)) return 'SUVs y crossovers';
-    if (/\bvan(s)?\b|comercial|carga|trabajo|chasis|flotilla/.test(c)) return 'Vans, minivans y comerciales';
+    if (/\b(mini)?van(s)?\b|comercial|carga|trabajo|chasis|flotilla/.test(c)) return 'Vans, minivans y comerciales';
     if (/deportiv|performance|sport/.test(c)) return 'Deportivos';
     if (/sedan|auto|hatch|compact|coche|carro/.test(c)) return 'Autos';
     if (/electri|hibrid|energ|\bev\b|phev/.test(c)) return 'Electrificados';
@@ -323,12 +323,34 @@
 
   const vacio = (v) => v == null || v === '' || (Array.isArray(v) && !v.length);
 
+  // Fuente de un dato cuando no viene de la ficha técnica ni de la página del modelo.
+  const ETIQUETAS = Object.fromEntries(SECCIONES.flatMap(([, campos]) => campos.map(([clave, etq]) => [clave, etq])));
+  ETIQUETAS.garantia = 'Garantía';
+  const TIPOS_FUENTE = { manual: 'Manual', catalogo: 'Catálogo', sitio: 'Sitio oficial', gobierno: 'Gobierno' };
+  const fuenteValida = (f) => f && typeof f === 'object' && Object.hasOwn(TIPOS_FUENTE, f.tipo);
+  const marcaFuente = (f) => (fuenteValida(f)
+    ? ` <span class="fte fte-${f.tipo}" title="${esc(f.detalle || TIPOS_FUENTE[f.tipo])}">${TIPOS_FUENTE[f.tipo]}</span>` : '');
+  function listaFuentes(v) {
+    const grupos = new Map();
+    for (const [campo, f] of Object.entries(v.fuentes || {})) {
+      if (!fuenteValida(f)) continue;
+      const llave = `${f.tipo}|${f.detalle || ''}|${f.url || ''}`;
+      if (!grupos.has(llave)) grupos.set(llave, { f, campos: [] });
+      grupos.get(llave).campos.push(ETIQUETAS[campo] || campo);
+    }
+    if (!grupos.size) return '<span class="nd">—</span>';
+    return `<ul class="fuentes">${[...grupos.values()].map(({ f, campos }) => {
+      const u = urlOk(f.url);
+      return `<li><b>${esc(campos.join(', '))}:</b> ${esc(f.detalle || TIPOS_FUENTE[f.tipo])}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ver ↗</a>` : ''}</li>`;
+    }).join('')}</ul>`;
+  }
+
   function tablaComparativa(items, modo, soloDif) {
     const n = items.length;
     const vs = items.map((it) => it.m.versiones[it.vi] || it.m.versiones[0]);
     const comparar = modo === 'comparador';
 
-    const fila = (etq, valores, fmt, criterio, clase) => {
+    const fila = (etq, valores, fmt, criterio, clase, clave) => {
       if (valores.every(vacio)) return '';
       if (soloDif && n > 1 && valores.every((v) => JSON.stringify(v ?? null) === JSON.stringify(valores[0] ?? null))) return '';
       let mejor = null;
@@ -336,7 +358,22 @@
       if (criterio && n > 1 && nums.length > 1 && new Set(nums).size > 1) mejor = criterio === 'max' ? Math.max(...nums) : Math.min(...nums);
       return `<tr${clase ? ` class="${clase}"` : ''}><th scope="row">${esc(etq)}</th>${valores.map((v, i) => (vacio(v)
         ? '<td><span class="nd">—</span></td>'
-        : `<td${mejor != null && v === mejor ? ' class="mejor"' : ''}>${fmt(v, i)}</td>`)).join('')}</tr>`;
+        : `<td${mejor != null && v === mejor ? ' class="mejor"' : ''}>${fmt(v, i)}${clave ? marcaFuente(vs[i].fuentes?.[clave]) : ''}</td>`)).join('')}</tr>`;
+    };
+
+    // Rendimiento del catálogo oficial de gobierno: va en renglones aparte porque es una prueba de laboratorio
+    // igual para todas las marcas, y no debe mezclarse con el rendimiento que publica cada marca.
+    const seccionGobierno = () => {
+      const gob = vs.map((v) => (v.gobierno && typeof v.gobierno === 'object' ? v.gobierno : {}));
+      const filas = [['ciudad', 'Ciudad'], ['carretera', 'Carretera'], ['combinado', 'Combinado']]
+        .map(([k, etq]) => fila(etq, gob.map((g) => g[k]), conUnidad('km/l'), 'max')).join('');
+      if (!filas) return '';
+      const origen = `<tr><th scope="row">Registro oficial</th>${gob.map((g) => {
+        if (!g.registro) return '<td><span class="nd">—</span></td>';
+        const u = urlOk(g.url);
+        return `<td><span class="nd">«${esc(g.registro)}», catálogo ${esc(g.anio)}</span>${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ver ↗</a>` : ''}</td>`;
+      }).join('')}</tr>`;
+      return `<tr class="sec sec-gob"><th colspan="${n + 1}">Rendimiento según el gobierno · CONUEE, prueba de laboratorio</th></tr>${filas}${origen}`;
     };
 
     let cuerpo = '';
@@ -355,19 +392,22 @@
     cuerpo += fila('Promoción o nota de precio', vs.map((v) => v.precio_nota), texto);
 
     for (const [titulo, campos] of SECCIONES) {
-      const filas = campos.map(([clave, etq, fmt, criterio]) => fila(etq, vs.map((v) => v.specs[clave]), fmt, criterio)).join('');
+      const filas = campos.map(([clave, etq, fmt, criterio]) => fila(etq, vs.map((v) => v.specs[clave]), fmt, criterio, null, clave)).join('');
       if (filas) cuerpo += `<tr class="sec"><th colspan="${n + 1}">${esc(titulo)}</th></tr>${filas}`;
+      if (titulo === 'Consumo y autonomía') cuerpo += seccionGobierno();
     }
 
     let extra = fila('Notas', vs.map((v) => v.notas), texto);
     if (comparar) {
-      extra += fila('Garantía', items.map((it) => it.m.garantia), texto);
+      extra += fila('Garantía', items.map((it) => it.m.garantia), texto, null, null, 'garantia');
       extra += `<tr><th scope="row">Fuente oficial</th>${items.map((it) => {
         const p = urlOk(it.m.url_fuente); const f = urlOk(it.m.url_ficha);
         const enlaces = [p && `<a href="${esc(p)}" target="_blank" rel="noopener noreferrer">Página del modelo ↗</a>`, f && `<a href="${esc(f)}" target="_blank" rel="noopener noreferrer">Ficha técnica ↗</a>`].filter(Boolean);
         return `<td>${enlaces.join('<br>') || '<span class="nd">—</span>'}<br><span class="nd">Consultado el ${fecha(it.m.capturado)}</span></td>`;
       }).join('')}</tr>`;
     }
+    const hayFuentes = vs.some((v) => Object.values(v.fuentes || {}).some(fuenteValida));
+    if (hayFuentes) extra += `<tr><th scope="row">Datos tomados de otra fuente</th>${vs.map((v) => `<td>${listaFuentes(v)}</td>`).join('')}</tr>`;
     if (extra) cuerpo += `<tr class="sec"><th colspan="${n + 1}">Más información</th></tr>${extra}`;
 
     const cabeza = items.map((it, pos) => {
@@ -388,7 +428,7 @@
       </th>`;
     }).join('');
 
-    return `<div class="tabla-caja"><table class="comp"><thead><tr><th>${comparar ? 'Vehículo' : 'Versión'}</th>${cabeza}</tr></thead><tbody>${cuerpo}</tbody></table></div>`;
+    return `<div class="tabla-caja"><table class="comp"><thead><tr><th>${comparar ? 'Vehículo' : 'Versión'}</th>${cabeza}</tr></thead><tbody>${cuerpo}</tbody></table></div>${hayFuentes ? '<p class="leyenda">Las etiquetas <span class="fte fte-manual">Manual</span> <span class="fte fte-catalogo">Catálogo</span> <span class="fte fte-sitio">Sitio oficial</span> marcan datos que no vienen de la ficha técnica sino de otro documento del sitio oficial de la marca. El detalle de cada fuente está al final de la tabla.</p>' : ''}`;
   }
 
   /* ---------- Ficha de modelo ---------- */
@@ -622,6 +662,13 @@
       const u = urlOk(b.sitio);
       return `${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(b.marca)}</a>` : esc(b.marca)} (${fecha(b.capturado)})`;
     }).join(' · ')}.`;
+  }
+
+  const g = window.FUENTE_GOBIERNO;
+  if (pie && g && urlOk(g.url)) {
+    const p = document.createElement('p');
+    p.innerHTML = `Rendimiento según el gobierno: <a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.nombre)}</a>, consultado el ${fecha(g.capturado)}. Son valores de prueba de laboratorio, iguales en método para todas las marcas y no ajustados al uso real. Algunas marcas publican esta misma cifra y otras una ajustada, más baja; por eso el rendimiento de gobierno solo debe compararse contra el de gobierno de otro vehículo. No todos los modelos aparecen en el catálogo oficial y solo se muestra cuando el registro corresponde al mismo año modelo y a la misma versión.`;
+    pie.after(p);
   }
 
   render(false);

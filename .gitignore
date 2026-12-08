@@ -1,2 +1,4 @@
 .claude/
 publicar/
+# Copia completa del catálogo CONUEE: se queda local; el sitio solo publica las cifras citadas en _gobierno_cruce.json
+data/_gobierno.json

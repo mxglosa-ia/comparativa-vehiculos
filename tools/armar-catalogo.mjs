@@ -60,12 +60,38 @@ for (const archivo of readdirSync(carpeta).filter((f) => f.endsWith('.json') && 
   catalogo.push({ ...marca, modelos });
 }
 
-const salida = `// Generado por tools/armar-catalogo.mjs. No editar a mano: edita data/<marca>.json y vuelve a generar.\nwindow.CATALOGO = ${JSON.stringify(catalogo)};\n`;
+// Rendimiento del catálogo oficial de gobierno (CONUEE), cruzado por versión en data/_gobierno_cruce.json, que también cita la fuente.
+// Solo se aplican los cruces de confianza alta y del mismo año modelo.
+let fuenteGobierno = null;
+try {
+  const cruce = JSON.parse(readFileSync(join(carpeta, '_gobierno_cruce.json'), 'utf8'));
+  const porId = new Map(catalogo.flatMap((b) => b.modelos.map((m) => [m.id, m])));
+  const num = (x) => (Number.isFinite(x) ? x : null);
+  let aplicados = 0;
+  for (const c of cruce.cruces ?? []) {
+    const m = porId.get(c.id);
+    const v = m?.versiones?.find((x) => x.nombre === c.version);
+    if (!v) { avisos.push(`_gobierno_cruce.json: no existe ${c.id} › ${c.version}`); continue; }
+    if (c.confianza !== 'alta' || c.anio !== m.anio) continue;
+    const g = { ciudad: num(c.ciudad), carretera: num(c.carretera), combinado: num(c.combinado), registro: c.registro, anio: c.anio, url: c.url };
+    if (g.ciudad == null && g.carretera == null && g.combinado == null) continue;
+    v.gobierno = g;
+    aplicados++;
+  }
+  if (aplicados) fuenteGobierno = { nombre: cruce.fuente?.nombre, url: cruce.fuente?.url, capturado: cruce.fuente?.capturado };
+  console.log(`Rendimiento de gobierno aplicado a ${aplicados} versiones.`);
+} catch (e) {
+  if (e.code !== 'ENOENT') errores.push(`Rendimiento de gobierno: ${e.message}`);
+}
+const seguro = (x) => JSON.stringify(x).split('<').join(String.fromCharCode(92) + 'u003c');
+const extras = `window.FUENTE_GOBIERNO = ${seguro(fuenteGobierno)};`;
+
+const salida = `// Generado por tools/armar-catalogo.mjs. No editar a mano: edita data/<marca>.json y vuelve a generar.\nwindow.CATALOGO = ${JSON.stringify(catalogo)};\n${extras}\n`;
 writeFileSync(join(carpeta, 'catalogo.js'), salida, 'utf8');
 
 // Versión para compartir: toda la app (estilos, programa y datos) en un solo archivo HTML.
 const cierre = (texto) => texto.replace(/<\/(script|style)/gi, '<\\/$1');
-const datos = `window.CATALOGO = ${JSON.stringify(catalogo).replace(/</g, '\\u003c')};`;
+const datos = `window.CATALOGO = ${seguro(catalogo)};\n${extras}`;
 const piezas = [
   ['<link rel="stylesheet" href="css/estilos.css">', `<style>\n${cierre(readFileSync(join(raiz, 'css', 'estilos.css'), 'utf8'))}\n</style>`],
   ['<script src="data/catalogo.js"></script>', `<script>${datos}</script>`],

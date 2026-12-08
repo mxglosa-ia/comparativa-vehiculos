@@ -15,7 +15,7 @@
       "url_fuente": "https://www.byd.com/mx/car/sealion-7-ev",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/Flyer%20MX-%20BYD%20SEALION%207%20flyer-ES-20260911-.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/order/sealion-7-ev/pc/sealion7-atlantis-grey-wheel-pc.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "AWD",
@@ -77,7 +77,14 @@
               "Aire acondicionado de doble zona con bomba de calor"
             ]
           },
-          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). Autonomía ciclo WLTC. Potencia y torque: suma de los motores delantero y trasero publicados (F:160/T:230 kW; F:310/T:380 N·m = 390 kW / 690 N·m); la ficha no publica cifra combinada. Altura libre al suelo con carga completa. Cajuela trasera 500 L; maletero delantero 58 L. Velocidad máxima 215 km/h. Nombre en configurador: \"SEALION 7 AWD 456km\". Número de pasajeros no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). Autonomía ciclo WLTC. Potencia y torque: suma de los motores delantero y trasero publicados (F:160/T:230 kW; F:310/T:380 N·m = 390 kW / 690 N·m); la ficha no publica cifra combinada. Altura libre al suelo con carga completa. Cajuela trasera 500 L; maletero delantero 58 L. Velocidad máxima 215 km/h. Nombre en configurador: \"SEALION 7 AWD 456km\". Número de pasajeros no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Segunda pasada: ningún documento del sitio oficial (ficha, página del modelo, configurador, legales) publica potencia o torque de sistema para SEALION 7; se conserva la suma de motores. Tampoco se publican transmisión, peso ni número de pasajeros."
         }
       ]
     },
@@ -89,7 +96,7 @@
       "url_fuente": "https://www.byd.com/mx/car/dolphin-mini",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20DOLPHIN%20MINI%20flyer-ES-MX-20260911.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/product/dolphin-mini/2026/pc/Orderside3-Glacierblue.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL 300 km",
@@ -148,6 +155,13 @@
               "Cargador de pared de 7 kW",
               "4 altavoces"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
           },
           "notas": "En la ficha técnica esta versión aparece como \"DOLPHIN MINI\"; en el configurador como \"DOLPHIN MINI 5 Seats 300km GL\". Autonomía ciclo NEDC. Potencia 55 kW y torque 135 N·m convertidos a hp y lb-pie. Tracción delantera deducida de \"Motor frontal\" (la ficha no la nombra). Consumo 10 kWh/100 km (NEDC). Velocidad máxima 130 km/h. Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
         },
@@ -210,6 +224,13 @@
               "Cargador de pared de 7 kW"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
           "notas": "En la ficha técnica esta versión aparece como \"DOLPHIN MINI PLUS\"; en el configurador como \"DOLPHIN MINI 5 Seats 380km GS\". Autonomía ciclo NEDC. Potencia 55 kW y torque 135 N·m convertidos a hp y lb-pie. Tracción delantera deducida de \"Motor frontal\" (la ficha no la nombra). Consumo 10 kWh/100 km (NEDC). Velocidad máxima 130 km/h. Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
         }
       ]
@@ -222,7 +243,7 @@
       "url_fuente": "https://www.byd.com/mx/car/BYD-Yuan-Pro",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20YUAN%20PRO%20Flyer-ES-MX-20260911_.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/yuan-pro/order-options/ext/pc/wheels_timegray_pc.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GS",
@@ -282,6 +303,13 @@
               "6 altavoces"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
           "notas": "Autonomía ciclo NEDC. Potencia 130 kW (la ficha rotula la fila como \"Torque máximo del motor eléctrico (kW)\") y par 290 N·m, convertidos a hp y lb-pie. Peso bruto 1915 kg. Cajuela 265 L (1210 L con asientos abatidos). Carga AC 7 kW. Frenos y altura libre no publicados. Nombre en configurador: \"Yuan Pro EV GS_2026\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
         }
       ]
@@ -294,7 +322,7 @@
       "url_fuente": "https://www.byd.com/mx/car/seal",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20SEAL%20flyer-ES-MX-20260911_.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/order/byd-seal/pc/PC-side-AtlantisGrey.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "RWD",
@@ -354,6 +382,13 @@
               "Aire acondicionado automático de zona dual con bomba de calor",
               "Cargador de pared de 7 kW (AC)"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
           },
           "notas": "Autonomía ciclo WLTC. Potencia 150 kW y torque 310 N·m convertidos. Consumo 15.4 (WLTC, según ficha). Peso bruto 2344 kg. Altura libre con carga completa. Velocidad máxima 180 km/h. Carga AC 6.6 kW. Nombre en configurador: \"SEAL RWD 460km\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
         },
@@ -417,6 +452,13 @@
               "Aire acondicionado automático de zona dual con bomba de calor"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
           "notas": "Autonomía ciclo WLTC. Potencia combinada 390 kW y torque combinado 670 N·m (publicados) convertidos. Consumo 18.2 (WLTC, según ficha). Peso bruto 2631 kg. Altura libre con carga completa. Velocidad máxima 180 km/h. Carga AC 6.6 kW. Nombre en configurador: \"SEAL AWD 520km\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
         }
       ]
@@ -429,7 +471,7 @@
       "url_fuente": "https://www.byd.com/mx/new-king-2027",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20KING%20MY%2027%20Flyer-ES-MX-20260911.pdf",
       "imagen": "https://www.byd.com/material/__CN/mx_product_page_new_king/exterior/gs/8.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL",
@@ -449,7 +491,7 @@
             "bateria_kwh": 7.42,
             "autonomia_km": 50,
             "autonomia_total_km": 1600,
-            "carga_rapida": null,
+            "carga_rapida": "Solo carga AC, hasta 3.3 kW (sin carga rápida DC)",
             "aceleracion_0_100_s": null,
             "largo_mm": 4780,
             "ancho_mm": 1837,
@@ -491,7 +533,14 @@
               "Cargador de pared de 7 kW"
             ]
           },
-          "notas": "Autonomía eléctrica 50 km (NEDC); autonomía combinada 1600 km (NEDC). Carga solo en AC (3.3 kW); sin carga DC. Potencia: la ficha PDF no publica potencia ni torque; la página del modelo dice \"motor 1.5l… Potencia máxima de 120 kW, un torque de 220 Nm\" sin aclarar si es del motor de combustión o del sistema, por lo que potencia_hp y torque_lbpie quedan en null. Distancia al suelo con carga completa. Cajuela 522 L (1295 L con asientos abatidos, según la página). Velocidad máxima 185 km/h. Pasajeros: la página indica tres asientos traseros (2+3). Tanque, peso, aceleración y frenos no publicados. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Autonomía eléctrica 50 km (NEDC); autonomía combinada 1600 km (NEDC). Carga solo en AC (3.3 kW); sin carga DC. Potencia: la ficha PDF no publica potencia ni torque; la página del modelo dice \"motor 1.5l… Potencia máxima de 120 kW, un torque de 220 Nm\" sin aclarar si es del motor de combustión o del sistema, por lo que potencia_hp y torque_lbpie quedan en null. Distancia al suelo con carga completa. Cajuela 522 L (1295 L con asientos abatidos, según la página). Velocidad máxima 185 km/h. Pasajeros: la página indica tres asientos traseros (2+3). Tanque, peso, aceleración y frenos no publicados. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). La portada de la ficha anuncia «27.39 km/L (NEDC), consumo de combustible» sin indicar versión ni condición de carga; no se cargó como rendimiento. Segunda pasada: ningún documento del sitio oficial publica potencia de sistema, torque por motor, transmisión, tanque, peso, aceleración ni frenos."
         },
         {
           "nombre": "GS",
@@ -554,7 +603,14 @@
               "Carga inalámbrica de 15 W"
             ]
           },
-          "notas": "Autonomía eléctrica 170 km (NEDC); autonomía combinada 1680 km (NEDC). Carga AC 6.6 kW y DC 48 kW. Potencia: la ficha PDF no publica potencia ni torque; la página del modelo dice \"motor 1.5l… Potencia máxima de 120 kW, un torque de 220 Nm\" sin aclarar si es del motor de combustión o del sistema, por lo que potencia_hp y torque_lbpie quedan en null. Distancia al suelo con carga completa. Cajuela 522 L (1295 L con asientos abatidos, según la página). Velocidad máxima 185 km/h. Pasajeros: la página indica tres asientos traseros (2+3). Tanque, peso, aceleración y frenos no publicados. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Autonomía eléctrica 170 km (NEDC); autonomía combinada 1680 km (NEDC). Carga AC 6.6 kW y DC 48 kW. Potencia: la ficha PDF no publica potencia ni torque; la página del modelo dice \"motor 1.5l… Potencia máxima de 120 kW, un torque de 220 Nm\" sin aclarar si es del motor de combustión o del sistema, por lo que potencia_hp y torque_lbpie quedan en null. Distancia al suelo con carga completa. Cajuela 522 L (1295 L con asientos abatidos, según la página). Velocidad máxima 185 km/h. Pasajeros: la página indica tres asientos traseros (2+3). Tanque, peso, aceleración y frenos no publicados. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). La portada de la ficha anuncia «27.39 km/L (NEDC), consumo de combustible» sin indicar versión ni condición de carga; no se cargó como rendimiento. Segunda pasada: ningún documento del sitio oficial publica potencia de sistema, torque por motor, transmisión, tanque, peso, aceleración ni frenos."
         }
       ]
     },
@@ -566,7 +622,7 @@
       "url_fuente": "https://www.byd.com/mx/yuan-pro-dmi",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20YUAN%20PRO%20DMi%20Flyer-ES-MX-20260911_.pdf",
       "imagen": "https://www.byd.com/material/yuan-pro-dmi_2026/order_page/YUAN-PRO-DM-I-Order-Page-Side-Blue-PC.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL",
@@ -577,7 +633,7 @@
             "motor": "Híbrido enchufable DM-i: motor de combustión 72 kW / 122 Nm + motor eléctrico 145 kW / 300 Nm",
             "cilindrada_l": null,
             "potencia_hp": null,
-            "torque_lbpie": null,
+            "torque_lbpie": 221,
             "transmision": null,
             "traccion": "Delantera",
             "rendimiento_ciudad_kml": null,
@@ -586,7 +642,7 @@
             "bateria_kwh": 7.85,
             "autonomia_km": 45,
             "autonomia_total_km": 1045,
-            "carga_rapida": null,
+            "carga_rapida": "Solo carga AC, hasta 3.3 kW (la ficha no lista carga rápida DC)",
             "aceleracion_0_100_s": 9.1,
             "largo_mm": 4330,
             "ancho_mm": 1830,
@@ -629,7 +685,14 @@
               "Cargador de pared de 7 kW"
             ]
           },
-          "notas": "Autonomía eléctrica 45 km (NEDC); autonomía combinada 1045 km (NEDC). Rendimiento: \"Consumo de combustible (batería baja) NEDC\" 24 km/L. No se publica potencia ni torque combinados (potencia_hp y torque_lbpie en null); la potencia del motor eléctrico (145) aparece sin unidad en la ficha y se toma como kW. Carga AC 3.3 kW; sin carga DC. Altura libre sin carga. Cajuela 425 L (1335 L con asientos abatidos). Velocidad máxima 180 km/h. Cilindrada, tanque, pasajeros y frenos no publicados. Nombre en configurador: \"Yuan Pro DM-i GL_2027\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Autonomía eléctrica 45 km (NEDC); autonomía combinada 1045 km (NEDC). Rendimiento: \"Consumo de combustible (batería baja) NEDC\" 24 km/L. No se publica potencia ni torque combinados (potencia_hp en null); la potencia del motor eléctrico (145) aparece sin unidad en la ficha y se toma como kW. Carga AC 3.3 kW; sin carga DC. Altura libre sin carga. Cajuela 425 L (1335 L con asientos abatidos). Velocidad máxima 180 km/h. Cilindrada, tanque, pasajeros y frenos no publicados. Nombre en configurador: \"Yuan Pro DM-i GL_2027\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: es el del motor eléctrico de tracción (300 N·m, convertido a lb-pie); el motor de combustión entrega 122 N·m. Segunda pasada: ningún documento del sitio oficial publica potencia de sistema, transmisión, tanque, número de pasajeros ni frenos."
         }
       ]
     },
@@ -641,7 +704,7 @@
       "url_fuente": "https://www.byd.com/mx/car/atto-8",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20ATTO8%20flyer-dmp-ES-20260911.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/atto-8/order-page/Atto8_PC_lateral.png",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "DM-p",
@@ -704,7 +767,14 @@
               "Cargador de pared de 7 kW"
             ]
           },
-          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). Autonomía eléctrica 152 km (NEDC); autonomía combinada 1030 km (NEDC). No se publica potencia ni torque combinados (potencia_hp y torque_lbpie en null); cilindrada tomada de la página del modelo (\"motor 1.5T\"). Bolsas de aire: la página del modelo anuncia \"sistema de 11 bolsas de aire\". Altura libre con carga completa. Peso bruto 3305 kg. Maletero 270 / 960 / 1960 L según filas abatidas. Velocidad máxima 200 km/h. Función de remolque con gancho (sin capacidad publicada). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). Autonomía eléctrica 152 km (NEDC); autonomía combinada 1030 km (NEDC). No se publica potencia ni torque combinados (potencia_hp y torque_lbpie en null); cilindrada tomada de la página del modelo (\"motor 1.5T\"). Bolsas de aire: la página del modelo anuncia \"sistema de 11 bolsas de aire\". Altura libre con carga completa. Peso bruto 3305 kg. Maletero 270 / 960 / 1960 L según filas abatidas. Velocidad máxima 200 km/h. Función de remolque con gancho (sin capacidad publicada). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: dos motores eléctricos (delantero 315 N·m, trasero 360 N·m) sin cifra combinada publicada; no se suman y torque_lbpie queda en null. Segunda pasada: ningún documento del sitio oficial publica potencia de sistema ni transmisión."
         }
       ]
     },
@@ -716,7 +786,7 @@
       "url_fuente": "https://www.byd.com/mx/car/M9",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/Flyer%20BYD%20M9-ES-MX-20260911.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/m9/configuration-page/pc/M9-LATERAL-BLUE-PC.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL",
@@ -725,9 +795,9 @@
           "specs": {
             "tipo_motorizacion": "Híbrido enchufable",
             "motor": "Híbrido enchufable: motor de combustión 115 kW / 225 Nm + motor eléctrico 200 kW / 315 Nm",
-            "cilindrada_l": null,
+            "cilindrada_l": 1.5,
             "potencia_hp": null,
-            "torque_lbpie": null,
+            "torque_lbpie": 232,
             "transmision": null,
             "traccion": "Delantera",
             "rendimiento_ciudad_kml": null,
@@ -778,7 +848,14 @@
               "Función de descarga VTOL"
             ]
           },
-          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). La página del modelo enlaza además una ficha anterior (junio de 2025) desde el botón del banner; se usó la ficha de septiembre de 2026. Autonomía eléctrica 95 km (NEDC); autonomía combinada 945 km (NEDC). Rendimiento: \"Consumo de combustible (batería baja) NEDC\" 17.8 km/L. No se publica potencia ni torque combinados (potencia_hp y torque_lbpie en null). Cilindrada y frenos no publicados. Altura libre con carga completa. Peso bruto 3045 kg. Maletero 459 L (570 L con tercera fila al frente; 2036 L con tercera fila abatida). Velocidad máxima 190 km/h. Nombre en configurador: \"BYD M9 GL\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Año modelo: ni la página del modelo ni la ficha técnica indican año modelo; se asigna 2026 por el documento más reciente del sitio (ficha técnica con \"Especificaciones actualizadas: Septiembre de 2026\"). La página del modelo enlaza además una ficha anterior (junio de 2025) desde el botón del banner; se usó la ficha de septiembre de 2026. Autonomía eléctrica 95 km (NEDC); autonomía combinada 945 km (NEDC). Rendimiento: \"Consumo de combustible (batería baja) NEDC\" 17.8 km/L. No se publica potencia ni torque combinados (potencia_hp en null). Frenos no publicados. Altura libre con carga completa. Peso bruto 3045 kg. Maletero 459 L (570 L con tercera fila al frente; 2036 L con tercera fila abatida). Velocidad máxima 190 km/h. Nombre en configurador: \"BYD M9 GL\". Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: es el del motor eléctrico de tracción (315 N·m, convertido a lb-pie); el motor de combustión entrega 225 N·m. Cilindrada tomada de la página del modelo («motor 1.5T»); la ficha no la indica. Segunda pasada: ningún documento del sitio oficial publica potencia de sistema ni transmisión."
         }
       ]
     },
@@ -790,7 +867,7 @@
       "url_fuente": "https://www.byd.com/mx/car/song-plus-dmi",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20SONG%20PLUS%20DMI%20Flyer-ES-MX-20260911.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/product/byd-song-plus-dm-i-1-5t/config/exerior/pc/time-grey-02-pc.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GS",
@@ -801,7 +878,7 @@
             "motor": "Híbrido enchufable DM-i 1.5T: motor de combustión 102 kW / 220 Nm + motor eléctrico 150 kW / 300 Nm",
             "cilindrada_l": 1.5,
             "potencia_hp": 236,
-            "torque_lbpie": null,
+            "torque_lbpie": 221,
             "transmision": null,
             "traccion": "Delantera",
             "rendimiento_ciudad_kml": null,
@@ -809,7 +886,8 @@
             "rendimiento_combinado_kml": 19.6,
             "bateria_kwh": 18.3,
             "autonomia_km": 105,
-            "carga_rapida": null,
+            "autonomia_total_km": 1105,
+            "carga_rapida": "Solo carga AC, hasta 6.6 kW (la ficha no lista carga rápida DC)",
             "aceleracion_0_100_s": 8.3,
             "largo_mm": 4775,
             "ancho_mm": 1890,
@@ -852,7 +930,14 @@
               "Cargador de pared de 7 kW y función VTOL (220 V)"
             ]
           },
-          "notas": "Autonomía eléctrica 105 km (NEDC); autonomía combinada no publicada. Potencia combinada publicada: 236 HP; torque combinado no publicado. Rendimiento convertido de 5.1 L/100 km (\"consumo con bajo nivel de carga en batería\", NEDC). Distancia al suelo con carga completa. Peso bruto 2310 kg. Velocidad máxima 180 km/h. Carga solo AC (6.6 kW). Tanque no publicado. Nombre en configurador: \"SONG PLUS DM-i 1.5T FWD 105km\". Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Autonomía eléctrica 105 km (NEDC); autonomía combinada 1105 km (NEDC), publicada en la portada de la ficha técnica y en la página del modelo (la tabla de la ficha no la trae). Potencia combinada publicada: 236 HP; torque combinado no publicado. Rendimiento convertido de 5.1 L/100 km (\"consumo con bajo nivel de carga en batería\", NEDC). Distancia al suelo con carga completa. Peso bruto 2310 kg. Velocidad máxima 180 km/h. Carga solo AC (6.6 kW). Tanque no publicado. Nombre en configurador: \"SONG PLUS DM-i 1.5T FWD 105km\". Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: es el del motor eléctrico de tracción (300 N·m, convertido a lb-pie); el motor de combustión entrega 220 N·m."
         }
       ]
     },
@@ -864,7 +949,7 @@
       "url_fuente": "https://www.byd.com/mx/car/BYDSHARK",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/BYD_SHARK_Flyer-ES-MX-20260911_NEW.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/shark/order-page/exterior/gray-side-pc.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL",
@@ -926,7 +1011,14 @@
               "Modos de terreno: lodo, arena y nieve"
             ]
           },
-          "notas": "Pickup; el sitio la agrupa en \"Vehículos Híbridos Enchufables\". Nombre en configurador: \"BYD SHARK GL MY26\". Autonomía eléctrica 100 km (NEDC); autonomía combinada 840 km (NEDC). Potencia: la página dice \"Más de 430 caballos de fuerza\" (se anota 430); torque combinado no publicado. Rendimiento convertido de 7.5 L/100 km (consumo con bajo SOC, NEDC). Carga útil 835 kg y volumen de carga 1450 L tomados de la página del modelo (cajuela_l = volumen de la batea; batea 1520×1500×517 mm). Peso: la ficha PDF rotula 2665 kg como \"Carga útil\" y 3500 kg como \"Masa máxima\"; por la contradicción con la página, peso_kg queda en null. Distancia al suelo con carga máxima. Velocidad máxima 160 km/h. Tanque no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Pickup; el sitio la agrupa en \"Vehículos Híbridos Enchufables\". Nombre en configurador: \"BYD SHARK GL MY26\". Autonomía eléctrica 100 km (NEDC); autonomía combinada 840 km (NEDC). Potencia: la página dice \"Más de 430 caballos de fuerza\" (se anota 430); torque combinado no publicado. Rendimiento convertido de 7.5 L/100 km (consumo con bajo SOC, NEDC). Carga útil 835 kg y volumen de carga 1450 L tomados de la página del modelo (cajuela_l = volumen de la batea; batea 1520×1500×517 mm). Peso: la ficha PDF rotula 2665 kg como \"Carga útil\" y 3500 kg como \"Masa máxima\"; por la contradicción con la página, peso_kg queda en null. Distancia al suelo con carga máxima. Velocidad máxima 160 km/h. Tanque no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: dos motores eléctricos (delantero 310 N·m, trasero 340 N·m) sin cifra combinada en la ficha de México; no se suman y torque_lbpie queda en null. Documento discrepante: la página de flotillas (byd.com/mx/byd_flotillas) enlaza otro folleto, «BYD SHARK 2026_download_ES.pdf» (especificaciones de junio de 2026, puerto CCS Combo2, sin mención de México), que publica potencia combinada 321 kW, par combinado 650 N·m, peso en vacío 2710 kg y difiere de la ficha vigente en autonomía combinada (800 km), carga DC (55 kW, 30%-80% en 25 min), consumo (7.9 L/100 km) y volumen de caja (1200 L); no se usó por no corresponder con la ficha de México de septiembre de 2026."
         },
         {
           "nombre": "GS",
@@ -989,7 +1081,14 @@
               "Modos de terreno: lodo, arena y nieve"
             ]
           },
-          "notas": "Pickup; el sitio la agrupa en \"Vehículos Híbridos Enchufables\". Nombre en configurador: \"BYD SHARK GS MY26\". Autonomía eléctrica 100 km (NEDC); autonomía combinada 840 km (NEDC). Potencia: la página dice \"Más de 430 caballos de fuerza\" (se anota 430); torque combinado no publicado. Rendimiento convertido de 7.5 L/100 km (consumo con bajo SOC, NEDC). Carga útil 835 kg y volumen de carga 1450 L tomados de la página del modelo (cajuela_l = volumen de la batea; batea 1520×1500×517 mm). Peso: la ficha PDF rotula 2665 kg como \"Carga útil\" y 3500 kg como \"Masa máxima\"; por la contradicción con la página, peso_kg queda en null. Distancia al suelo con carga máxima. Velocidad máxima 160 km/h. Tanque no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\")."
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
+          },
+          "notas": "Pickup; el sitio la agrupa en \"Vehículos Híbridos Enchufables\". Nombre en configurador: \"BYD SHARK GS MY26\". Autonomía eléctrica 100 km (NEDC); autonomía combinada 840 km (NEDC). Potencia: la página dice \"Más de 430 caballos de fuerza\" (se anota 430); torque combinado no publicado. Rendimiento convertido de 7.5 L/100 km (consumo con bajo SOC, NEDC). Carga útil 835 kg y volumen de carga 1450 L tomados de la página del modelo (cajuela_l = volumen de la batea; batea 1520×1500×517 mm). Peso: la ficha PDF rotula 2665 kg como \"Carga útil\" y 3500 kg como \"Masa máxima\"; por la contradicción con la página, peso_kg queda en null. Distancia al suelo con carga máxima. Velocidad máxima 160 km/h. Tanque no publicado. Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: dos motores eléctricos (delantero 310 N·m, trasero 340 N·m) sin cifra combinada en la ficha de México; no se suman y torque_lbpie queda en null. Documento discrepante: la página de flotillas (byd.com/mx/byd_flotillas) enlaza otro folleto, «BYD SHARK 2026_download_ES.pdf» (especificaciones de junio de 2026, puerto CCS Combo2, sin mención de México), que publica potencia combinada 321 kW, par combinado 650 N·m, peso en vacío 2710 kg y difiere de la ficha vigente en autonomía combinada (800 km), carga DC (55 kW, 30%-80% en 25 min), consumo (7.9 L/100 km) y volumen de caja (1200 L); no se usó por no corresponder con la ficha de México de septiembre de 2026."
         }
       ]
     },
@@ -1001,7 +1100,7 @@
       "url_fuente": "https://www.byd.com/mx/car/song-pro-dmi",
       "url_ficha": "https://www.byd.com/material/__CN/byd-site/mx/flyers/september/BYD%20SONG%20PRO%2020260911-MX.pdf",
       "imagen": "https://www.byd.com/material/byd-site/mx/order/song-pro/pc/blue-side-pc.jpg",
-      "garantia": null,
+      "garantia": "Vehículo 6 años o 150,000 km en uso no comercial (1 año o 100,000 km en uso comercial); batería de alimentación 8 años o 200,000 km (SOH ≥70%); sistema de alto voltaje 8 años o 150,000 km; lo que ocurra primero",
       "versiones": [
         {
           "nombre": "GL",
@@ -1062,6 +1161,13 @@
               "6 altavoces",
               "Función de descarga VTOL y cargador de pared de 7 kW"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Manual de garantía BYD para vehículos de nuevas energías vendidos y utilizados en México (versión 202505, archivo NEW_WARRANTY_POLICY_BYD_2026.pdf), sección 3.2 «Período de garantía», págs. 20-21; enlazado como «Descargar política de garantía» en https://www.byd.com/mx/byd_flotillas",
+              "url": "https://www.byd.com/material/__CN/byd-site/mx/legales/NEW_WARRANTY_POLICY_BYD_2026.pdf"
+            }
           },
           "notas": "Autonomía eléctrica 71 km (NEDC); autonomía combinada 1001 km (NEDC). Potencia combinada publicada: 220 HP; torque combinado no publicado. Rendimiento: \"Consumo de combustible combinado\" 22.7 km/L (NEDC). Cilindrada tomada del nombre de la versión en el configurador (\"SONG PRO DM-i 1.5L FWD 71km\"; en la API del configurador \"Song Pro DM-i GL _2026\"). Peso bruto 2085 kg. Carga solo AC (6.6 kW). Cajuela y altura libre no publicadas. Bolsas de aire: conteo derivado de la lista de la ficha (el sitio no publica el número). Precio tomado del configurador oficial (byd.com/mx/order…, \"Precio de Compra\"). Torque: es el del motor eléctrico (300 N·m, convertido a lb-pie); el motor de combustión entrega 130 N·m. Radio de giro mínimo 5.8 m. La ficha no publica transmisión, cajuela ni altura al piso."
         }

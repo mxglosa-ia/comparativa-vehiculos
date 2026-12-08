@@ -227,7 +227,7 @@
       "anio": 2026,
       "categoria": "Híbridos",
       "url_fuente": "https://www.geelymexico.com/autos-nuevas-energias/vehiculos/geely-ex5-em-i",
-      "url_ficha": null,
+      "url_ficha": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-ex5-em-i-ficha-tecnica-05.pdf",
       "imagen": "https://geely.sfo2.digitaloceanspaces.com/storage/modelos/geely-ex5-em-i.webp",
       "garantia": "Tren motriz 6 años o 150,000 km; componentes clave (batería de alto voltaje, motor eléctrico y controlador) 8 años o 150,000 km; asistencia vial 4 años",
       "versiones": [
@@ -249,8 +249,8 @@
             "bateria_kwh": 18.4,
             "autonomia_km": 105,
             "autonomia_total_km": 1000,
-            "carga_rapida": "AC 6.6 kW, 20-100% en 3.1 h; DC hasta 30 kW (según ficha 2027)",
-            "aceleracion_0_100_s": 8,
+            "carga_rapida": "AC 6.6 kW, 25-100% en 3.1 h; DC 30 kW, 30-80% en 20 min",
+            "aceleracion_0_100_s": 8.1,
             "largo_mm": 4740,
             "ancho_mm": 1905,
             "alto_mm": 1685,
@@ -286,7 +286,7 @@
               "Espejos laterales con plegado manual"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027), por lo que solo se capturan los datos publicados en la página del modelo y en la infografía 2026. Autonomía eléctrica 105 km (NEDC) y consumo en ciudad 55.3 km/l son cifras a nivel modelo en la página; autonomía combinada 1,000 km (NEDC). Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire se tomaron de la ficha técnica 2027 de Geely (columna GL), que es la única que publica el sitio y dice aplicar al año modelo 2027; pueden diferir en el 2026. Torque del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Altura al piso sin carga. Cajuela 428 L (2,065 L con asientos plegados)."
+          "notas": "Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire tomados de la ficha técnica 2026 alojada en el CDN oficial de Geely México (la página del modelo no la enlaza); su portada dice \"PHEV 2026\" y su nota legal \"aplican para EX5 EM-i 2026\" (columna GL). Potencia combinada 259 HP; el torque es el del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Autonomía eléctrica 105 km y combinada 1,000 km (NEDC). Altura al piso sin carga (150 mm con carga). Cajuela 428 L (2,065 L con asientos plegados)."
         },
         {
           "nombre": "GF",
@@ -306,8 +306,8 @@
             "bateria_kwh": 18.4,
             "autonomia_km": 105,
             "autonomia_total_km": 1000,
-            "carga_rapida": "DC 30-80% en 31 min",
-            "aceleracion_0_100_s": 8,
+            "carga_rapida": "AC 6.6 kW, 25-100% en 3.1 h; DC 30 kW, 30-80% en 20 min",
+            "aceleracion_0_100_s": 8.1,
             "largo_mm": 4740,
             "ancho_mm": 1905,
             "alto_mm": 1685,
@@ -346,7 +346,7 @@
               "Integración con Geely App"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027), por lo que solo se capturan los datos publicados en la página del modelo y en la infografía 2026. Potencia combinada 259 HP y torque 262 Nm según la tarjeta de versión. Autonomía eléctrica 105 km (NEDC); autonomía combinada 1,000 km (NEDC). Rines de 19\" según la infografía 2026. Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire se tomaron de la ficha técnica 2027 de Geely (columna GF), que es la única que publica el sitio y dice aplicar al año modelo 2027; pueden diferir en el 2026. Torque del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Altura al piso sin carga. Cajuela 428 L (2,065 L con asientos plegados)."
+          "notas": "Motor, desempeño, dimensiones, pesos, rendimientos, suspensión, frenos y bolsas de aire tomados de la ficha técnica 2026 alojada en el CDN oficial de Geely México (la página del modelo no la enlaza); su portada dice \"PHEV 2026\" y su nota legal \"aplican para EX5 EM-i 2026\" (columna GF). Potencia combinada 259 HP; el torque es el del motor eléctrico (262 Nm). Motor a gasolina 73 kW / 98 HP y 125 Nm; motor eléctrico 160 kW / 214 HP. Autonomía eléctrica 105 km y combinada 1,000 km (NEDC). Altura al piso sin carga (150 mm con carga). Cajuela 428 L (2,065 L con asientos plegados). La tarjeta de versión del sitio indica 31 min para la carga DC de 30 a 80%; aquí se usa la cifra de la ficha (20 min)."
         }
       ]
     },
@@ -920,7 +920,7 @@
       "anio": 2026,
       "categoria": "Gasolina",
       "url_fuente": "https://www.geelymexico.com/autos-gasolina/vehiculos/coolray-plus",
-      "url_ficha": null,
+      "url_ficha": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf",
       "imagen": "https://geely.sfo2.digitaloceanspaces.com/storage/modelos/geely-coolray-turbo.webp",
       "garantia": "5 años o 150,000 km (vehículo completo); tren motriz 8 años o 250,000 km; asistencia vial 4 años",
       "versiones": [
@@ -935,10 +935,10 @@
             "potencia_hp": 172,
             "torque_lbpie": 214,
             "transmision": "DCT de 7 velocidades",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
-            "rendimiento_combinado_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 15.27,
+            "rendimiento_carretera_kml": 21.38,
+            "rendimiento_combinado_kml": 17.52,
             "bateria_kwh": null,
             "autonomia_km": null,
             "carga_rapida": null,
@@ -946,15 +946,15 @@
             "largo_mm": 4380,
             "ancho_mm": 1810,
             "alto_mm": 1615,
-            "distancia_ejes_mm": null,
-            "altura_piso_mm": null,
-            "peso_kg": null,
+            "distancia_ejes_mm": 2600,
+            "altura_piso_mm": 180,
+            "peso_kg": 1357,
             "cajuela_l": 330,
-            "tanque_l": null,
-            "pasajeros": null,
+            "tanque_l": 45,
+            "pasajeros": 5,
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
-            "rines": null,
+            "rines": "Aluminio 17\" (215/60 R17)",
             "frenos": "Disco en las cuatro ruedas",
             "suspension_delantera": "MacPherson",
             "suspension_trasera": "Barra de torsión",
@@ -972,7 +972,59 @@
               "Motor 1.5 L turbo de 172 HP"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión."
+          "fuentes": {
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_combinado_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "distancia_ejes_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "altura_piso_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "peso_kg": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "tanque_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "pasajeros": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rines": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            }
+          },
+          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión. Tracción, rendimientos, distancia entre ejes, altura al piso (sin carga), peso, tanque y pasajeros, además de los rines, provienen de la ficha técnica 2026 que sigue alojada en el CDN oficial aunque la página ya no la enlaza (ver fuentes); su portada dice \"COOLRAY 2026\" y su nota legal \"aplican para COOLRAY 2026 en sus versiones GC Plus, GL Plus, GF Plus\". Peso: esa ficha publica un solo valor (1,357 kg) para las tres versiones; el manual del propietario enlazado en la página (edición marzo de 2026, no indica año modelo ni versión) indica 1,325/1,370 kg de masa en orden de marcha. La misma ficha detalla frenos de disco ventilado adelante y disco sólido atrás, y cajuela de 1,038 L con asientos plegados. Rines: la ficha 2026 imprime \"215/60 R17 | 215/55 R18\" sin encabezado por versión; el 17\" queda bajo la columna GC Plus, y la página y el comunicado de lanzamiento indican 18\" para las versiones superiores."
         },
         {
           "nombre": "GL",
@@ -985,10 +1037,10 @@
             "potencia_hp": 172,
             "torque_lbpie": 214,
             "transmision": "DCT de 7 velocidades",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
-            "rendimiento_combinado_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 15.27,
+            "rendimiento_carretera_kml": 21.38,
+            "rendimiento_combinado_kml": 17.52,
             "bateria_kwh": null,
             "autonomia_km": null,
             "carga_rapida": null,
@@ -996,12 +1048,12 @@
             "largo_mm": 4380,
             "ancho_mm": 1810,
             "alto_mm": 1615,
-            "distancia_ejes_mm": null,
-            "altura_piso_mm": null,
-            "peso_kg": null,
+            "distancia_ejes_mm": 2600,
+            "altura_piso_mm": 180,
+            "peso_kg": 1357,
             "cajuela_l": 330,
-            "tanque_l": null,
-            "pasajeros": null,
+            "tanque_l": 45,
+            "pasajeros": 5,
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio 18\"",
@@ -1022,7 +1074,54 @@
               "Espejos exteriores con calefacción y función eléctrica"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión. Los elementos de seguridad listados son los generales del catálogo del modelo."
+          "fuentes": {
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_combinado_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "distancia_ejes_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "altura_piso_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "peso_kg": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "tanque_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "pasajeros": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            }
+          },
+          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión. Los elementos de seguridad listados son los generales del catálogo del modelo. Tracción, rendimientos, distancia entre ejes, altura al piso (sin carga), peso, tanque y pasajeros provienen de la ficha técnica 2026 que sigue alojada en el CDN oficial aunque la página ya no la enlaza (ver fuentes); su portada dice \"COOLRAY 2026\" y su nota legal \"aplican para COOLRAY 2026 en sus versiones GC Plus, GL Plus, GF Plus\". Peso: esa ficha publica un solo valor (1,357 kg) para las tres versiones; el manual del propietario enlazado en la página (edición marzo de 2026, no indica año modelo ni versión) indica 1,325/1,370 kg de masa en orden de marcha. La misma ficha detalla frenos de disco ventilado adelante y disco sólido atrás, y cajuela de 1,038 L con asientos plegados."
         },
         {
           "nombre": "GF",
@@ -1035,10 +1134,10 @@
             "potencia_hp": 172,
             "torque_lbpie": 214,
             "transmision": "DCT de 7 velocidades",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
-            "rendimiento_combinado_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 15.27,
+            "rendimiento_carretera_kml": 21.38,
+            "rendimiento_combinado_kml": 17.52,
             "bateria_kwh": null,
             "autonomia_km": null,
             "carga_rapida": null,
@@ -1046,12 +1145,12 @@
             "largo_mm": 4380,
             "ancho_mm": 1810,
             "alto_mm": 1615,
-            "distancia_ejes_mm": null,
-            "altura_piso_mm": null,
-            "peso_kg": null,
+            "distancia_ejes_mm": 2600,
+            "altura_piso_mm": 180,
+            "peso_kg": 1357,
             "cajuela_l": 330,
-            "tanque_l": null,
-            "pasajeros": null,
+            "tanque_l": 45,
+            "pasajeros": 5,
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio 18\"",
@@ -1074,7 +1173,54 @@
               "Alerón deportivo y diseño bi-tono"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión. Rines de 18\" según el catálogo del modelo."
+          "fuentes": {
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "rendimiento_combinado_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5 Turbo inyección directa\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "distancia_ejes_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "altura_piso_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "peso_kg": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "tanque_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            },
+            "pasajeros": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray 2026 versiones GC Plus, GL Plus y GF Plus (archivo de julio de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-plus-ficha-tecnica-03.pdf"
+            }
+          },
+          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027). Motor, potencia, torque (290 Nm), transmisión, 0-100 km/h, dimensiones, cajuela, frenos, suspensión y bolsas de aire provienen de la página, la infografía y el catálogo del modelo, que no indican año ni desglosan por versión. Rines de 18\" según el catálogo del modelo. Tracción, rendimientos, distancia entre ejes, altura al piso (sin carga), peso, tanque y pasajeros provienen de la ficha técnica 2026 que sigue alojada en el CDN oficial aunque la página ya no la enlaza (ver fuentes); su portada dice \"COOLRAY 2026\" y su nota legal \"aplican para COOLRAY 2026 en sus versiones GC Plus, GL Plus, GF Plus\". Peso: esa ficha publica un solo valor (1,357 kg) para las tres versiones; el manual del propietario enlazado en la página (edición marzo de 2026, no indica año modelo ni versión) indica 1,325/1,370 kg de masa en orden de marcha. La misma ficha detalla frenos de disco ventilado adelante y disco sólido atrás, y cajuela de 1,038 L con asientos plegados."
         }
       ]
     },
@@ -1216,7 +1362,7 @@
       "anio": 2026,
       "categoria": "Gasolina",
       "url_fuente": "https://www.geelymexico.com/autos-gasolina/vehiculos/coolray-lite",
-      "url_ficha": null,
+      "url_ficha": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf",
       "imagen": "https://geely.sfo2.digitaloceanspaces.com/storage/modelos/coolray-lite.webp",
       "garantia": "5 años o 150,000 km (vehículo completo); tren motriz 8 años o 250,000 km; asistencia vial 4 años",
       "versiones": [
@@ -1229,31 +1375,31 @@
             "motor": "1.5 L",
             "cilindrada_l": 1.5,
             "potencia_hp": 121,
-            "torque_lbpie": null,
+            "torque_lbpie": 112,
             "transmision": "Manual de 5 velocidades",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
-            "rendimiento_combinado_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 15.53,
+            "rendimiento_carretera_kml": 21.47,
+            "rendimiento_combinado_kml": 17.74,
             "bateria_kwh": null,
             "autonomia_km": null,
             "carga_rapida": null,
             "aceleracion_0_100_s": null,
-            "largo_mm": null,
-            "ancho_mm": null,
-            "alto_mm": null,
-            "distancia_ejes_mm": null,
-            "altura_piso_mm": null,
-            "peso_kg": null,
-            "cajuela_l": null,
-            "tanque_l": null,
-            "pasajeros": null,
+            "largo_mm": 4330,
+            "ancho_mm": 1800,
+            "alto_mm": 1609,
+            "distancia_ejes_mm": 2600,
+            "altura_piso_mm": 182,
+            "peso_kg": 1330,
+            "cajuela_l": 330,
+            "tanque_l": 45,
+            "pasajeros": 5,
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
-            "rines": null,
-            "frenos": null,
-            "suspension_delantera": null,
-            "suspension_trasera": null,
+            "rines": "Aluminio 16\" (215/65 R16)",
+            "frenos": "Disco ventilado / disco sólido",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Barra de torsión",
             "bolsas_aire": 6,
             "seguridad": [
               "6 bolsas de aire",
@@ -1274,7 +1420,99 @@
               "2 puertos USB-A (1 delantero y 1 trasero)"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027), por lo que solo se capturan los datos publicados en la página del modelo (potencia de 121 hp a nivel modelo)."
+          "fuentes": {
+            "torque_lbpie": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L TM\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L TM\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_combinado_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L TM\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "largo_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "ancho_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "alto_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "distancia_ejes_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "altura_piso_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "peso_kg": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "cajuela_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "tanque_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "pasajeros": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rines": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Seguridad",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "suspension_delantera": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "suspension_trasera": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            }
+          },
+          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027); la potencia de 121 hp es la que publica la página a nivel modelo. Torque, tracción, rendimientos, dimensiones, altura al piso, peso, cajuela, tanque, pasajeros, rines, frenos y suspensión provienen de la ficha técnica \"Coolray Lite 2026\" (versiones GS MT y GS CVT) que sigue alojada en el CDN oficial aunque la página ya no la enlaza (ver fuentes); su portada dice \"COOLRAY LITE 2026\" y su nota legal \"aplican para COOLRAY 2026\". Torque original 152 Nm. Cajuela 330 L (1,038 L con asientos plegados). Altura al piso sin carga. Peso: la ficha 2026 indica 1,330 kg; el manual del propietario enlazado en la página (edición noviembre de 2024, no indica año modelo) y la ficha 2027 indican 1,255 kg para esta versión. La ficha 2026 no publica aceleración 0-100 km/h."
         },
         {
           "nombre": "GS CVT",
@@ -1285,31 +1523,31 @@
             "motor": "1.5 L",
             "cilindrada_l": 1.5,
             "potencia_hp": 121,
-            "torque_lbpie": null,
+            "torque_lbpie": 112,
             "transmision": "CVT",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
-            "rendimiento_combinado_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 14.78,
+            "rendimiento_carretera_kml": 19.49,
+            "rendimiento_combinado_kml": 16.58,
             "bateria_kwh": null,
             "autonomia_km": null,
             "carga_rapida": null,
             "aceleracion_0_100_s": null,
-            "largo_mm": null,
-            "ancho_mm": null,
-            "alto_mm": null,
-            "distancia_ejes_mm": null,
-            "altura_piso_mm": null,
-            "peso_kg": null,
-            "cajuela_l": null,
-            "tanque_l": null,
-            "pasajeros": null,
+            "largo_mm": 4330,
+            "ancho_mm": 1800,
+            "alto_mm": 1609,
+            "distancia_ejes_mm": 2600,
+            "altura_piso_mm": 182,
+            "peso_kg": 1364,
+            "cajuela_l": 330,
+            "tanque_l": 45,
+            "pasajeros": 5,
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
-            "rines": null,
-            "frenos": null,
-            "suspension_delantera": null,
-            "suspension_trasera": null,
+            "rines": "Aluminio 16\" (215/65 R16)",
+            "frenos": "Disco ventilado / disco sólido",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Barra de torsión",
             "bolsas_aire": 6,
             "seguridad": [
               "6 bolsas de aire",
@@ -1330,7 +1568,99 @@
               "2 puertos USB-A (1 delantero y 1 trasero)"
             ]
           },
-          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027), por lo que solo se capturan los datos publicados en la página del modelo (potencia de 121 hp a nivel modelo)."
+          "fuentes": {
+            "torque_lbpie": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L CVT\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L CVT\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rendimiento_combinado_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, tabla \"1.5L CVT\" de rendimiento (km/l)",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "largo_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "ancho_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "alto_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "distancia_ejes_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "altura_piso_mm": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "peso_kg": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "cajuela_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "tanque_l": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "pasajeros": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "rines": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Dimensiones y capacidades",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Seguridad",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "suspension_delantera": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            },
+            "suspension_trasera": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica Coolray Lite 2026 (versiones GS MT y GS CVT; archivo de mayo de 2026 alojado en el CDN oficial, ya no enlazado desde la página del modelo), pág. 2, sección Especificaciones",
+              "url": "https://cdn.geelymexico.com/storage/fichas-tecnicas/geely-coolray-lite-ficha-tecnica-02.pdf"
+            }
+          },
+          "notas": "El sitio no enlaza ficha técnica del año modelo 2026 (la ficha disponible aplica a 2027); la potencia de 121 hp es la que publica la página a nivel modelo. Torque, tracción, rendimientos, dimensiones, altura al piso, peso, cajuela, tanque, pasajeros, rines, frenos y suspensión provienen de la ficha técnica \"Coolray Lite 2026\" (versiones GS MT y GS CVT) que sigue alojada en el CDN oficial aunque la página ya no la enlaza (ver fuentes); su portada dice \"COOLRAY LITE 2026\" y su nota legal \"aplican para COOLRAY 2026\". Torque original 152 Nm. Cajuela 330 L (1,038 L con asientos plegados). Altura al piso sin carga. Peso: la ficha 2026 indica 1,364 kg; el manual del propietario enlazado en la página (edición noviembre de 2024, no indica año modelo) y la ficha 2027 indican 1,289 kg para esta versión. La ficha 2026 no publica aceleración 0-100 km/h."
         }
       ]
     },
@@ -1803,7 +2133,7 @@
               "Luz de marcha diurna LED"
             ]
           },
-          "notas": "Año modelo: la página del modelo, la promoción vigente y la portada de la ficha indican 2026, pero la nota legal de la misma ficha dice \"aplican para GX3 PRO 2025\" y el listado interno del sitio lo etiqueta 2025. Torque original 140 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,498 cm3). Altura al piso sin carga."
+          "notas": "Año modelo: la página del modelo, la promoción vigente y la portada de la ficha indican 2026, pero la nota legal de la misma ficha dice \"aplican para GX3 PRO 2025\" y el listado interno del sitio lo etiqueta 2025. Torque original 140 Nm. La ficha no indica número de cilindros (motor \"1.5L\", 1,498 cm3). Altura al piso sin carga. Peso: se conserva el de la ficha 2026 (1,180 kg); el manual del propietario enlazado en el sitio (edición 2023, no indica año modelo) da 1,145 kg de masa en orden de marcha para la versión manual."
         },
         {
           "nombre": "GF CVT",

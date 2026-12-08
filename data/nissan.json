@@ -16,7 +16,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/versa.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/versa/my26/vlp/catalogos/nissan-2026-versa-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/versa/my26/vap/nissan-2026-versa-gray-d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "SENSE BASE MT",
@@ -75,6 +75,13 @@
               "2 USB tipo C y 1 tomacorriente de 12V",
               "Asientos en tela"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         },
@@ -138,6 +145,13 @@
               "Asientos en tela"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         },
         {
@@ -199,6 +213,13 @@
               "2 USB tipo C y 1 tomacorriente de 12V",
               "Asientos en tela"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         },
@@ -262,6 +283,13 @@
               "4 USB y 1 tomacorriente de 12V"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         },
         {
@@ -323,6 +351,13 @@
               "Asiento trasero abatible 60:40",
               "4 USB y 1 tomacorriente de 12V"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         },
@@ -386,6 +421,13 @@
               "Modo de manejo ECO"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (largo 4,495 mm, alto 1,465 mm, pesos 1,104–1,126 kg y rendimiento combinado 19.06 TM / 20.69–20.94 CVT km/l). Seguridad y equipamiento tomados de la tabla por versión del mismo catálogo PDF, porque la lista de equipamiento de «Precios y versiones» corresponde a un equipamiento anterior (pantalla de 7\", audio con 2 bocinas AUX) que contradice al catálogo y a los destacados de cada versión."
         }
       ]
@@ -398,7 +440,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/sentra.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/sentra/my26/vlp/catalogos/nissan-2026-sentra-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/sentra/my26/vap/nissan-2026-sentra-d.webp",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Sense CVT",
@@ -457,6 +499,13 @@
               "Cristales eléctricos frontales con apertura y cierre de un solo toque (conductor), con temporizador",
               "Vestiduras: Negro - Tela color negro"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (ancho 1,816 mm, alto 1,450 mm, entre ejes 2,710 mm, cajuela 466 L, peso 1,394 kg y rendimiento combinado 19.8 / 19.2 km/l)."
         },
@@ -517,6 +566,13 @@
               "Vestiduras: Negro - Tela color negro"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (ancho 1,816 mm, alto 1,450 mm, entre ejes 2,710 mm, cajuela 466 L, peso 1,394 kg y rendimiento combinado 19.8 / 19.2 km/l)."
         },
         {
@@ -575,6 +631,13 @@
               "Cristales eléctricos frontales con apertura y cierre de un solo toque (conductor), con temporizador",
               "Vestiduras: SR - Tela Edición SR"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (ancho 1,816 mm, alto 1,450 mm, entre ejes 2,710 mm, cajuela 466 L, peso 1,394 kg y rendimiento combinado 19.8 / 19.2 km/l)."
         },
@@ -638,6 +701,13 @@
               "Vestiduras: Negro - Piel sintética color negro"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones tomadas de la ficha técnica del catálogo PDF 2026; la tabla «Precios y versiones» del sitio muestra otros valores (ancho 1,816 mm, alto 1,450 mm, entre ejes 2,710 mm, cajuela 466 L, peso 1,394 kg y rendimiento combinado 19.8 / 19.2 km/l)."
         }
       ]
@@ -650,7 +720,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/v-drive.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/v_drive/my26/vlp/catalogos/nissan-2026-V-Drive-manteleta.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/v_drive/my26/vap/nissan-2026-v_drive-d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "BASE MT",
@@ -708,6 +778,13 @@
               "Asientos en tela",
               "NissanConnect® Finder (opcional)"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Especificaciones y equipamiento tomados de la ficha técnica PDF 2026 (peso publicado: 1,087.5 kg) y de la página del modelo; la tabla «Precios y versiones» del sitio muestra datos distintos (106 hp, 105 lb-pie, 4,492 x 1,695 x 1,509 mm, rines de aluminio 15\", 18.2 km/l combinado) que no coinciden con el catálogo."
         },
@@ -769,6 +846,13 @@
               "NissanConnect® Finder (opcional)"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Especificaciones y equipamiento tomados de la ficha técnica PDF 2026 (peso publicado: 1,087.5 kg) y de la página del modelo; la tabla «Precios y versiones» del sitio muestra datos distintos (106 hp, 105 lb-pie, 4,492 x 1,695 x 1,509 mm, rines de aluminio 15\", 18.2 km/l combinado) que no coinciden con el catálogo."
         }
       ]
@@ -781,7 +865,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/z.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/z/my26/vlp/catalogos/nissan-2026-z-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/z/my26/vap/nissan-2026-z-rojo-d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Touring MT",
@@ -842,6 +926,13 @@
               "Cristales eléctricos con apertura y cierre de un sólo toque y sistema anti-opresión",
               "Vestiduras: Negro - Piel"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Distancia al piso publicada en el catálogo: 122.7 mm."
         },
@@ -905,6 +996,13 @@
               "Vestiduras: Negro - Piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Distancia al piso publicada en el catálogo: 122.7 mm."
         }
       ]
@@ -917,7 +1015,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/march.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/march/my26/vlp/catalogos/nissan-2026-march-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/march/my26/vap/nissan-2026-march_advance_ta_lateral.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Sense TM",
@@ -967,6 +1065,13 @@
               "Asiento trasero abatible",
               "Vestiduras: Negro - Tela"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Peso tomado de la tabla de versiones del sitio (1,004 kg); el catálogo PDF lista 981–993 kg (Sense) y 993–1,005 kg (Advance) en dos subcolumnas sin rotular, y una segunda columna de rendimiento (15.22 / 20.90 / 17.34 km/l)."
         },
@@ -1021,6 +1126,13 @@
               "Vestiduras: Negro - Tela"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Peso tomado de la tabla de versiones del sitio (1,004 kg); el catálogo PDF lista 981–993 kg (Sense) y 993–1,005 kg (Advance) en dos subcolumnas sin rotular, y una segunda columna de rendimiento (15.22 / 20.90 / 17.34 km/l)."
         }
       ]
@@ -1033,7 +1145,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/magnite.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/magnite/my26/vlp/catalogos/nissan-2026-magnite-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/magnite/my26/vap/nissan-2026-magnite-d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Advance MT",
@@ -1092,6 +1204,13 @@
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": null
         },
@@ -1153,6 +1272,13 @@
               "Vestiduras: Gris Con Negro - Tela / Piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": null
         },
         {
@@ -1212,6 +1338,13 @@
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Gris Con Negro - Tela / Piel"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": null
         },
@@ -1273,6 +1406,13 @@
               "Vestiduras: Gris Con Negro - Tela / Piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Dato dudoso en el sitio: la tabla de especificaciones de esta versión (nombrada CVT) repite los datos de la versión manual (transmisión MT de 5 velocidades, 118 lb-pie, 1,105 kg, 17.2/21.6/18.94 km/l); por la inconsistencia se dejan en null torque, peso y rendimientos. El catálogo PDF no lista las versiones Dark Armour."
         },
         {
@@ -1332,6 +1472,13 @@
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": null
         },
         {
@@ -1390,6 +1537,13 @@
               "NissanConnect Finder (Opcional)",
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": null
         }
@@ -1599,7 +1753,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/pathfinder.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/pathfinder/my26/vlp/catalogos/nissan-2026-pathfinder-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/pathfinder/my26/vap/nissan-2026-pathfinder-miniatura-d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Platinum",
@@ -1660,6 +1814,13 @@
               "Freno de mano eléctrico con función de Auto Hold"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Tracción publicada como «4WD» (Tracción inteligente 4WD). Cajuela: 470 L detrás de la tercera fila (1,274.2 L con la tercera fila abatida). Capacidad de arrastre: la tabla del sitio indica 2,722 kg, mientras el catálogo PDF la lista como «2022 kg» (dato en duda)."
         }
       ]
@@ -1672,7 +1833,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/kait.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/kait/my27/vlp/catalogos/nissan-2027-kait-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/kait/my27/vap/nissan-2027-kait-d.webp",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "ADVANCE CVT",
@@ -1733,6 +1894,13 @@
               "Cristales Eléctricos (4)",
               "Vestiduras: Tela interior Advance"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Ancho (1,760 mm sin espejos) y alto (1,611 mm) tomados del catálogo PDF; la tabla de versiones del sitio rotula 1,760 mm como «altura con rieles» y solo da ancho con espejos (1,961 mm)."
         },
@@ -1796,6 +1964,13 @@
               "Vestiduras: Tela interior Exclusive"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Ancho (1,760 mm sin espejos) y alto (1,611 mm) tomados del catálogo PDF; la tabla de versiones del sitio rotula 1,760 mm como «altura con rieles» y solo da ancho con espejos (1,961 mm)."
         },
         {
@@ -1858,6 +2033,13 @@
               "Vestiduras: Piel Sintetica"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Ancho (1,760 mm sin espejos) y alto (1,611 mm) tomados del catálogo PDF; la tabla de versiones del sitio rotula 1,760 mm como «altura con rieles» y solo da ancho con espejos (1,961 mm)."
         }
       ]
@@ -1870,7 +2052,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/x-trail.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/xtrail/my27/vlp/catalogos/nissan-2027-x-trail_catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/xtrail/my27/vap/nissan-2027-xtrail_vista_lateral_v1.d.jpg",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Advance 2 Row",
@@ -1931,6 +2113,13 @@
               "Asiento de segunda fila reclinable y abatible 60/40",
               "Vestiduras: Negro - Asientos con vestiduras de tela"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Alto incluye rieles. `cajuela_l` en null: el sitio publica 1,396 L con asientos abatidos y un valor de 951 rotulado en mm para la segunda fila en posición vertical (dato en duda)."
         },
@@ -1994,6 +2183,13 @@
               "Vestiduras: Negro - Asientos con vestiduras de piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Alto incluye rieles. `cajuela_l` en null: el sitio publica 1,396 L con asientos abatidos y un valor de 951 rotulado en mm para la segunda fila en posición vertical (dato en duda)."
         },
         {
@@ -2056,6 +2252,13 @@
               "Vestiduras: Negro - Asientos con vestiduras de piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Alto incluye rieles. `cajuela_l` en null: el sitio publica 1,396 L con asientos abatidos y un valor de 951 rotulado en mm para la segunda fila en posición vertical (dato en duda)."
         },
         {
@@ -2117,6 +2320,13 @@
               "NissanConnect Services",
               "Vestiduras: Negro - Asientos con vestiduras de piel"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Alto incluye rieles. `cajuela_l` en null: el sitio publica 1,396 L con asientos abatidos y un valor de 951 rotulado en mm para la segunda fila en posición vertical (dato en duda)."
         }
@@ -2266,7 +2476,7 @@
       "url_fuente": "https://www.nissan.com.mx/vehiculos/todos/kicks.html",
       "url_ficha": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/kicks/my27/vlp/catalogos/nissan-2027-kicks-catalogo.pdf",
       "imagen": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/kicks/my27/vap/nissan-2027-kicks-vista_lateral_v3-d.webp",
-      "garantia": null,
+      "garantia": "3 años o 60,000 km (lo que suceda primero)",
       "versiones": [
         {
           "nombre": "Advance CVT",
@@ -2327,6 +2537,13 @@
               "Controles de audio al volante, manos libres, control crucero, reconocimiento de voz y TFT",
               "Vestiduras: Negro - Tela"
             ]
+          },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
           },
           "notas": "Cajuela: el sitio publica 850 L con asientos arriba y 1,700 L con asientos abatidos. La tabla de versiones del sitio no indica el tipo de freno trasero para esta versión; el catálogo PDF indica disco para la gama."
         },
@@ -2390,6 +2607,13 @@
               "Vestiduras: Negro - Piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Cajuela: el sitio publica 850 L con asientos arriba y 1,700 L con asientos abatidos."
         },
         {
@@ -2452,6 +2676,13 @@
               "Vestiduras: Negro - Piel"
             ]
           },
+          "fuentes": {
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Política general del sitio: página «Garantía Extendida» (la Garantía Original vence a los 3 años o 60,000 km) y preguntas frecuentes de Kicks Play e-POWER y X-Trail e-POWER (todos los vehículos Nissan: 3 años o 60 mil km, lo que suceda primero)",
+              "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/garantia-extendida.html"
+            }
+          },
           "notas": "Cajuela: el sitio publica 850 L con asientos arriba y 1,700 L con asientos abatidos."
         }
       ]
@@ -2477,7 +2708,7 @@
             "potencia_hp": 166,
             "torque_lbpie": 178,
             "transmision": "Manual de 6 velocidades",
-            "traccion": null,
+            "traccion": "Trasera",
             "rendimiento_ciudad_kml": 10.1,
             "rendimiento_carretera_kml": 14.8,
             "rendimiento_combinado_kml": 11.8,
@@ -2519,7 +2750,14 @@
               "Diferencial de deslizamiento limitado (LSD)"
             ]
           },
-          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. `altura_piso_mm` es el claro al piso estático del catálogo PDF."
+          "fuentes": {
+            "traccion": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Nissan NP300 2026, sección «Arranque y conducción», tabla de cambio de la caja de transferencia, p. 370 (2WD: ruedas con tracción = ruedas traseras); también p. 504, «chasis de cabina única con tracción en las ruedas traseras»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/np300/my26/vlp/manual/manual-nissan-np300-2026.pdf"
+            }
+          },
+          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; el eje (ruedas traseras) se tomó del manual del propietario NP300 2026. `altura_piso_mm` es el claro al piso estático del catálogo PDF. Diferencia menor: el manual del propietario 2026 (p. 503) indica 5,066 mm de largo total para el chasis de cabina sencilla; se conserva el valor de la ficha (5,065 mm)."
         },
         {
           "nombre": "Pick Up TM AC",
@@ -2532,7 +2770,7 @@
             "potencia_hp": 166,
             "torque_lbpie": 178,
             "transmision": "Manual de 6 velocidades",
-            "traccion": null,
+            "traccion": "Trasera",
             "rendimiento_ciudad_kml": 10.1,
             "rendimiento_carretera_kml": 14.8,
             "rendimiento_combinado_kml": 11.8,
@@ -2576,7 +2814,14 @@
               "Control de velocidad crucero con limitador de velocidad (ASL)"
             ]
           },
-          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. `altura_piso_mm` es el claro al piso estático del catálogo PDF."
+          "fuentes": {
+            "traccion": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Nissan NP300 2026, sección «Arranque y conducción», tabla de cambio de la caja de transferencia, p. 370 (2WD: ruedas con tracción = ruedas traseras); también p. 504, «chasis de cabina única con tracción en las ruedas traseras»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/np300/my26/vlp/manual/manual-nissan-np300-2026.pdf"
+            }
+          },
+          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; el eje (ruedas traseras) se tomó del manual del propietario NP300 2026. `altura_piso_mm` es el claro al piso estático del catálogo PDF."
         },
         {
           "nombre": "Chasis Diesel TM AC VDC",
@@ -2589,7 +2834,7 @@
             "potencia_hp": 161,
             "torque_lbpie": 297,
             "transmision": "Manual de 6 velocidades",
-            "traccion": null,
+            "traccion": "Trasera",
             "rendimiento_ciudad_kml": 12.9,
             "rendimiento_carretera_kml": 15.5,
             "rendimiento_combinado_kml": 14,
@@ -2631,7 +2876,14 @@
               "Diferencial de deslizamiento limitado (LSD)"
             ]
           },
-          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null. `altura_piso_mm` es el claro al piso estático del catálogo PDF."
+          "fuentes": {
+            "traccion": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Nissan NP300 2026, sección «Arranque y conducción», tabla de cambio de la caja de transferencia, p. 370 (2WD: ruedas con tracción = ruedas traseras); también p. 504, «chasis de cabina única con tracción en las ruedas traseras»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/np300/my26/vlp/manual/manual-nissan-np300-2026.pdf"
+            }
+          },
+          "notas": "El sitio publica la tracción como «2WD» sin indicar el eje motriz; el eje (ruedas traseras) se tomó del manual del propietario NP300 2026. `altura_piso_mm` es el claro al piso estático del catálogo PDF. Diferencia menor: el manual del propietario 2026 (p. 503) indica 5,066 mm de largo total para el chasis de cabina sencilla; se conserva el valor de la ficha (5,065 mm)."
         }
       ]
     },
@@ -3127,7 +3379,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "De muelles",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3150,6 +3402,13 @@
               "Vidrios eléctricos de un solo toque lado conductor (antipellizco)",
               "Vestiduras: Negro - Asientos tela"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado). El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null.",
           "precio_especial": true
@@ -3188,7 +3447,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3212,6 +3471,13 @@
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vestiduras: Negro - Asientos tela"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado). El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null.",
           "precio_especial": true
@@ -3250,7 +3516,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3273,6 +3539,13 @@
               "Vidrios eléctricos de un solo toque lado conductor (antipellizco)",
               "Vestiduras: Negro - Asientos tela"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado).",
           "precio_especial": true
@@ -3311,7 +3584,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3335,6 +3608,13 @@
               "Asiento trasero de banca plegable + Descansabrazos central",
               "Vestiduras: Negro - Asientos tela"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado). El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null.",
           "precio_especial": true
@@ -3373,7 +3653,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3398,6 +3678,13 @@
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos piel"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado). El sitio publica la tracción como «2WD» sin indicar el eje motriz; `traccion` queda en null.",
           "precio_especial": true
@@ -3436,7 +3723,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3461,6 +3748,13 @@
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos de piel OFFROAD"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado).",
           "precio_especial": true
@@ -3499,7 +3793,7 @@
             "frenos": "Disco ventilado / tambor",
             "suspension_delantera": "Doble horquilla con barra estabilizadora",
             "suspension_trasera": "Multilink de 5 brazos",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Bolsa de aire frontal para conductor, pasajero, laterales y de cortina + intermitentes automáticas postcolisión",
               "Control Dinamico Vehicular (VDC)",
@@ -3524,6 +3818,13 @@
               "NissanConnect Finder ®",
               "Vestiduras: Negro - Asientos piel"
             ]
+          },
+          "fuentes": {
+            "bolsas_aire": {
+              "tipo": "manual",
+              "detalle": "Hoja de rescate (rescue sheet) Nissan Frontier D24 4 puertas Pick-Up 2027, Nissan Mexicana, octubre 2026, p. 1: el diagrama marca 6 bolsas de aire (2 frontales, 2 laterales en asientos delanteros y 2 de cortina); publicada en «Manuales y guías»",
+              "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/manual/SPA%20Nissan_Frontier_Pick%20Up_2027_4D_D24_LHD.pdf"
+            }
           },
           "notas": "`ancho_mm` es el ancho con espejos abatidos del catálogo PDF (1,878 mm); el ancho total con espejos va de 2,076 a 2,116 mm según versión. `altura_piso_mm` es el claro al piso estático (redondeado).",
           "precio_especial": true

@@ -76,3 +76,45 @@ Un archivo JSON por marca en `data/<marca>.json` (UTF-8, sin BOM). Solo informac
 - Unidades: potencia en hp, torque en lb-pie, medidas en mm, peso en kg, volúmenes en litros, rendimiento en km/l, batería en kWh, autonomía en km. Si la marca publica en otra unidad se convierte (1 kW = 1.341 hp; 1 Nm = 0.7376 lb-pie; 1 cv = 0.986 hp) y se redondea; el valor original se anota en `notas`.
 - Autonomía: `autonomia_km` es la eléctrica (en eléctricos, la total). En híbridos enchufables, la autonomía combinada de gasolina más batería va en `autonomia_total_km`. Anotar el ciclo (NEDC, WLTP, CLTC, EPA) en `notas`.
 - `seguridad` y `equipamiento`: de 4 a 10 frases cortas por versión, lo más relevante para comparar.
+
+## Fuente de cada dato
+
+Por omisión, un dato viene de la ficha técnica o de la página del modelo (`url_ficha`, `url_fuente`). Cuando un dato se toma de otro documento, la versión lo declara en `fuentes`, con una entrada por campo:
+
+```json
+"specs": { "peso_kg": 1345, "rendimiento_combinado_kml": 17.2 },
+"fuentes": {
+  "peso_kg": { "tipo": "manual", "detalle": "Manual del propietario Corolla 2027, sección Especificaciones", "url": "https://www.toyota.mx/..." },
+  "rendimiento_combinado_kml": { "tipo": "gobierno", "detalle": "Portal de gobierno, registro Corolla 2027 2.0 L CVT", "url": "https://...gob.mx/..." }
+}
+```
+
+Valores de `tipo`:
+
+- `manual`: manual del propietario publicado en el sitio oficial de la marca.
+- `catalogo`: catálogo, folleto o guía de producto publicado en el sitio oficial de la marca.
+- `sitio`: otra página del sitio oficial (configurador, cotizador, preguntas frecuentes, página de garantía).
+- `gobierno`: portal oficial del gobierno de México (dominio `.gob.mx`). Solo se usa para rendimiento de combustible.
+
+Reglas de la pasada de huecos:
+
+- Solo se llenan campos vacíos. Un valor ya cargado no se sustituye; si el nuevo documento lo contradice, se anota la diferencia en `notas` y se reporta.
+- El documento debe corresponder al mismo modelo y año modelo, o decir expresamente que lo cubre. Un manual de otro año o de otro mercado no sirve.
+- Se edita el JSON existente (cargar, modificar, guardar). No se regenera desde cero ni con guiones anteriores, porque el archivo tiene correcciones posteriores.
+
+## Rendimiento según el gobierno
+
+El rendimiento del catálogo oficial de la CONUEE no se mezcla con el que publica cada marca: es una prueba de laboratorio no ajustada al uso real (algunas marcas publican esa misma cifra y otras una ajustada, más baja). La copia completa del catálogo (`data/_gobierno.json`) es solo de trabajo y no se sube al repositorio; el sitio publica únicamente las cifras citadas en el cruce, que lleva su propia `fuente` (nombre, url, fecha de consulta). Se muestra en renglones propios para poder comparar todas las marcas con el mismo método.
+
+`data/_gobierno_cruce.json` dice qué registro del catálogo corresponde a cada versión:
+
+```json
+{ "cruces": [
+  { "id": "honda-civic-2027", "version": "i-Style", "anio": 2027, "registro": "CIVIC I-STYLE",
+    "ciudad": 15.1, "carretera": 21.3, "combinado": 17.4,
+    "url": "https://www.gob.mx/cms/uploads/...pdf#page=27",
+    "confianza": "alta", "criterio": "Mismo año, misma versión, motor 2.0 L y CVT" }
+] }
+```
+
+El generador solo aplica los cruces con `confianza: "alta"` y cuyo `anio` coincide con el año modelo. Un registro de 2026 no se usa para un modelo 2027.

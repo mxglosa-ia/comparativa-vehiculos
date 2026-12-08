@@ -219,6 +219,166 @@
       ]
     },
     {
+      "id": "honda-cr-v-hybrid-2026",
+      "nombre": "CR-V Hybrid",
+      "anio": 2026,
+      "categoria": "Crossover y suv",
+      "url_fuente": "https://www.honda.mx/autos/cr-v-hibrido/2026",
+      "url_ficha": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_CRV_Hybrid_2026.pdf",
+      "imagen": "https://www.honda.mx/web/img/cars/models/crv-hibrido/2026/colors/blanco.png",
+      "garantia": "3 años",
+      "versiones": [
+        {
+          "nombre": "Touring HEV",
+          "precio": 957900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Híbrido",
+            "motor": "Sistema híbrido de dos motores: 2.0 L, 4 cilindros en línea, 16 válvulas DOHC VTEC + motor eléctrico de tracción",
+            "cilindrada_l": 2,
+            "potencia_hp": 204,
+            "torque_lbpie": 247,
+            "transmision": "E-CVT",
+            "traccion": null,
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": 17,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 4695,
+            "ancho_mm": 1866,
+            "alto_mm": 1680,
+            "distancia_ejes_mm": 2701,
+            "altura_piso_mm": null,
+            "peso_kg": 1736,
+            "cajuela_l": 983,
+            "tanque_l": 57,
+            "pasajeros": 5,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "Aluminio 19\" (235/55 R19)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 10,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, laterales traseras, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Honda LaneWatch (monitor de asistencia de cambio de carril)",
+              "Asistencia a la estabilidad del vehículo (VSA)",
+              "Frenos ABS con distribución electrónica de frenado (EBD)",
+              "Cámara de reversa de 3 ángulos",
+              "Sensores de estacionamiento delanteros y traseros",
+              "Monitoreo de presión de llantas (TPMS)"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\" con 12 bocinas Bose, Apple CarPlay y Android Auto inalámbricos",
+              "Clima automático de doble zona",
+              "Vestiduras de piel sintética",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Asiento del conductor con ajuste eléctrico de 8 vías y memorias",
+              "Cargador inalámbrico para teléfono",
+              "Faros LED",
+              "Pantalla multi-información (MID) de 7\"",
+              "Cajuela eléctrica con apertura manos libres"
+            ]
+          },
+          "fuentes": {
+            "rendimiento_combinado_kml": {
+              "tipo": "sitio",
+              "detalle": "Preguntas frecuentes de honda.mx, «¿Qué rendimiento de gasolina ofrecen los autos híbridos Honda en México?»: rendimiento combinado aproximado por modelo (CR-V Hybrid: 17.0 km/l), sin distinguir versión ni año modelo",
+              "url": "https://www.honda.mx/preguntas-frecuentes"
+            },
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Preguntas frecuentes de honda.mx, «¿Cuánto dura la garantía de los autos híbridos Honda en México?»: 3 años para el vehículo en todos los híbridos Honda",
+              "url": "https://www.honda.mx/preguntas-frecuentes"
+            }
+          },
+          "notas": "Página publicada sin cotizador ni enlace desde el menú; confirmar disponibilidad con el distribuidor. Precio: la página 2026 muestra «Precio desde $957,900». El modelo CR-V Hybrid también se agrupa en «HÍBRIDOS» en el sitio. Potencia neta del sistema híbrido: 204 hp @ 6,000 rpm y 247 lb-pie @ 0-2,000 rpm; motor de gasolina 145 hp @ 6,100 rpm y 138 lb-pie @ 4,500 rpm; motor eléctrico de tracción 181 hp y 247 lb-pie. Rendimiento combinado: valor aproximado publicado por modelo en Preguntas frecuentes de honda.mx (17.0 km/l), no por versión ni año modelo. Tracción: el sitio indica que esta versión no incluye AWD, pero no especifica el eje de tracción. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+        },
+        {
+          "nombre": "Sport Touring HEV",
+          "precio": 985900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Híbrido",
+            "motor": "Sistema híbrido de dos motores: 2.0 L, 4 cilindros en línea, 16 válvulas DOHC VTEC + motor eléctrico de tracción",
+            "cilindrada_l": 2,
+            "potencia_hp": 204,
+            "torque_lbpie": 247,
+            "transmision": "E-CVT",
+            "traccion": "AWD",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": 17,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 4695,
+            "ancho_mm": 1866,
+            "alto_mm": 1680,
+            "distancia_ejes_mm": 2701,
+            "altura_piso_mm": null,
+            "peso_kg": 1766,
+            "cajuela_l": 983,
+            "tanque_l": 57,
+            "pasajeros": 5,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "Aluminio 19\" (235/55 R19)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 10,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, laterales traseras, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Honda LaneWatch (monitor de asistencia de cambio de carril)",
+              "Asistencia a la estabilidad del vehículo (VSA)",
+              "Frenos ABS con distribución electrónica de frenado (EBD)",
+              "Cámara de reversa de 3 ángulos",
+              "Sensores de estacionamiento delanteros y traseros",
+              "Monitoreo de presión de llantas (TPMS)"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\" con 12 bocinas Bose, Apple CarPlay y Android Auto inalámbricos",
+              "Clima automático de doble zona",
+              "Vestiduras de piel sintética",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Asiento del conductor con ajuste eléctrico de 8 vías y memorias",
+              "Cargador inalámbrico para teléfono",
+              "Faros LED",
+              "Pantalla multi-información (MID) de 7\"",
+              "Cajuela eléctrica con apertura manos libres"
+            ]
+          },
+          "fuentes": {
+            "rendimiento_combinado_kml": {
+              "tipo": "sitio",
+              "detalle": "Preguntas frecuentes de honda.mx, «¿Qué rendimiento de gasolina ofrecen los autos híbridos Honda en México?»: rendimiento combinado aproximado por modelo (CR-V Hybrid: 17.0 km/l), sin distinguir versión ni año modelo",
+              "url": "https://www.honda.mx/preguntas-frecuentes"
+            },
+            "garantia": {
+              "tipo": "sitio",
+              "detalle": "Preguntas frecuentes de honda.mx, «¿Cuánto dura la garantía de los autos híbridos Honda en México?»: 3 años para el vehículo en todos los híbridos Honda",
+              "url": "https://www.honda.mx/preguntas-frecuentes"
+            }
+          },
+          "notas": "Precio: tomado de los datos incrustados en la página 2026 (sin cotizador); la página solo muestra el «Precio desde» de la versión de entrada. Potencia neta del sistema híbrido: 204 hp @ 6,000 rpm y 247 lb-pie @ 0-2,000 rpm; motor de gasolina 145 hp @ 6,100 rpm y 138 lb-pie @ 4,500 rpm; motor eléctrico de tracción 181 hp y 247 lb-pie. Rendimiento combinado: valor aproximado publicado por modelo en Preguntas frecuentes de honda.mx (17.0 km/l), no por versión ni año modelo. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+        }
+      ]
+    },
+    {
       "id": "honda-accord-hybrid-2026",
       "nombre": "Accord Hybrid",
       "anio": 2026,
@@ -1205,6 +1365,201 @@
       ]
     },
     {
+      "id": "honda-hr-v-2026",
+      "nombre": "HR-V",
+      "anio": 2026,
+      "categoria": "Crossover y suv",
+      "url_fuente": "https://www.honda.mx/autos/hr-v/2026",
+      "url_ficha": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_HRV_2026.pdf",
+      "imagen": "https://www.honda.mx/web/img/cars/models/hrv/2026/colors/plata.png",
+      "garantia": null,
+      "versiones": [
+        {
+          "nombre": "Uniq CVT",
+          "precio": 610900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Gasolina",
+            "motor": "2.0 L, 4 cilindros en línea, 16 válvulas DOHC Dual VTC e i-VTEC",
+            "cilindrada_l": 2,
+            "potencia_hp": 155,
+            "torque_lbpie": 136,
+            "transmision": "CVT",
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": null,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 4568,
+            "ancho_mm": 1840,
+            "alto_mm": 1620,
+            "distancia_ejes_mm": 2655,
+            "altura_piso_mm": null,
+            "peso_kg": 1439,
+            "cajuela_l": 691,
+            "tanque_l": 57,
+            "pasajeros": 5,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "17\" gris (215/60 R17)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 8,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Asistencia a la estabilidad del vehículo (VSA) con control de tracción",
+              "Frenos ABS",
+              "Cámara de reversa de 3 ángulos",
+              "Monitoreo de presión de llantas (TPMS)",
+              "Asistencia de arranque en pendiente (HSA) y control de descenso (HDC)",
+              "Anclajes LATCH para silla de bebé"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\" con 4 bocinas, Apple CarPlay y Android Auto inalámbricos",
+              "Aire acondicionado automático",
+              "Vestiduras de tela",
+              "Encendido del motor por botón",
+              "Faros LED",
+              "Pantalla multi-información (MID) de 7\"",
+              "Paletas de cambio al volante"
+            ]
+          },
+          "notas": "Página publicada sin cotizador ni enlace desde el menú; confirmar disponibilidad con el distribuidor. Precio: la página 2026 muestra «Precio desde $610,900». Cajuela: Volumen máximo de carga de la cajuela con los asientos de la segunda fila sin abatir / abatidos: 691 / 1,560 litros; se registra el primer valor. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
+        },
+        {
+          "nombre": "Sport",
+          "precio": 650900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Gasolina",
+            "motor": "2.0 L, 4 cilindros en línea, 16 válvulas DOHC Dual VTC e i-VTEC",
+            "cilindrada_l": 2,
+            "potencia_hp": 155,
+            "torque_lbpie": 136,
+            "transmision": "CVT",
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": null,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 4568,
+            "ancho_mm": 1840,
+            "alto_mm": 1620,
+            "distancia_ejes_mm": 2655,
+            "altura_piso_mm": null,
+            "peso_kg": 1464,
+            "cajuela_l": 691,
+            "tanque_l": 57,
+            "pasajeros": 5,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "18\" negro (225/55 R18)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 8,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Asistencia a la estabilidad del vehículo (VSA) con control de tracción",
+              "Frenos ABS",
+              "Cámara de reversa de 3 ángulos",
+              "Monitoreo de presión de llantas (TPMS)",
+              "Asistencia de arranque en pendiente (HSA) y control de descenso (HDC)",
+              "Anclajes LATCH para silla de bebé"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\" con 8 bocinas, Apple CarPlay y Android Auto inalámbricos",
+              "Aire acondicionado automático",
+              "Vestiduras de piel perforada y costuras contrastantes",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Cargador inalámbrico para teléfono",
+              "Faros LED",
+              "Pantalla multi-información (MID) de 7\"",
+              "Encendido remoto del motor desde la llave",
+              "Paletas de cambio al volante"
+            ]
+          },
+          "notas": "Precio: tomado de los datos incrustados en la página 2026 (sin cotizador); la página solo muestra el «Precio desde» de la versión de entrada. Cajuela: Volumen máximo de carga de la cajuela con los asientos de la segunda fila sin abatir / abatidos: 691 / 1,560 litros; se registra el primer valor. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
+        },
+        {
+          "nombre": "Touring",
+          "precio": 680900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Gasolina",
+            "motor": "2.0 L, 4 cilindros en línea, 16 válvulas DOHC Dual VTC e i-VTEC",
+            "cilindrada_l": 2,
+            "potencia_hp": 155,
+            "torque_lbpie": 136,
+            "transmision": "CVT",
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": null,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 4568,
+            "ancho_mm": 1840,
+            "alto_mm": 1620,
+            "distancia_ejes_mm": 2655,
+            "altura_piso_mm": null,
+            "peso_kg": 1465,
+            "cajuela_l": 691,
+            "tanque_l": 57,
+            "pasajeros": 5,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "18\" negro (225/55 R18)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 8,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Asistencia a la estabilidad del vehículo (VSA) con control de tracción",
+              "Frenos ABS",
+              "Cámara de reversa de 3 ángulos",
+              "Sensores de estacionamiento delanteros y traseros",
+              "Monitoreo de presión de llantas (TPMS)",
+              "Asistencia de arranque en pendiente (HSA) y control de descenso (HDC)"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\" con 8 bocinas, Apple CarPlay y Android Auto inalámbricos",
+              "Clima automático de doble zona",
+              "Vestiduras de piel perforada y costuras contrastantes",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Asiento del conductor con ajuste eléctrico de 8 vías",
+              "Cargador inalámbrico para teléfono",
+              "Faros LED",
+              "Pantalla multi-información (MID) de 7\"",
+              "Encendido remoto del motor desde la llave"
+            ]
+          },
+          "notas": "Precio: tomado de los datos incrustados en la página 2026 (sin cotizador); la página solo muestra el «Precio desde» de la versión de entrada. Cajuela: Volumen máximo de carga de la cajuela con los asientos de la segunda fila sin abatir / abatidos: 691 / 1,560 litros; se registra el primer valor. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
+        }
+      ]
+    },
+    {
       "id": "honda-cr-v-2027",
       "nombre": "CR-V",
       "anio": 2027,
@@ -1274,7 +1629,7 @@
               "Cajuela con apertura eléctrica"
             ]
           },
-          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: 10, cifra publicada en la página del modelo y en el brochure («cuenta con 10 bolsas de aire»: frontales, 2 laterales y 2 de rodilla en la 1ª fila; 2 de cortina y 2 laterales en la 2ª fila); coincide con el conteo derivado de la lista de equipamiento."
         },
         {
           "nombre": "Touring",
@@ -1336,7 +1691,7 @@
               "Cajuela eléctrica con apertura manos libres"
             ]
           },
-          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: 10, cifra publicada en la página del modelo y en el brochure («cuenta con 10 bolsas de aire»: frontales, 2 laterales y 2 de rodilla en la 1ª fila; 2 de cortina y 2 laterales en la 2ª fila); coincide con el conteo derivado de la lista de equipamiento."
         }
       ]
     },
@@ -1410,7 +1765,7 @@
               "Cajuela con apertura eléctrica"
             ]
           },
-          "notas": "Año modelo 2026 con página y cotizador propios en honda.mx (https://www.honda.mx/autos/cr-v/2026); el sitio ya ofrece también el año modelo 2027. Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+          "notas": "Año modelo 2026 con página y cotizador propios en honda.mx (https://www.honda.mx/autos/cr-v/2026); el sitio ya ofrece también el año modelo 2027. Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: 10, cifra publicada en la página del modelo y en el brochure («cuenta con 10 bolsas de aire»: frontales, 2 laterales y 2 de rodilla en la 1ª fila; 2 de cortina y 2 laterales en la 2ª fila); coincide con el conteo derivado de la lista de equipamiento."
         },
         {
           "nombre": "Touring",
@@ -1472,7 +1827,7 @@
               "Cajuela eléctrica con apertura manos libres"
             ]
           },
-          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (10) derivado de la lista publicada (frontales, laterales, laterales traseras, de cortina, de rodillas; dos por tipo)."
+          "notas": "Tracción: el sitio no la especifica. Cajuela: volumen máximo de carga detrás de la segunda fila de asientos. Bolsas de aire: 10, cifra publicada en la página del modelo y en el brochure («cuenta con 10 bolsas de aire»: frontales, 2 laterales y 2 de rodilla en la 1ª fila; 2 de cortina y 2 laterales en la 2ª fila); coincide con el conteo derivado de la lista de equipamiento."
         }
       ]
     },
@@ -1745,6 +2100,142 @@
             ]
           },
           "notas": "Cajuela: volumen de carga detrás de la 3a fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
+        }
+      ]
+    },
+    {
+      "id": "honda-odyssey-2026",
+      "nombre": "Odyssey",
+      "anio": 2026,
+      "categoria": "Minivan",
+      "url_fuente": "https://www.honda.mx/autos/odyssey/2026",
+      "url_ficha": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_ODYSSEY_2026.pdf",
+      "imagen": "https://www.honda.mx/web/img/cars/models/odyssey/2026/colors/touring/acero.png",
+      "garantia": null,
+      "versiones": [
+        {
+          "nombre": "Touring",
+          "precio": 1202900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Gasolina",
+            "motor": "3.5 L V6, 24 válvulas SOHC VTEC",
+            "cilindrada_l": 3.5,
+            "potencia_hp": 280,
+            "torque_lbpie": 262,
+            "transmision": "Automática de 10 velocidades",
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": null,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 5213,
+            "ancho_mm": 1995,
+            "alto_mm": 1735,
+            "distancia_ejes_mm": 3000,
+            "altura_piso_mm": null,
+            "peso_kg": 2072,
+            "cajuela_l": 886,
+            "tanque_l": 73.8,
+            "pasajeros": 8,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "Aluminio 19\" (235/55 R19)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 8,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Asistencia a la estabilidad del vehículo (VSA)",
+              "Frenos ABS con distribución electrónica de frenado (EBD)",
+              "Cámara de reversa de 3 ángulos",
+              "Sensores de estacionamiento delanteros y traseros",
+              "Monitoreo de presión de llantas (TPMS)",
+              "Asistencia de arranque en pendiente (HSA)"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\", Apple CarPlay y Android Auto inalámbricos",
+              "Audio premium de 11 bocinas con subwoofer",
+              "Puertas traseras corredizas eléctricas",
+              "Sistema de entretenimiento trasero con pantalla de 12.8\"",
+              "Clima automático de triple zona",
+              "Vestiduras de piel",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Asiento del conductor con ajuste eléctrico de 8 vías y memorias",
+              "Asientos delanteros con calefacción y ventilación"
+            ]
+          },
+          "notas": "Página publicada sin cotizador ni enlace desde el menú; confirmar disponibilidad con el distribuidor. Precio: la página 2026 muestra «Precio desde $1,202,900». El encabezado de la página 2026 dice «ODYSSEY 2025», aunque la dirección, los datos de versiones y el brochure enlazado son del año modelo 2026. Navegación: la tabla de la página 2026 no lista sistema de navegación para esta versión; el brochure enlazado lo marca para Touring y Black Edition. Cajuela: volumen de carga detrás de la 3a fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
+        },
+        {
+          "nombre": "Black Edition",
+          "precio": 1232900,
+          "precio_nota": null,
+          "specs": {
+            "tipo_motorizacion": "Gasolina",
+            "motor": "3.5 L V6, 24 válvulas SOHC VTEC",
+            "cilindrada_l": 3.5,
+            "potencia_hp": 280,
+            "torque_lbpie": 262,
+            "transmision": "Automática de 10 velocidades",
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": null,
+            "rendimiento_carretera_kml": null,
+            "rendimiento_combinado_kml": null,
+            "bateria_kwh": null,
+            "autonomia_km": null,
+            "carga_rapida": null,
+            "aceleracion_0_100_s": null,
+            "largo_mm": 5213,
+            "ancho_mm": 1995,
+            "alto_mm": 1735,
+            "distancia_ejes_mm": 3000,
+            "altura_piso_mm": null,
+            "peso_kg": 2072,
+            "cajuela_l": 886,
+            "tanque_l": 73.8,
+            "pasajeros": 8,
+            "capacidad_carga_kg": null,
+            "capacidad_arrastre_kg": null,
+            "rines": "Aluminio 19\" negro (235/55 R19)",
+            "frenos": "Disco en las cuatro ruedas",
+            "suspension_delantera": "MacPherson",
+            "suspension_trasera": "Multi-link",
+            "bolsas_aire": 8,
+            "seguridad": [
+              "Bolsas de aire frontales, laterales, de cortina y de rodillas",
+              "Honda Sensing: crucero adaptativo (ACC) y frenado de mitigación de colisión (CMBS)",
+              "Conservación de carril (LKAS), mitigación de salida de carretera (RDM) y luces altas automáticas",
+              "Monitoreo de punto ciego (BSI) y prevención de colisión trasera (CTM)",
+              "Asistencia a la estabilidad del vehículo (VSA)",
+              "Frenos ABS con distribución electrónica de frenado (EBD)",
+              "Cámara de reversa de 3 ángulos",
+              "Sensores de estacionamiento delanteros y traseros",
+              "Monitoreo de presión de llantas (TPMS)",
+              "Asistencia de arranque en pendiente (HSA)"
+            ],
+            "equipamiento": [
+              "Pantalla táctil de 9\", Apple CarPlay y Android Auto inalámbricos",
+              "Audio premium de 11 bocinas con subwoofer",
+              "Puertas traseras corredizas eléctricas",
+              "Sistema de entretenimiento trasero con pantalla de 12.8\"",
+              "Clima automático de triple zona",
+              "Vestiduras de piel con insertos rojos",
+              "Quemacocos eléctrico",
+              "Acceso inteligente sin llave y encendido por botón",
+              "Asiento del conductor con ajuste eléctrico de 8 vías y memorias",
+              "Asientos delanteros con calefacción y ventilación"
+            ]
+          },
+          "notas": "Precio: tomado de los datos incrustados en la página 2026 (sin cotizador); la página solo muestra el «Precio desde» de la versión de entrada. Navegación: la tabla de la página 2026 lista «Sistema de navegación con comandos de voz y Kid’s Navi Tracking App» solo para esta versión; el brochure enlazado lo marca para Touring y Black Edition. Cajuela: volumen de carga detrás de la 3a fila de asientos. Bolsas de aire: el sitio no publica el número; conteo (8) derivado de la lista publicada (frontales, laterales, de cortina, de rodillas; dos por tipo)."
         }
       ]
     }

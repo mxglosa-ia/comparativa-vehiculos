@@ -499,7 +499,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros, SFI, VVT-iE en admisión, VVT-i en escape y D-4S, ETCS-i",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 168,
             "torque_lbpie": 147,
             "transmision": "CVT",
@@ -556,7 +556,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros, SFI, VVT-iE en admisión, VVT-i en escape y D-4S, ETCS-i",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 168,
             "torque_lbpie": 147,
             "transmision": "CVT",
@@ -613,7 +613,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros, SFI, VVT-iE en admisión, VVT-i en escape y D-4S, ETCS-i",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 168,
             "torque_lbpie": 147,
             "transmision": "CVT",
@@ -673,7 +673,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros, SFI, VVT-iE en admisión, VVT-i en escape y D-4S, ETCS-i",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 168,
             "torque_lbpie": 147,
             "transmision": "CVT (10 cambios simulados)",
@@ -1449,7 +1449,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "Turbo 1.0 L, 3 cilindros en línea",
-            "cilindrada_l": 1.0,
+            "cilindrada_l": 1,
             "potencia_hp": 97,
             "torque_lbpie": 103,
             "transmision": "Manual de 5 velocidades",
@@ -1506,7 +1506,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "Turbo 1.0 L, 3 cilindros en línea",
-            "cilindrada_l": 1.0,
+            "cilindrada_l": 1,
             "potencia_hp": 97,
             "torque_lbpie": 103,
             "transmision": "CVT con 7 velocidades simuladas",
@@ -1564,7 +1564,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "Turbo 1.0 L, 3 cilindros en línea",
-            "cilindrada_l": 1.0,
+            "cilindrada_l": 1,
             "potencia_hp": 97,
             "torque_lbpie": 103,
             "transmision": "CVT con 7 velocidades simuladas",
@@ -1634,7 +1634,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros en línea",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 169,
             "torque_lbpie": 150,
             "transmision": "CVT con 10 velocidades simuladas",
@@ -1693,7 +1693,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "2.0 L, 4 cilindros en línea",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 169,
             "torque_lbpie": 150,
             "transmision": "CVT con 10 velocidades simuladas",
@@ -1765,7 +1765,7 @@
           "specs": {
             "tipo_motorizacion": "Híbrido",
             "motor": "2.0 L, 4 cilindros en línea, VVT-iE en admisión, VVT-i en escape, D-4S, ETCS-i + motor eléctrico (sistema híbrido HSD)",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 196,
             "torque_lbpie": 139,
             "transmision": "Engranaje planetario con 6 velocidades simuladas",
@@ -1815,7 +1815,7 @@
               "Vestiduras de tela"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Diferencia entre documentos: el manual del propietario Corolla Cross HV 2026 (OM0A109S, sección 8-1) indica longitud total de 4,480 mm; la ficha técnica publica 4,490 mm (se conserva el valor de la ficha)."
         },
         {
           "nombre": "XSE HEV",
@@ -1824,7 +1824,7 @@
           "specs": {
             "tipo_motorizacion": "Híbrido",
             "motor": "2.0 L, 4 cilindros en línea, VVT-iE en admisión, VVT-i en escape, D-4S, ETCS-i + motor eléctrico (sistema híbrido HSD)",
-            "cilindrada_l": 2.0,
+            "cilindrada_l": 2,
             "potencia_hp": 196,
             "torque_lbpie": 139,
             "transmision": "Engranaje planetario con 6 velocidades simuladas",
@@ -1874,7 +1874,7 @@
               "Aire acondicionado automático con filtro y salidas de aire traseras"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh)."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha técnica publica «4WD part time»; se registra como 4x4. Potencia: total del sistema híbrido; el motor de gasolina entrega 150 HP @ 6,000 rpm y 139 lb-pie @ 4,400-5,200 rpm. Torque: el del motor de gasolina (la ficha no publica torque combinado). Batería híbrida de Ion Litio, 222.0 V y 4.08 Ah (la ficha no publica kWh). Diferencia entre documentos: el manual del propietario Corolla Cross HV 2026 (OM0A109S, sección 8-1) indica longitud total de 4,480 mm; la ficha técnica publica 4,490 mm (se conserva el valor de la ficha)."
         }
       ]
     },
@@ -1917,7 +1917,7 @@
             "tanque_l": 55,
             "pasajeros": 5,
             "capacidad_carga_kg": 504,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 800,
             "rines": "Aluminio de 17\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente tipo McPherson, con resortes, amortiguador y barra estabilizadora",
@@ -1946,7 +1946,14 @@
               "Vestiduras de tela"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario RAV4 2026 híbrido (OM0R161S), sección 8-1 Especificaciones, tabla «Peso», p. 504: capacidad de remolque con freno 800 kg en vehículos sin rieles de techo tipo puente (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/rav4-hev/2026/Toyota_RAV4_HV_2026_Manual_del_Propietario_(OM0R161S).pdf"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Arrastre: valor con frenos en el remolque según el manual del propietario 2026, que lo distingue por rieles de techo tipo puente (800 kg sin ellos, 1590 kg con ellos); se asigna 1590 kg solo a Woodland, única versión con rieles con barras cruzadas y tirón de 3500 lb en la ficha. Sin frenos: 750 kg."
         },
         {
           "nombre": "XLE HEV",
@@ -1977,7 +1984,7 @@
             "tanque_l": 55,
             "pasajeros": 5,
             "capacidad_carga_kg": 494,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 800,
             "rines": "Aluminio de 18\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente tipo McPherson, con resortes, amortiguador y barra estabilizadora",
@@ -2006,7 +2013,14 @@
               "4 Puertos USB tipo C"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh)."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario RAV4 2026 híbrido (OM0R161S), sección 8-1 Especificaciones, tabla «Peso», p. 504: capacidad de remolque con freno 800 kg en vehículos sin rieles de techo tipo puente (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/rav4-hev/2026/Toyota_RAV4_HV_2026_Manual_del_Propietario_(OM0R161S).pdf"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh). Arrastre: valor con frenos en el remolque según el manual del propietario 2026, que lo distingue por rieles de techo tipo puente (800 kg sin ellos, 1590 kg con ellos); se asigna 1590 kg solo a Woodland, única versión con rieles con barras cruzadas y tirón de 3500 lb en la ficha. Sin frenos: 750 kg."
         },
         {
           "nombre": "Woodland HEV",
@@ -2037,7 +2051,7 @@
             "tanque_l": 55,
             "pasajeros": 5,
             "capacidad_carga_kg": 502,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 1590,
             "rines": "Aluminio de 18\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente tipo McPherson, con resortes, amortiguador y barra estabilizadora",
@@ -2067,7 +2081,14 @@
               "Conector de 120v /1,500w"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh)."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario RAV4 2026 híbrido (OM0R161S), sección 8-1 Especificaciones, tabla «Peso», p. 504: capacidad de remolque con freno 1590 kg (3500 lb) en vehículos con rieles de techo tipo puente (sin freno 750 kg); la ficha técnica 2026 lista «Tirón con capacidad de arrastre (Tow Hitch de 3500 lb)» solo en Woodland",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/rav4-hev/2026/Toyota_RAV4_HV_2026_Manual_del_Propietario_(OM0R161S).pdf"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh). Arrastre: valor con frenos en el remolque según el manual del propietario 2026, que lo distingue por rieles de techo tipo puente (800 kg sin ellos, 1590 kg con ellos); se asigna 1590 kg solo a Woodland, única versión con rieles con barras cruzadas y tirón de 3500 lb en la ficha. Sin frenos: 750 kg. Diferencia entre documentos: para vehículos con rieles de techo tipo puente el manual del propietario 2026 (p. 504) indica longitud de 4,620 mm y altura de 1,745 mm; la ficha técnica publica 4,600 y 1,780 mm (se conservan los valores de la ficha)."
         },
         {
           "nombre": "Limited HEV",
@@ -2098,7 +2119,7 @@
             "tanque_l": 55,
             "pasajeros": 5,
             "capacidad_carga_kg": 487,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 800,
             "rines": "Aluminio de 20\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente tipo McPherson, con resortes, amortiguador y barra estabilizadora",
@@ -2127,7 +2148,14 @@
               "Logo frontal iluminado"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh)."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario RAV4 2026 híbrido (OM0R161S), sección 8-1 Especificaciones, tabla «Peso», p. 504: capacidad de remolque con freno 800 kg en vehículos sin rieles de techo tipo puente (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/rav4-hev/2026/Toyota_RAV4_HV_2026_Manual_del_Propietario_(OM0R161S).pdf"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia: total del sistema híbrido; el motor de gasolina entrega 184 HP y 163 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motor eléctrico: 134 HP en versiones 2WD; delantero 134 HP y trasero 53 HP en versiones AWD. Batería híbrida de Ion Litio, 4.1 Ah (la ficha no publica kWh). Arrastre: valor con frenos en el remolque según el manual del propietario 2026, que lo distingue por rieles de techo tipo puente (800 kg sin ellos, 1590 kg con ellos); se asigna 1590 kg solo a Woodland, única versión con rieles con barras cruzadas y tirón de 3500 lb en la ficha. Sin frenos: 750 kg."
         }
       ]
     },
@@ -2302,7 +2330,7 @@
             "tanque_l": 55,
             "pasajeros": 5,
             "capacidad_carga_kg": 568,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 1135,
             "rines": "Aluminio de 20\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente tipo McPherson, con resortes, amortiguador y barra estabilizadora",
@@ -2331,7 +2359,14 @@
               "Vestiduras de piel sintética con suede en color negro con costuras azules"
             ]
           },
-          "notas": "Autonomía: la ficha publica «Autonomía eléctrica estimada: 84 km» sin indicar ciclo (NEDC/WLTP/CLTC); la página del modelo indica 83.69 en «modo eléctrico». Carga: potencia máxima AC 7.7 kW, conector SAE J1772, aprox. 3.5 h; el sitio no publica carga rápida en DC. Batería de Ion Litio, 391 V. Potencia: total del sistema híbrido; el motor de gasolina entrega 186 HP y 172 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motores eléctricos: delantero 203 HP y trasero 55 HP. El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario RAV4 Plug-in Hybrid 2026 (OM42G64S, dentro del ZIP de manuales 2026), sección 9-1 Especificaciones, tabla «Peso», p. 522: capacidad de remolque con freno 1135 kg (2500 lb); sin freno 750 kg",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/rav4-phev/2026/Toyota_RAV4_PHEV_2026_Manuales.zip"
+            }
+          },
+          "notas": "Autonomía: la ficha publica «Autonomía eléctrica estimada: 84 km» sin indicar ciclo (NEDC/WLTP/CLTC); la página del modelo indica 83.69 en «modo eléctrico». Carga: potencia máxima AC 7.7 kW, conector SAE J1772, aprox. 3.5 h; el sitio no publica carga rápida en DC. Batería de Ion Litio, 391 V. Potencia: total del sistema híbrido; el motor de gasolina entrega 186 HP y 172 lb-pie. Torque: el del motor de gasolina (la ficha no publica torque combinado). Motores eléctricos: delantero 203 HP y trasero 55 HP. El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Arrastre: valor con frenos en el remolque según el manual del propietario 2026; sin frenos 750 kg. El manual tampoco describe carga rápida en corriente directa ni autonomía combinada."
         }
       ]
     },
@@ -2738,10 +2773,10 @@
             "altura_piso_mm": 224,
             "peso_kg": null,
             "cajuela_l": 572,
-            "tanque_l": null,
+            "tanque_l": 72,
             "pasajeros": 5,
             "capacidad_carga_kg": null,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 2410,
             "rines": "Aluminio de 20 x 8\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente de doble horquilla, con resortes y barra estabilizadora",
@@ -2768,7 +2803,19 @@
               "Faros con encendido y apagado automático"
             ]
           },
-          "notas": "Rendimiento: la página publica 13.07 y 12.46 km/l (ambos rotulados «AT (8 velocidades)») sin indicar a qué versión corresponde cada uno; no se asigna. Potencia y torque: totales del sistema híbrido (326 HP y 465 lb-pie); motor de gasolina 278 HP @ 6,000 rpm y 317 lb-pie @ 1,700-3,600 rpm; motor eléctrico 48 HP y 184 lb-pie. Batería híbrida NiMH de 288 V (la ficha no publica kWh). Pasajeros: derivado de la «configuración de asientos 2/3» de la ficha (no publica número de pasajeros, peso ni tanque). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Tracción: la ficha publica «4WD full time»; se registra como 4x4."
+          "fuentes": {
+            "tanque_l": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario 4Runner 2026 (OM35C09S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Combustible», p. 536: capacidad del tanque de combustible (referencia) 72,0 L",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/4runner/2026/Toyota_4Runner_2026_Manuales.zip"
+            },
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario 4Runner 2026 (OM35C09S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Dimensiones y peso», p. 534: capacidad de remolque con freno 2410 kg para grado Limited (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/4runner/2026/Toyota_4Runner_2026_Manuales.zip"
+            }
+          },
+          "notas": "Rendimiento: la página publica 13.07 y 12.46 km/l (ambos rotulados «AT (8 velocidades)») sin indicar a qué versión corresponde cada uno; no se asigna. Potencia y torque: totales del sistema híbrido (326 HP y 465 lb-pie); motor de gasolina 278 HP @ 6,000 rpm y 317 lb-pie @ 1,700-3,600 rpm; motor eléctrico 48 HP y 184 lb-pie. Batería híbrida NiMH de 288 V (la ficha no publica kWh). Pasajeros: derivado de la «configuración de asientos 2/3» de la ficha (no publica número de pasajeros, peso ni tanque). El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Tracción: la ficha publica «4WD full time»; se registra como 4x4. Arrastre: valor con frenos en el remolque según el manual del propietario 2026; sin frenos 750 kg."
         },
         {
           "nombre": "TRD PRO HEV",
@@ -2796,10 +2843,10 @@
             "altura_piso_mm": 257,
             "peso_kg": null,
             "cajuela_l": 572,
-            "tanque_l": null,
+            "tanque_l": 72,
             "pasajeros": 5,
             "capacidad_carga_kg": null,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 2330,
             "rines": "Aluminio de 18 x 8.5\"",
             "frenos": "Disco ventilado / Disco ventilado",
             "suspension_delantera": "Independiente de doble horquilla, con resortes, amortiguador FOX y barra estabilizadora TRD con Mecanismo de Desconexión (SDM)",
@@ -2828,7 +2875,19 @@
               "Aire acondicionado automático de 2 zonas, con salidas de aire traseras"
             ]
           },
-          "notas": "Rendimiento: la página publica 13.07 y 12.46 km/l (ambos rotulados «AT (8 velocidades)») sin indicar a qué versión corresponde cada uno; no se asigna. Potencia y torque: totales del sistema híbrido (326 HP y 465 lb-pie); motor de gasolina 278 HP @ 6,000 rpm y 317 lb-pie @ 1,700-3,600 rpm; motor eléctrico 48 HP y 184 lb-pie. Batería híbrida NiMH de 288 V (la ficha no publica kWh). Pasajeros: derivado de la «configuración de asientos 2/3» de la ficha (no publica número de pasajeros, peso ni tanque). Tracción: la ficha publica «4WD part time»; se registra como 4x4. Ficha técnica propia de esta versión: https://www.toyota.mx/content/dam/tmex/4runner-hev/4runner-trd-pro-hev/ficha-tecnica/01Ficha_tecnica_4RUNNER_TRD_PRO_HEV_26_web.pdf"
+          "fuentes": {
+            "tanque_l": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario 4Runner 2026 (OM35C09S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Combustible», p. 536: capacidad del tanque de combustible (referencia) 72,0 L",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/4runner/2026/Toyota_4Runner_2026_Manuales.zip"
+            },
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario 4Runner 2026 (OM35C09S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Dimensiones y peso», p. 534: capacidad de remolque con freno 2330 kg para grado TRD Pro (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/4runner/2026/Toyota_4Runner_2026_Manuales.zip"
+            }
+          },
+          "notas": "Rendimiento: la página publica 13.07 y 12.46 km/l (ambos rotulados «AT (8 velocidades)») sin indicar a qué versión corresponde cada uno; no se asigna. Potencia y torque: totales del sistema híbrido (326 HP y 465 lb-pie); motor de gasolina 278 HP @ 6,000 rpm y 317 lb-pie @ 1,700-3,600 rpm; motor eléctrico 48 HP y 184 lb-pie. Batería híbrida NiMH de 288 V (la ficha no publica kWh). Pasajeros: derivado de la «configuración de asientos 2/3» de la ficha (no publica número de pasajeros, peso ni tanque). Tracción: la ficha publica «4WD part time»; se registra como 4x4. Ficha técnica propia de esta versión: https://www.toyota.mx/content/dam/tmex/4runner-hev/4runner-trd-pro-hev/ficha-tecnica/01Ficha_tecnica_4RUNNER_TRD_PRO_HEV_26_web.pdf Arrastre: valor con frenos en el remolque según el manual del propietario 2026; sin frenos 750 kg. Diferencia entre documentos: el manual del propietario 4Runner 2026 (p. 534) indica altura total de 1,885 mm con llantas de 18\"; la ficha técnica publica 1,880 mm (se conserva el valor de la ficha)."
         }
       ]
     },
@@ -2870,7 +2929,7 @@
             "cajuela_l": null,
             "tanque_l": 85,
             "pasajeros": 8,
-            "capacidad_carga_kg": null,
+            "capacidad_carga_kg": 645,
             "capacidad_arrastre_kg": 4210,
             "rines": "Aluminio 20\"",
             "frenos": "Discos ventilados / Discos ventilados",
@@ -2900,7 +2959,14 @@
               "Sistema de audio con radio AM/FM, entrada USB y 8 bocinas"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia y torque: 389 HP @ 5,200 rpm y 479 lb-pie @ 2,400-3,600 rpm, publicados en la ficha en el renglón del motor de combustión y en la página como potencia del modelo; la ficha no publica una potencia total del sistema híbrido por separado. Batería híbrida Ni-MH de 6.5 Ah (la ficha no publica kWh). Capacidad de arrastre: valor con frenos en el remolque; sin frenos la ficha indica 453 kg. El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)»."
+          "fuentes": {
+            "capacidad_carga_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Sequoia 2026 (OM0C088S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Capacidad de peso del vehículo (pasajeros + equipaje)», p. 568: tracción en dos ruedas, 8 asientos, 645 kg (1420 lb)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/sequoia-hev/2026/Toyota_Sequoia_HV_2026_Manuales.zip"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia y torque: 389 HP @ 5,200 rpm y 479 lb-pie @ 2,400-3,600 rpm, publicados en la ficha en el renglón del motor de combustión y en la página como potencia del modelo; la ficha no publica una potencia total del sistema híbrido por separado. Batería híbrida Ni-MH de 6.5 Ah (la ficha no publica kWh). Capacidad de arrastre: valor con frenos en el remolque; sin frenos la ficha indica 453 kg. El sitio también lista este modelo en el grupo «Híbridos Eléctricos (HEV y PHEV)». Capacidad de carga: «capacidad de peso del vehículo (pasajeros + equipaje)» del manual del propietario 2026; la ficha técnica no publica el renglón (su peso bruto vehicular menos peso vehicular daría 705 kg en Limited 2WD y 660 kg en Platinum 4WD). Diferencia entre documentos: el manual indica ancho total de 2,021 mm; la ficha publica 2,031 mm (se conserva el valor de la ficha)."
         },
         {
           "nombre": "Platinum 4WD HEV",
@@ -2930,7 +2996,7 @@
             "cajuela_l": null,
             "tanque_l": 85,
             "pasajeros": 7,
-            "capacidad_carga_kg": null,
+            "capacidad_carga_kg": 585,
             "capacidad_arrastre_kg": 4090,
             "rines": "Aluminio 20\"",
             "frenos": "Discos ventilados / Discos ventilados",
@@ -2960,7 +3026,14 @@
               "Botón de encendido"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia y torque: 389 HP @ 5,200 rpm y 479 lb-pie @ 2,400-3,600 rpm, publicados en la ficha en el renglón del motor de combustión y en la página como potencia del modelo; la ficha no publica una potencia total del sistema híbrido por separado. Batería híbrida Ni-MH de 6.5 Ah (la ficha no publica kWh). Capacidad de arrastre: valor con frenos en el remolque; sin frenos la ficha indica 453 kg. Tracción: la ficha publica «4WD part time»; se registra como 4x4."
+          "fuentes": {
+            "capacidad_carga_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Sequoia 2026 (OM0C088S, dentro del ZIP de manuales 2026), sección 8-1 Especificaciones, tabla «Capacidad de peso del vehículo (pasajeros + equipaje)», p. 568: doble tracción, 7 asientos, 585 kg (1290 lb)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/sequoia-hev/2026/Toyota_Sequoia_HV_2026_Manuales.zip"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Potencia y torque: 389 HP @ 5,200 rpm y 479 lb-pie @ 2,400-3,600 rpm, publicados en la ficha en el renglón del motor de combustión y en la página como potencia del modelo; la ficha no publica una potencia total del sistema híbrido por separado. Batería híbrida Ni-MH de 6.5 Ah (la ficha no publica kWh). Capacidad de arrastre: valor con frenos en el remolque; sin frenos la ficha indica 453 kg. Tracción: la ficha publica «4WD part time»; se registra como 4x4. Capacidad de carga: «capacidad de peso del vehículo (pasajeros + equipaje)» del manual del propietario 2026; la ficha técnica no publica el renglón (su peso bruto vehicular menos peso vehicular daría 705 kg en Limited 2WD y 660 kg en Platinum 4WD). Diferencia entre documentos: el manual indica ancho total de 2,021 mm; la ficha publica 2,031 mm (se conserva el valor de la ficha). Diferencia entre documentos: el manual indica altura de 1,916 mm para doble tracción con llantas 265/60R20; la ficha publica 1,917 mm (se conserva el valor de la ficha)."
         }
       ]
     },
@@ -3025,7 +3098,7 @@
               "Vestiduras de tela"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Capacidad de carga: 810 kg publicada en los destacados de esta versión en la página (la ficha no la detalla)."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Capacidad de carga: 810 kg publicada en los destacados de esta versión en la página (la ficha no la detalla). Diferencia entre documentos: el manual del propietario 2027 indica distancia entre ejes de 3,090 mm; la ficha técnica publica 3,085 mm (se conserva el valor de la ficha). Arrastre sin asignar: el manual publica 2500 kg con freno solo para modelos que no son 2WD y no recomienda remolcar con modelos 2WD."
         },
         {
           "nombre": "Doble Cabina SR",
@@ -3080,7 +3153,7 @@
               "Sistema Android Auto, Apple CarPlay, Bluetooth y Dispositivo Inteligente Vinculable (SDL)"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Diferencia entre documentos: el manual del propietario 2027 indica distancia entre ejes de 3,090 mm; la ficha técnica publica 3,085 mm (se conserva el valor de la ficha). Arrastre sin asignar: el manual publica 2500 kg con freno solo para modelos que no son 2WD y no recomienda remolcar con modelos 2WD."
         },
         {
           "nombre": "Doble Cabina Diesel MT",
@@ -3111,7 +3184,7 @@
             "tanque_l": 80,
             "pasajeros": 5,
             "capacidad_carga_kg": null,
-            "capacidad_arrastre_kg": null,
+            "capacidad_arrastre_kg": 2500,
             "rines": "Acero 17\"",
             "frenos": "Disco / Tambor",
             "suspension_delantera": "Independiente de doble horquilla, con resortes, amortiguadores y barra estabilizadora",
@@ -3134,7 +3207,14 @@
               "Sistema de audio AM/FM, con reproductor MP3, WMA, AAC, USB, pantalla de 8\" con 4 bocinas"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Tracción: la ficha publica «4WD part time»; se registra como 4x4."
+          "fuentes": {
+            "capacidad_arrastre_kg": {
+              "tipo": "manual",
+              "detalle": "Manual del propietario Hilux 2027 (OM0KA95S), sección 8-1 Especificaciones, tabla «Pesos (con enganche para remolque) (excepto modelos 2WD)», p. 316: capacidad de remolque con freno 2500 kg (sin freno 750 kg)",
+              "url": "https://www.toyota.mx/content/dam/tmex/pdf-manuals/manual-de-propietarios/hilux/2027/Toyota_Hilux_2027_Manual_del_Propietario_(OM0KA95S).pdf"
+            }
+          },
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Tracción: la ficha publica «4WD part time»; se registra como 4x4. Arrastre: valor con frenos en el remolque y con enganche para remolque, publicado en el manual del propietario 2027 para modelos que no son 2WD; sin frenos 750 kg. Diferencia entre documentos: para modelos 4WD el manual indica longitud de 5,325 mm, altura de 1,815 mm y distancia entre ejes de 3,090 mm; la ficha técnica publica 5,320, 1,795 y 3,085 mm (se conservan los valores de la ficha)."
         },
         {
           "nombre": "Doble Cabina DSL AT MHEV",
@@ -3189,7 +3269,7 @@
               "Cargador inalámbrico Qi"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Versión diésel con hibridación ligera (MHEV según el sitio); se clasifica como Diésel porque el esquema no contempla híbrido ligero. Tracción: la ficha publica «4WD part time»; se registra como 4x4."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. La ficha no publica capacidad de carga por versión (la página solo la indica para Doble Cabina Base). Volumen de batea según ficha: 1 m³. Versión diésel con hibridación ligera (MHEV según el sitio); se clasifica como Diésel porque el esquema no contempla híbrido ligero. Tracción: la ficha publica «4WD part time»; se registra como 4x4. Arrastre sin asignar: el manual del propietario 2027 publicado en el sitio solo describe transmisión manual, por lo que no se toma como documento de esta versión."
         }
       ]
     },
@@ -3867,7 +3947,7 @@
               "Faros con encendido / apagado automático"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «4WD full time»; se registra como 4x4. La página y la portada de la ficha 2027 nombran la versión «Aero Performance Package»; la tabla de especificaciones de la misma ficha la rotula «Circuit Package»."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «4WD full time»; se registra como 4x4. La página y la portada de la ficha 2027 nombran la versión «Aero Performance Package»; la tabla de especificaciones de la misma ficha la rotula «Circuit Package». Arrastre: el manual del propietario publica «Capacidad de remolque: 0 kg» (Toyota no recomienda arrastrar remolque)."
         }
       ]
     },
@@ -3937,7 +4017,7 @@
               "Cargador inalámbrico Qi"
             ]
           },
-          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «AWD System (GR-FOUR)»; se registra como AWD."
+          "notas": "Rendimiento: el sitio lo publica como «Rendimiento de combustible» (valor de laboratorio) sin indicar ciclo; se registra como combinado. Tracción: la ficha publica «GR-FOUR con bloqueo del diferencial (LSD)» y la página «AWD System (GR-FOUR)»; se registra como AWD. Arrastre: el manual del propietario 2026 publica «Capacidad de arrastre: 0 kg» (Toyota no recomienda arrastrar remolque)."
         }
       ]
     },
@@ -3958,7 +4038,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "3.0 L, 6 cilindros, turbocargador con válvula wastegate electrónica, VVT",
-            "cilindrada_l": 3.0,
+            "cilindrada_l": 3,
             "potencia_hp": 382,
             "torque_lbpie": 368,
             "transmision": "Manual de 6 velocidades",
@@ -4018,7 +4098,7 @@
           "specs": {
             "tipo_motorizacion": "Gasolina",
             "motor": "3.0 L, 6 cilindros, turbocargador con válvula wastegate electrónica, VVT",
-            "cilindrada_l": 3.0,
+            "cilindrada_l": 3,
             "potencia_hp": 382,
             "torque_lbpie": 368,
             "transmision": "Automática de 8 velocidades",

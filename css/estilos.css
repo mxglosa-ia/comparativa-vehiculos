@@ -10,6 +10,7 @@
   --acento: #c8401f;
   --acento-tinta: #ffffff;
   --acento-suave: #fbe9e3;
+  --gob: #1d5fa8;
   --mejor: #17693f;
   --mejor-fondo: #e4f3ea;
   --sombra: 0 1px 2px rgba(21, 24, 30, .06), 0 6px 20px rgba(21, 24, 30, .06);
@@ -31,6 +32,7 @@
     --acento: #ff7a55;
     --acento-tinta: #1a0d08;
     --acento-suave: #3a2019;
+    --gob: #7db4f0;
     --mejor: #6fd39c;
     --mejor-fondo: #16301f;
     --sombra: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 20px rgba(0, 0, 0, .25);
@@ -214,6 +216,12 @@ table.comp td ul { margin: 0; padding-left: 16px; }
 table.comp td li { margin: 1px 0; }
 table.comp tr:last-child th, table.comp tr:last-child td { border-bottom: 0; }
 .marca-esp { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; background: var(--acento-suave); color: var(--acento); vertical-align: middle; white-space: nowrap; }
+.fte { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 0 6px; border-radius: 999px; border: 1px solid var(--linea-fuerte); color: var(--tenue); vertical-align: middle; white-space: nowrap; cursor: help; font-variant-numeric: normal; }
+.fte-gobierno { border-color: var(--gob); color: var(--gob); }
+table.comp td.mejor .fte { background: var(--superficie); }
+table.comp tr.sec-gob th { color: var(--gob); }
+ul.fuentes { font-size: 12px; color: var(--tinta-2); }
+ul.fuentes li { margin: 3px 0; }
 .dif-mas { color: var(--acento); font-weight: 600; }
 .dif-menos { color: var(--mejor); font-weight: 600; }
 
