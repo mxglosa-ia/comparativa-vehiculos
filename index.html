@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparativa de vehículos · México 2026–2027</title>
+  <meta name="claude:search" content="Catálogo y comparador de autos nuevos año modelo 2026 y 2027 en México de Toyota, Honda, BYD, Chevrolet, Nissan, Geely y Chirey. Se filtra por marca, tipo de vehículo, motorización, año y precio, se abre la ficha técnica de cada modelo con todas sus versiones y se comparan hasta cuatro vehículos lado a lado con precios de lista. Página clara con tarjetas por modelo y tablas comparativas; sirve como comparativa de coches, cotizador de referencia o guía de compra.">
+  <meta name="description" content="Catálogo y comparador de fichas técnicas y precios de autos nuevos 2026 y 2027 en México, con datos de las páginas oficiales de cada marca.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="#catalogo">
+      <span class="logo-marca" aria-hidden="true"></span>
+      <span>
+        <strong>Comparativa de vehículos</strong>
+        <small>México · modelos 2026 y 2027</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#catalogo" data-nav="catalogo">Catálogo</a>
+      <a href="#comparar" data-nav="comparar">Comparar <span class="cuenta" id="cuenta" hidden></span></a>
+    </nav>
+  </header>
+
+  <main id="vista" tabindex="-1"></main>
+
+  <div id="bandeja" class="bandeja" hidden></div>
+  <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+
+  <footer class="pie">
+    <p id="pie-fuentes"></p>
+    <p>Precios de lista en pesos mexicanos publicados por cada marca; pueden cambiar sin aviso y no incluyen promociones ni gastos del distribuidor. Un guion (—) significa que la página oficial no publica ese dato. Confirma precio y equipamiento con el distribuidor antes de decidir.</p>
+  </footer>
+
+  <script src="data/catalogo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
