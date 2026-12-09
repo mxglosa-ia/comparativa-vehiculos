@@ -70,8 +70,19 @@ for (const archivo of readdirSync(carpeta).filter((f) => f.endsWith('.json') && 
     }
     modelos.push(m);
   }
-  catalogo.push({ ...marca, modelos });
+  catalogo.push({ ...marca, modelos, _archivo: archivo });
 }
+
+// Una marca puede venir en varios archivos (por ejemplo volkswagen.json y volkswagen-comerciales.json, que son dos sitios
+// oficiales). Se unen en una sola: manda el archivo de nombre más corto y los demás agregan sus modelos y categorías.
+for (const b of [...catalogo]) {
+  const principal = catalogo.filter((x) => x.marca === b.marca).sort((x, y) => x._archivo.length - y._archivo.length)[0];
+  if (principal === b) continue;
+  principal.modelos.push(...b.modelos);
+  principal.categorias = [...new Set([...(principal.categorias ?? []), ...(b.categorias ?? [])])];
+  catalogo.splice(catalogo.indexOf(b), 1);
+}
+for (const b of catalogo) delete b._archivo;
 
 // Rendimiento del catálogo oficial de gobierno (CONUEE), cruzado por versión en data/_gobierno_cruce.json, que también cita la fuente.
 // Solo se aplican los cruces de confianza alta y del mismo año modelo.

@@ -66,6 +66,8 @@ Un archivo JSON por marca en `data/<marca>.json` (UTF-8, sin BOM). Solo informac
 }
 ```
 
+Una marca puede repartirse en varios archivos cuando tiene más de un sitio oficial (por ejemplo `volkswagen.json` y `volkswagen-comerciales.json`): llevan el mismo `marca` y el generador los une; mandan `sitio` y `capturado` del archivo de nombre más corto.
+
 ## Reglas
 
 - `categoria`: el nombre exacto con el que la página oficial agrupa el modelo (por ejemplo «SUVs», «Híbridos», «Pickups»). `categorias` lista esos nombres en el orden del sitio. Si un modelo aparece en dos grupos, se usa el de carrocería y el otro se anota en `notas` de la primera versión.
