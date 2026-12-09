@@ -233,8 +233,12 @@
     ['1000000-', 'Más de $1 millón'],
   ];
 
+  // Cada palabra debe aparecer; además, todo lo escrito junto puede coincidir con el nombre sin espacios («cx 5», «t cross»).
+  const terminosDe = (q) => norm(q).split(/\s+/).filter(Boolean);
+  const encaja = (m, terminos) => terminos.every((t) => coincide(m.busca, t)) || (terminos.length > 1 && coincide(m.busca, terminos.join('')));
+
   function filtrar() {
-    const terminos = norm(estado.q).split(/\s+/).filter(Boolean);
+    const terminos = terminosDe(estado.q);
     const [min, max] = estado.rango ? estado.rango.split('-').map((x) => (x === '' ? Infinity : Number(x))) : [null, null];
     return MODELOS.filter((m) => {
       if (estado.marcas.size && !estado.marcas.has(m.marca)) return false;
@@ -242,8 +246,7 @@
       if (estado.anios.size && !estado.anios.has(String(m.anio))) return false;
       if (estado.motores.size && !m.motorizaciones.some((x) => estado.motores.has(x))) return false;
       if (estado.rango && !m.versiones.some((v) => esNum(v.precio) && v.precio >= min && v.precio <= max)) return false;
-      // Cada palabra debe aparecer; además, todo lo escrito junto puede coincidir con el nombre sin espacios («cx 5», «t cross»).
-      return terminos.every((t) => coincide(m.busca, t)) || (terminos.length > 1 && coincide(m.busca, terminos.join('')));
+      return encaja(m, terminos);
     });
   }
 
@@ -469,7 +472,8 @@
   const selectorVersion = (it, pos) => {
     const { m } = it; const v = m.versiones[it.vi] || m.versiones[0];
     return m.versiones.length > 1
-      ? `<select data-accion="cambiar-version" data-pos="${pos}" aria-label="Versión de ${esc(m.nombre)}">${m.versiones.map((x, i) => `<option value="${i}" ${i === it.vi ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>`
+      // Botones de versión en una tira que se desliza de lado cuando no caben.
+      ? `<div class="versiones" role="group" aria-label="Versión de ${esc(m.nombre)}">${m.versiones.map((x, i) => `<button type="button" class="ver-btn" data-accion="cambiar-version" data-pos="${pos}" data-vi="${i}" aria-pressed="${i === it.vi}"${esNum(x.precio) ? ` title="${esc(precio(x.precio))}"` : ''}>${esc(x.nombre)}</button>`).join('')}</div>`
       : `<span class="col-version">${esc(v.nombre)}</span>`;
   };
 
@@ -808,13 +812,12 @@
   /* ---------- Comparador ---------- */
   function vistaComparar() {
     const items = estado.comparar.map((x) => ({ m: POR_ID.get(x.id), vi: x.vi })).filter((x) => x.m);
-    const opciones = MARCAS.map((b) => {
-      const ms = MODELOS.filter((m) => m.marca === b.marca).sort((a, c) => a.nombre.localeCompare(c.nombre, 'es'));
-      return ms.length ? `<optgroup label="${esc(b.marca)}">${ms.map((m) => `<option value="${esc(m.id)}">${esc(m.nombre)} ${esc(m.anio)}${esNum(m.precioDesde) ? ` · desde ${precio(m.precioDesde)}` : ''}</option>`).join('')}</optgroup>` : '';
-    }).join('');
     const lleno = items.length >= MAX_COMPARAR;
-    const agregarCtl = `<select id="agregar-modelo" aria-label="Agregar vehículo" ${lleno ? 'disabled' : ''}>
-        <option value="">${lleno ? `Máximo ${MAX_COMPARAR} vehículos` : '+ Agregar vehículo…'}</option>${opciones}</select>`;
+    // Buscador con sugerencias: se escribe el nombre, la marca o el tipo y se toca una de las opciones.
+    const agregarCtl = `<div class="agregar">
+        <input id="agregar-buscar" type="search" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="agregar-lista"
+          aria-label="Agregar vehículo" placeholder="${lleno ? `Máximo ${MAX_COMPARAR} vehículos` : '+ Agregar vehículo: escribe nombre o marca'}" ${lleno ? 'disabled' : ''}>
+        <ul id="agregar-lista" role="listbox" aria-label="Sugerencias" hidden></ul></div>`;
 
     if (!items.length) {
       return `<h1 class="titulo">Comparar</h1>
@@ -894,6 +897,11 @@
       const destino = enlaceComparar();
       if (location.hash !== destino) { silenciarCambio = true; location.hash = destino; }
       vista.innerHTML = vistaComparar();
+      // Deja a la vista el botón de la versión elegida cuando la tira de versiones no cabe.
+      document.querySelectorAll('.versiones').forEach((g) => {
+        const b = g.querySelector('[aria-pressed="true"]');
+        if (b) g.scrollLeft = Math.max(0, b.offsetLeft - g.offsetLeft - 8);
+      });
       document.title = `${estado.modoComparar === 'argumentos' ? 'Argumentario' : 'Comparar'} · Comparativa de vehículos`;
     } else {
       vista.innerHTML = vistaCatalogo();
@@ -907,6 +915,40 @@
     if (!conservarScroll) window.scrollTo(0, 0);
   }
 
+  /* ---------- Sugerencias para agregar un vehículo ---------- */
+  const MAX_SUGERENCIAS = 8;
+  let sugerencias = [];
+  let sugActiva = -1;
+  function pintarSugerencias() {
+    const caja = $('#agregar-buscar'); const ul = $('#agregar-lista');
+    if (!caja || !ul) return;
+    const terminos = terminosDe(caja.value);
+    sugerencias = terminos.length ? MODELOS.filter((m) => encaja(m, terminos)).slice(0, MAX_SUGERENCIAS) : [];
+    if (sugActiva >= sugerencias.length) sugActiva = sugerencias.length - 1;
+    ul.innerHTML = sugerencias.length
+      ? sugerencias.map((m, i) => `<li id="sug-${i}" role="option" aria-selected="${i === sugActiva}" class="sug${i === sugActiva ? ' activa' : ''}" data-accion="agregar-sug" data-id="${esc(m.id)}">
+          <span class="sug-img">${imagen(m)}</span>
+          <span class="sug-txt"><span><b>${esc(conMarca(m))}</b> ${esc(m.anio)}</span><small>${esc(m.tipo)}${esNum(m.precioDesde) ? ` · desde ${precio(m.precioDesde)}` : ''}</small></span></li>`).join('')
+      : (terminos.length ? '<li class="sug-nada">Ningún modelo coincide. Prueba con otra palabra.</li>' : '');
+    ul.hidden = !terminos.length;
+    caja.setAttribute('aria-expanded', String(!ul.hidden));
+    if (sugActiva >= 0) caja.setAttribute('aria-activedescendant', `sug-${sugActiva}`); else caja.removeAttribute('aria-activedescendant');
+  }
+  function cerrarSugerencias() {
+    const ul = $('#agregar-lista'); const caja = $('#agregar-buscar');
+    if (ul) ul.hidden = true;
+    if (caja) caja.setAttribute('aria-expanded', 'false');
+    sugActiva = -1;
+  }
+  function elegirSugerencia(id) {
+    sugActiva = -1;
+    if (agregar(id)) {
+      render(true);
+      const caja = $('#agregar-buscar');
+      if (caja && !caja.disabled) caja.focus();
+    }
+  }
+
   // Tras un cambio en la selección: repinta sin perder la posición ni lo escrito en el buscador.
   function refrescar() {
     const r = ruta();
@@ -914,10 +956,16 @@
   }
 
   document.addEventListener('click', (e) => {
+    if (!e.target.closest('.agregar')) cerrarSugerencias();
     const el = e.target.closest('[data-accion]');
     if (!el || el.tagName === 'SELECT' || el.tagName === 'INPUT') return;
     const { accion, id } = el.dataset;
-    if (accion === 'chip') {
+    if (accion === 'agregar-sug') {
+      elegirSugerencia(id);
+    } else if (accion === 'cambiar-version') {
+      const it = estado.comparar[Number(el.dataset.pos)];
+      if (it) { it.vi = Number(el.dataset.vi); guardar(); render(true); }
+    } else if (accion === 'chip') {
       const set = estado[el.dataset.clave]; const v = el.dataset.valor;
       if (set.has(v)) set.delete(v); else set.add(v);
       el.setAttribute('aria-pressed', set.has(v));
@@ -977,8 +1025,6 @@
     if (el.id === 'rango') { estado.rango = el.value; pintarResultados(); }
     else if (el.id === 'orden') { estado.orden = el.value; pintarResultados(); }
     else if (el.id === 'grupo') { estado.grupo = el.value; pintarResultados(); }
-    else if (el.id === 'agregar-modelo') { if (el.value) { agregar(el.value); render(true); } }
-    else if (el.dataset.accion === 'cambiar-version') { estado.comparar[Number(el.dataset.pos)].vi = Number(el.value); guardar(); render(true); }
     else if (el.dataset.accion === 'fin') {
       const campo = el.dataset.campo;
       estado.fin = limpiarFin({ ...estado.fin, [campo]: campo === 'iva' ? el.checked : el.value });
@@ -991,6 +1037,24 @@
 
   document.addEventListener('input', (e) => {
     if (e.target.id === 'buscar') { estado.q = e.target.value; pintarResultados(); }
+    else if (e.target.id === 'agregar-buscar') { sugActiva = -1; pintarSugerencias(); }
+  });
+
+  // Teclado en el buscador de agregar: flechas para moverse, Intro para elegir, Esc para cerrar.
+  document.addEventListener('keydown', (e) => {
+    if (e.target.id !== 'agregar-buscar') return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (!sugerencias.length) return;
+      e.preventDefault();
+      const paso = e.key === 'ArrowDown' ? 1 : -1;
+      sugActiva = (sugActiva + paso + sugerencias.length) % sugerencias.length;
+      pintarSugerencias();
+    } else if (e.key === 'Enter') {
+      const m = sugerencias[sugActiva >= 0 ? sugActiva : 0];
+      if (m) { e.preventDefault(); elegirSugerencia(m.id); }
+    } else if (e.key === 'Escape') {
+      cerrarSugerencias();
+    }
   });
 
   // Recuerda si el panel de financiamiento está abierto, para que no se cierre al recalcular.
