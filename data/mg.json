@@ -31,8 +31,8 @@
             "torque_lbpie": 104,
             "transmision": "Manual de 5 velocidades",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 17.1,
+            "rendimiento_carretera_kml": 24.5,
             "rendimiento_combinado_kml": 19.8,
             "bateria_kwh": null,
             "autonomia_km": null,
@@ -51,7 +51,7 @@
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio bitono 16\", llantas 195/55 R16",
-            "frenos": null,
+            "frenos": "Disco delantero / tambor trasero",
             "suspension_delantera": null,
             "suspension_trasera": null,
             "bolsas_aire": 6,
@@ -73,7 +73,16 @@
             ],
             "equipo": {
               "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "luces_altas_auto": false,
               "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": false,
+              "llave_inteligente": false,
               "boton_encendido": true,
               "clima_bizona": false,
               "salidas_aire_traseras": false,
@@ -81,8 +90,11 @@
               "asiento_electrico": false,
               "techo": false,
               "cajuela_electrica": false,
+              "sensor_lluvia": false,
               "carplay": true,
               "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
               "rines_aluminio": true
             }
           },
@@ -91,9 +103,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay rendimiento en ciudad/carretera ni tabla de seguridad por versión. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. Bolsas de aire: la tarjeta de esta versión dice 6; la sección de tecnología de la página dice «desde 4 hasta 6» y el catálogo dice que las laterales se añaden en las versiones más equipadas. Control de crucero adaptativo en false porque el catálogo lo declara disponible únicamente en Excite. Cajuela «electrónica con apertura manual». El catálogo llama al aire acondicionado «mono zona electrónico» sin decir si es automático. El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. Bolsas de aire: la tarjeta de esta versión dice 6; la sección de tecnología de la página dice «desde 4 hasta 6» y el catálogo dice que las laterales se añaden en las versiones más equipadas. Control de crucero adaptativo en false porque el catálogo lo declara disponible únicamente en Excite. Cajuela «electrónica con apertura manual». El catálogo llama al aire acondicionado «mono zona electrónico» sin decir si es automático. El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso. La ficha indica freno de mano mecánico y faros de proyección halógenos para esta versión. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "STYLE CVT",
@@ -107,8 +139,8 @@
             "torque_lbpie": 104,
             "transmision": "CVT (8 velocidades simuladas)",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 17.3,
+            "rendimiento_carretera_kml": 23.7,
             "rendimiento_combinado_kml": 19.7,
             "bateria_kwh": null,
             "autonomia_km": null,
@@ -130,7 +162,7 @@
             "frenos": "Disco en las 4 ruedas",
             "suspension_delantera": null,
             "suspension_trasera": null,
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "Freno de estacionamiento electrónico (EPB)",
               "Sistema Auto Hold",
@@ -148,15 +180,28 @@
             ],
             "equipo": {
               "crucero_adaptativo": false,
+              "mantenimiento_carril": false,
+              "luces_altas_auto": false,
+              "camara_reversa": true,
+              "camara_360": false,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
+              "llave_inteligente": false,
+              "boton_encendido": true,
               "clima_bizona": false,
               "salidas_aire_traseras": true,
               "vestiduras_piel": false,
               "asiento_electrico": false,
               "techo": false,
               "cajuela_electrica": false,
+              "sensor_lluvia": false,
               "carplay": true,
               "android_auto": true,
+              "tablero_digital": true,
+              "faros_led": false,
               "rines_aluminio": true
             }
           },
@@ -165,9 +210,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "bolsas_aire": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay rendimiento en ciudad/carretera ni tabla de seguridad por versión. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. La tarjeta de esta versión solo enumera lo que agrega a Style MT y no dice que lo incluya, por lo que bolsas de aire, cámara y botón de encendido quedan sin dato aquí. Pantalla y conectividad: la página dice «a partir de la versión MG3 Style MT». Control de crucero adaptativo en false porque el catálogo lo declara disponible únicamente en Excite. El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. La tarjeta de esta versión solo enumera lo que agrega a Style MT y no dice que lo incluya, por lo que bolsas de aire, cámara y botón de encendido se tomaron de la ficha 2027. Pantalla y conectividad: la página dice «a partir de la versión MG3 Style MT». Control de crucero adaptativo en false porque el catálogo lo declara disponible únicamente en Excite. El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "EXCITE CVT",
@@ -181,8 +246,8 @@
             "torque_lbpie": 104,
             "transmision": "CVT (8 velocidades simuladas)",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 17.3,
+            "rendimiento_carretera_kml": 23.7,
             "rendimiento_combinado_kml": 19.7,
             "bateria_kwh": null,
             "autonomia_km": null,
@@ -201,10 +266,10 @@
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio bitono 16\", llantas 195/55 R16",
-            "frenos": null,
+            "frenos": "Disco en las 4 ruedas",
             "suspension_delantera": null,
             "suspension_trasera": null,
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "MG Pilot: ACC con Stop & Go, IHC, SAS, LKA, ELK y FCW",
               "ADAS (nivel 2)",
@@ -230,7 +295,13 @@
               "luces_altas_auto": true,
               "camara_reversa": true,
               "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
               "llave_inteligente": true,
+              "boton_encendido": true,
               "clima_bizona": false,
               "salidas_aire_traseras": true,
               "vestiduras_piel": true,
@@ -240,6 +311,7 @@
               "sensor_lluvia": true,
               "carplay": true,
               "android_auto": true,
+              "tablero_digital": true,
               "faros_led": true,
               "rines_aluminio": true
             }
@@ -249,9 +321,34 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "bolsas_aire": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay rendimiento en ciudad/carretera ni tabla de seguridad por versión. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. La tarjeta de esta versión solo enumera lo que agrega y no dice que incluya lo de las versiones inferiores, por lo que bolsas de aire, freno de mano eléctrico, frenos y botón de encendido quedan sin dato aquí. Pantalla y conectividad: la página dice «a partir de la versión MG3 Style MT». El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La única ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo MG3 (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia publicada como 81 kW | 108 HP. Cajuela 293 L (1,037 L con asientos abatidos). Aceleración 0-100 km/h «8s» según el catálogo (cifra única para MT y CVT). Tracción, peso, tanque, suspensión y número de pasajeros no publicados. La tarjeta de esta versión solo enumera lo que agrega y no dice que incluya lo de las versiones inferiores, por lo que bolsas de aire, freno de mano eléctrico, frenos y botón de encendido se tomaron de la ficha 2027. Pantalla y conectividad: la página dice «a partir de la versión MG3 Style MT». El catálogo indica 0–100 km/h en «8s» para MT y CVT; no se carga como dato por ser dudoso. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
@@ -1067,8 +1164,8 @@
             "torque_lbpie": 203,
             "transmision": "CVT",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 15.2,
+            "rendimiento_carretera_kml": 20.3,
             "rendimiento_combinado_kml": 17.1,
             "bateria_kwh": null,
             "autonomia_km": null,
@@ -1087,7 +1184,7 @@
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio bitono 17\", llantas 215/55 R17",
-            "frenos": null,
+            "frenos": "Disco en las 4 ruedas",
             "suspension_delantera": "McPherson",
             "suspension_trasera": "Barra de torsión",
             "bolsas_aire": 6,
@@ -1111,8 +1208,18 @@
               "Asiento del conductor con ajuste manual de 6 posiciones"
             ],
             "equipo": {
+              "frenado_autonomo": false,
+              "mantenimiento_carril": false,
+              "punto_ciego": false,
+              "trafico_cruzado": false,
+              "luces_altas_auto": false,
               "camara_reversa": true,
+              "camara_360": false,
               "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "llave_inteligente": true,
               "boton_encendido": true,
@@ -1135,9 +1242,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta y destacados de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia 168 HP @ 6,000 rpm; torque 203 lb/ft @ 3,000 rpm (otra página del catálogo dice @ 4,500). Rendimiento combinado 17.1 km/l según la página; ciudad y carretera no publicados para 2026. Cajuela 443 L (1,057 L abatidos) según la tabla del catálogo; un dibujo del mismo catálogo dice 517/1,026 L y la página «hasta 1,457 litros». Faros: la página dice Full LED en todas las versiones. Tracción, frenos y número de pasajeros no publicados. La tarjeta de la versión dice pantalla de «10.5\"»; su destacado y el catálogo dicen 10.25\"."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta y destacados de la versión), y los huecos se llenaron después con esa ficha. Potencia 168 HP @ 6,000 rpm; torque 203 lb/ft @ 3,000 rpm (otra página del catálogo dice @ 4,500). Rendimiento combinado 17.1 km/l según la página; ciudad y carretera según la ficha 2027. Cajuela 443 L (1,057 L abatidos) según la tabla del catálogo; un dibujo del mismo catálogo dice 517/1,026 L y la página «hasta 1,457 litros». Faros: la página dice Full LED en todas las versiones. Tracción y número de pasajeros no publicados. La tarjeta de la versión dice pantalla de «10.5\"»; su destacado y el catálogo dicen 10.25\". La ficha marca control crucero adaptativo (ACC) también para Turbo Excite, pero no el resto de las asistencias MG Pilot; su tabla de dispositivos NOM-194 no trae marcas en la columna Turbo Excite (ESP, TPMS e ISOFIX se tomaron de la tabla de seguridad de la misma ficha). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes). Control de crucero adaptativo: la ficha rotulada 2027 lo marca para Turbo Excite, pero no marca el resto de las asistencias y la tarjeta 2026 de la página no lo menciona; se deja sin dato."
         },
         {
           "nombre": "ELEGANCE CVT",
@@ -1151,8 +1278,8 @@
             "torque_lbpie": 203,
             "transmision": "CVT",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 15.2,
+            "rendimiento_carretera_kml": 20.3,
             "rendimiento_combinado_kml": 17.1,
             "bateria_kwh": null,
             "autonomia_km": null,
@@ -1171,7 +1298,7 @@
             "capacidad_carga_kg": null,
             "capacidad_arrastre_kg": null,
             "rines": "Aluminio bitono 18\", llantas 215/50 R18",
-            "frenos": null,
+            "frenos": "Disco en las 4 ruedas",
             "suspension_delantera": "McPherson",
             "suspension_trasera": "Barra de torsión",
             "bolsas_aire": 6,
@@ -1195,9 +1322,20 @@
               "Rines de aluminio bitono de 18\""
             ],
             "equipo": {
+              "frenado_autonomo": false,
+              "crucero_adaptativo": true,
               "mantenimiento_carril": true,
+              "punto_ciego": true,
+              "trafico_cruzado": true,
+              "luces_altas_auto": true,
               "camara_reversa": true,
               "camara_360": true,
+              "sensores_traseros": true,
+              "control_estabilidad": true,
+              "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
+              "freno_mano_electrico": true,
               "llave_inteligente": true,
               "boton_encendido": true,
               "clima_automatico": true,
@@ -1219,9 +1357,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "frenos": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta y destacados de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia 168 HP @ 6,000 rpm; torque 203 lb/ft @ 3,000 rpm (otra página del catálogo dice @ 4,500). Rendimiento combinado 17.1 km/l según la página; ciudad y carretera no publicados para 2026. Cajuela 443 L (1,057 L abatidos) según la tabla del catálogo; un dibujo del mismo catálogo dice 517/1,026 L y la página «hasta 1,457 litros». Faros: la página dice Full LED en todas las versiones. Tracción, frenos y número de pasajeros no publicados. El destacado de la versión escribe «FWC» (alerta de colisión frontal). Las demás asistencias (ACC, punto ciego, tráfico cruzado, IHC), los sistemas de estabilidad, TPMS, ISOFIX, freno de mano eléctrico y sensores solo constan por versión en la ficha 2027, por lo que quedan sin dato en esta entrada."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta y destacados de la versión), y los huecos se llenaron después con esa ficha. Potencia 168 HP @ 6,000 rpm; torque 203 lb/ft @ 3,000 rpm (otra página del catálogo dice @ 4,500). Rendimiento combinado 17.1 km/l según la página; ciudad y carretera según la ficha 2027. Cajuela 443 L (1,057 L abatidos) según la tabla del catálogo; un dibujo del mismo catálogo dice 517/1,026 L y la página «hasta 1,457 litros». Faros: la página dice Full LED en todas las versiones. Tracción y número de pasajeros no publicados. El destacado de la versión escribe «FWC» (alerta de colisión frontal). Las demás asistencias (ACC, punto ciego, tráfico cruzado, IHC), los sistemas de estabilidad, TPMS, ISOFIX, freno de mano eléctrico y sensores solo constan por versión en la ficha 2027 y se tomaron de ella. trafico_cruzado por el renglón «punto ciego + asistente de cambio de carril + alerta de tráfico cruzado» de la ficha. Frenado autónomo de emergencia en false: la ficha lo marca solo para las versiones HEV. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
@@ -1359,8 +1517,8 @@
             "torque_lbpie": 310,
             "transmision": "Automática de engranes planetarios",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 25.4,
+            "rendimiento_carretera_kml": 23.8,
             "rendimiento_combinado_kml": 24.7,
             "bateria_kwh": 1.83,
             "autonomia_km": null,
@@ -1410,11 +1568,15 @@
               "crucero_adaptativo": true,
               "mantenimiento_carril": true,
               "punto_ciego": true,
+              "trafico_cruzado": true,
               "luces_altas_auto": true,
               "camara_reversa": true,
+              "camara_360": false,
               "sensores_traseros": true,
               "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "llave_inteligente": true,
               "boton_encendido": true,
@@ -1437,9 +1599,24 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión). Potencia y torque combinados: 191 HP @ 6,000 rpm y 310 lb/ft @ 4,500 rpm; motor eléctrico de tracción 100 kW (134 HP), que la página da con 250 Nm y el catálogo con 184 lb/ft. Rendimiento combinado 24.7 km/l y «+1,070 km por tanque» según la página (ciudad y carretera no publicados para 2026; la ficha 2027 dice +1,022 km). Híbrido no enchufable: funciona 100% eléctrico hasta 80 km/h. Cajuela 443 L (1,057 L abatidos); un dibujo del catálogo dice 517/1,026 L. ESP y 6 bolsas de aire «en todas sus versiones» según la página. Tracción y número de pasajeros no publicados. Clúster: la tarjeta de la versión dice «Cluster Digital de 7”» y el catálogo, clúster digital HD de 12.3\". «Frenado automático de emergencia (+tráfico cruzado)»: la tarjeta no aclara si incluye alerta de tráfico cruzado trasero, por lo que esa clave se omite. La tarjeta solo menciona luz antiniebla trasera."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia y torque combinados: 191 HP @ 6,000 rpm y 310 lb/ft @ 4,500 rpm; motor eléctrico de tracción 100 kW (134 HP), que la página da con 250 Nm y el catálogo con 184 lb/ft. Rendimiento combinado 24.7 km/l y «+1,070 km por tanque» según la página (la ficha 2027 dice +1,022 km). Híbrido no enchufable: funciona 100% eléctrico hasta 80 km/h. Cajuela 443 L (1,057 L abatidos); un dibujo del catálogo dice 517/1,026 L. ESP y 6 bolsas de aire «en todas sus versiones» según la página. Tracción y número de pasajeros no publicados. Clúster: la tarjeta de la versión dice «Cluster Digital de 7”» y el catálogo, clúster digital HD de 12.3\". «Frenado automático de emergencia (+tráfico cruzado)»: la tarjeta no aclara si incluye alerta de tráfico cruzado trasero; trafico_cruzado se tomó de la ficha 2027 (renglón «punto ciego + asistente de cambio de carril + alerta de tráfico cruzado»). La tarjeta solo menciona luz antiniebla trasera. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "HEV ELEGANCE AT",
@@ -1453,8 +1630,8 @@
             "torque_lbpie": 310,
             "transmision": "Automática de engranes planetarios",
             "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "rendimiento_ciudad_kml": 25.4,
+            "rendimiento_carretera_kml": 23.8,
             "rendimiento_combinado_kml": 24.7,
             "bateria_kwh": 1.83,
             "autonomia_km": null,
@@ -1504,12 +1681,15 @@
               "crucero_adaptativo": true,
               "mantenimiento_carril": true,
               "punto_ciego": true,
+              "trafico_cruzado": true,
               "luces_altas_auto": true,
               "camara_reversa": true,
               "camara_360": true,
               "sensores_traseros": true,
               "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "llave_inteligente": true,
               "boton_encendido": true,
@@ -1532,9 +1712,24 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión). Potencia y torque combinados: 191 HP @ 6,000 rpm y 310 lb/ft @ 4,500 rpm; motor eléctrico de tracción 100 kW (134 HP), que la página da con 250 Nm y el catálogo con 184 lb/ft. Rendimiento combinado 24.7 km/l y «+1,070 km por tanque» según la página (ciudad y carretera no publicados para 2026; la ficha 2027 dice +1,022 km). Híbrido no enchufable: funciona 100% eléctrico hasta 80 km/h. Cajuela 443 L (1,057 L abatidos); un dibujo del catálogo dice 517/1,026 L. ESP y 6 bolsas de aire «en todas sus versiones» según la página. Tracción y número de pasajeros no publicados. La tarjeta de la versión dice «+Equipamiento EXCITE»; las asistencias, la cámara, los sensores, el freno de mano eléctrico y los frenos de disco se toman de la tarjeta de HEV Excite por esa indicación."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo ZS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia y torque combinados: 191 HP @ 6,000 rpm y 310 lb/ft @ 4,500 rpm; motor eléctrico de tracción 100 kW (134 HP), que la página da con 250 Nm y el catálogo con 184 lb/ft. Rendimiento combinado 24.7 km/l y «+1,070 km por tanque» según la página (la ficha 2027 dice +1,022 km). Híbrido no enchufable: funciona 100% eléctrico hasta 80 km/h. Cajuela 443 L (1,057 L abatidos); un dibujo del catálogo dice 517/1,026 L. ESP y 6 bolsas de aire «en todas sus versiones» según la página. Tracción y número de pasajeros no publicados. La tarjeta de la versión dice «+Equipamiento EXCITE»; las asistencias, la cámara, los sensores, el freno de mano eléctrico y los frenos de disco se toman de la tarjeta de HEV Excite por esa indicación. trafico_cruzado por el renglón «punto ciego + asistente de cambio de carril + alerta de tráfico cruzado» de la ficha. Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
@@ -1559,7 +1754,7 @@
             "potencia_hp": 168,
             "torque_lbpie": 202,
             "transmision": "Automática de doble embrague 7DCT (húmeda)",
-            "traccion": null,
+            "traccion": "Delantera",
             "rendimiento_ciudad_kml": 14.8,
             "rendimiento_carretera_kml": 20.5,
             "rendimiento_combinado_kml": 16.9,
@@ -1647,9 +1842,14 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Rendimiento tomado de la página, que lo publica como «Trophy - Excite (km/l): Ciudad 12.4 - 14.8, Carretera 18.2 - 20.5, Combinado 16.9 - 14.5»; el combinado está en orden inverso (14.5 no puede ser el de Excite porque queda por debajo de su cifra de ciudad), así que se asignó 16.9 a Excite y 14.5 a Trophy. Cajuela 507 L (1,484 L abatidos). Capacidad de carga de las barras de techo 75 kg. Tracción y número de pasajeros no publicados. Potencia 168 HP @ 5,500 rpm. Torque 202 lb/ft @ 3,000-4,000 rpm según el catálogo y el destacado de la versión; la tarjeta dice 203 lb/ft. Peso bruto vehicular 2,105 kg. El Trophy Pack del catálogo (ACC, IHC, MG Pilot ADAS, calefacción de asientos, sensores delanteros, cargador inalámbrico, cámara 360°) no está marcado para Excite, por eso esas claves van en false. tablero_digital por la «pantalla dual integrada de instrumentos y multimedia de 24.6\"» de la tarjeta."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Rendimiento tomado de la página, que lo publica como «Trophy - Excite (km/l): Ciudad 12.4 - 14.8, Carretera 18.2 - 20.5, Combinado 16.9 - 14.5»; el combinado está en orden inverso (14.5 no puede ser el de Excite porque queda por debajo de su cifra de ciudad), así que se asignó 16.9 a Excite y 14.5 a Trophy. Cajuela 507 L (1,484 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Potencia 168 HP @ 5,500 rpm. Torque 202 lb/ft @ 3,000-4,000 rpm según el catálogo y el destacado de la versión; la tarjeta dice 203 lb/ft. Peso bruto vehicular 2,105 kg. El Trophy Pack del catálogo (ACC, IHC, MG Pilot ADAS, calefacción de asientos, sensores delanteros, cargador inalámbrico, cámara 360°) no está marcado para Excite, por eso esas claves van en false. tablero_digital por la «pantalla dual integrada de instrumentos y multimedia de 24.6\"» de la tarjeta. Tracción delantera por el título de la ficha («HS FWD 2027»). La ficha 2027 da el mismo rendimiento que se había asignado desde la página (14.8 / 20.5 / 16.9 km/l). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "TROPHY AT",
@@ -1662,7 +1862,7 @@
             "potencia_hp": 228,
             "torque_lbpie": 280,
             "transmision": "Automática ZF de 9 velocidades (9AT)",
-            "traccion": null,
+            "traccion": "Delantera",
             "rendimiento_ciudad_kml": 12.4,
             "rendimiento_carretera_kml": 18.2,
             "rendimiento_combinado_kml": 14.5,
@@ -1686,7 +1886,7 @@
             "frenos": "Disco en las 4 ruedas (ventilados delanteros, sólidos traseros)",
             "suspension_delantera": "McPherson",
             "suspension_trasera": "Independiente multibrazo",
-            "bolsas_aire": null,
+            "bolsas_aire": 6,
             "seguridad": [
               "MG Pilot con 11 asistencias (ACC, AEB, SAS, LDW+LKA+ELK, TJA, ICA, FCW, IHC, BLIS)",
               "BLIS: BSD, DOW, RCW, RCTB y FCTA",
@@ -1720,18 +1920,26 @@
               "luces_altas_auto": true,
               "camara_reversa": true,
               "camara_360": true,
+              "sensores_traseros": true,
               "sensores_delanteros": true,
+              "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "clima_automatico": true,
               "clima_bizona": true,
+              "salidas_aire_traseras": true,
               "vestiduras_piel": true,
               "asiento_electrico": true,
               "asientos_calefactables": true,
               "techo": true,
               "cajuela_electrica": true,
               "sensor_lluvia": true,
+              "carplay": true,
+              "android_auto": true,
               "cargador_inalambrico": true,
+              "tablero_digital": true,
               "faros_led": true,
               "faros_niebla": true,
               "rines_aluminio": true
@@ -1742,9 +1950,24 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "bolsas_aire": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Rendimiento tomado de la página, que lo publica como «Trophy - Excite (km/l): Ciudad 12.4 - 14.8, Carretera 18.2 - 20.5, Combinado 16.9 - 14.5»; el combinado está en orden inverso (14.5 no puede ser el de Excite porque queda por debajo de su cifra de ciudad), así que se asignó 16.9 a Excite y 14.5 a Trophy. Cajuela 507 L (1,484 L abatidos). Capacidad de carga de las barras de techo 75 kg. Tracción y número de pasajeros no publicados. Potencia 228 HP @ 5,500-6,000 rpm; torque 280 lb/ft @ 2,500-3,500 rpm. Peso bruto vehicular 2,150 kg. trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. La tarjeta de Trophy solo enumera lo que agrega y no dice que incluya lo de Excite; el catálogo no trae tabla de seguridad: por eso bolsas de aire, ESP, TPMS, ISOFIX, sensores traseros, CarPlay/Android Auto, pantalla dual y salidas de aire traseras quedan sin dato en esta versión (la ficha 2027 los marca para todas las versiones). El destacado de la versión dice «MG Pilot ADAS con nueve asistencias» y la tarjeta «11 asistencias»."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Rendimiento tomado de la página, que lo publica como «Trophy - Excite (km/l): Ciudad 12.4 - 14.8, Carretera 18.2 - 20.5, Combinado 16.9 - 14.5»; el combinado está en orden inverso (14.5 no puede ser el de Excite porque queda por debajo de su cifra de ciudad), así que se asignó 16.9 a Excite y 14.5 a Trophy. Cajuela 507 L (1,484 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Potencia 228 HP @ 5,500-6,000 rpm; torque 280 lb/ft @ 2,500-3,500 rpm. Peso bruto vehicular 2,150 kg. trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. La tarjeta de Trophy solo enumera lo que agrega y no dice que incluya lo de Excite; el catálogo no trae tabla de seguridad: por eso bolsas de aire, ESP, TPMS, ISOFIX, sensores traseros, CarPlay/Android Auto, pantalla dual y salidas de aire traseras se tomaron de la ficha 2027, que los marca para todas las versiones. El destacado de la versión dice «MG Pilot ADAS con nueve asistencias» y la tarjeta «11 asistencias». Tracción delantera por el título de la ficha («HS FWD 2027»). La ficha 2027 da el mismo rendimiento que se había asignado desde la página (12.4 / 18.2 / 14.5 km/l). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
@@ -1769,9 +1992,9 @@
             "potencia_hp": 195,
             "torque_lbpie": 250,
             "transmision": "Híbrida automática Duo Drive EDU3",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 22.3,
+            "rendimiento_carretera_kml": 22.3,
             "rendimiento_combinado_kml": 22.3,
             "bateria_kwh": 1.8,
             "autonomia_km": null,
@@ -1827,7 +2050,9 @@
               "camara_360": false,
               "sensores_traseros": true,
               "sensores_delanteros": false,
+              "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
               "isofix": true,
               "freno_mano_electrico": true,
               "clima_automatico": true,
@@ -1852,9 +2077,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia 195 HP @ 5,500 rpm; torque 250 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 117 kW / 120 Nm y motor eléctrico de tracción 146 kW / 340 Nm. Híbrido no enchufable: batería de 1.8 kWh (la página dice 1.83 kWh), autonomía combinada publicada de 1,200 km por tanque y manejo 100% eléctrico hasta 110 km/h según la página. Peso bruto vehicular 2,149 kg. Cajuela 441 L (1,291 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Rendimiento combinado 22.3 km/l según la página (ciudad y carretera no publicados para 2026). Tracción no publicada para 2026. Llantas: la tarjeta de la versión dice 225/55 R19 y el catálogo (igual que la ficha 2027) 215/60 R18 para Excite HEV; el material del rin no se declara para esta versión. El Trophy Pack del catálogo no está marcado para Excite HEV (claves en false). Solo luz de niebla trasera. ESP y TPMS no constan para esta versión en la página ni en el catálogo. tablero_digital por la «pantalla dual HD de 24.6\" integrada con gráficos y multimedia»."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia 195 HP @ 5,500 rpm; torque 250 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 117 kW / 120 Nm y motor eléctrico de tracción 146 kW / 340 Nm. Híbrido no enchufable: batería de 1.8 kWh (la página dice 1.83 kWh), autonomía combinada publicada de 1,200 km por tanque y manejo 100% eléctrico hasta 110 km/h según la página. Peso bruto vehicular 2,149 kg. Cajuela 441 L (1,291 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Rendimiento combinado 22.3 km/l según la página. Llantas: la tarjeta de la versión dice 225/55 R19 y el catálogo (igual que la ficha 2027) 215/60 R18 para Excite HEV; el material del rin no se declara para esta versión. El Trophy Pack del catálogo no está marcado para Excite HEV (claves en false). Solo luz de niebla trasera. ESP y TPMS no constan para esta versión en la página ni en el catálogo; se tomaron de la ficha 2027. tablero_digital por la «pantalla dual HD de 24.6\" integrada con gráficos y multimedia». Tracción delantera por el título de la ficha («HS FWD 2027»). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "HEV PREMIER AT",
@@ -1867,9 +2112,9 @@
             "potencia_hp": 195,
             "torque_lbpie": 250,
             "transmision": "Híbrida automática Duo Drive EDU3",
-            "traccion": null,
-            "rendimiento_ciudad_kml": null,
-            "rendimiento_carretera_kml": null,
+            "traccion": "Delantera",
+            "rendimiento_ciudad_kml": 22.3,
+            "rendimiento_carretera_kml": 22.3,
             "rendimiento_combinado_kml": 22.3,
             "bateria_kwh": 1.8,
             "autonomia_km": null,
@@ -1927,7 +2172,9 @@
               "camara_360": true,
               "sensores_traseros": true,
               "sensores_delanteros": true,
+              "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
               "isofix": true,
               "freno_mano_electrico": true,
               "clima_automatico": true,
@@ -1953,9 +2200,29 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_ciudad_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "rendimiento_carretera_kml": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia 195 HP @ 5,500 rpm; torque 250 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 117 kW / 120 Nm y motor eléctrico de tracción 146 kW / 340 Nm. Híbrido no enchufable: batería de 1.8 kWh (la página dice 1.83 kWh), autonomía combinada publicada de 1,200 km por tanque y manejo 100% eléctrico hasta 110 km/h según la página. Peso bruto vehicular 2,149 kg. Cajuela 441 L (1,291 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Rendimiento combinado 22.3 km/l según la página (ciudad y carretera no publicados para 2026). Tracción no publicada para 2026. La tarjeta de la versión dice «+Equipamiento EXCITE»; ISOFIX, salidas de aire traseras y CarPlay/Android Auto se confirman además en esa tarjeta. trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. Rines de aleación de 19\" según la página. ESP y TPMS no constan para 2026 en la página ni en el catálogo."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia 195 HP @ 5,500 rpm; torque 250 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 117 kW / 120 Nm y motor eléctrico de tracción 146 kW / 340 Nm. Híbrido no enchufable: batería de 1.8 kWh (la página dice 1.83 kWh), autonomía combinada publicada de 1,200 km por tanque y manejo 100% eléctrico hasta 110 km/h según la página. Peso bruto vehicular 2,149 kg. Cajuela 441 L (1,291 L abatidos). Capacidad de carga de las barras de techo 75 kg. Número de pasajeros no publicado. Rendimiento combinado 22.3 km/l según la página. La tarjeta de la versión dice «+Equipamiento EXCITE»; ISOFIX, salidas de aire traseras y CarPlay/Android Auto se confirman además en esa tarjeta. trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. Rines de aleación de 19\" según la página. ESP y TPMS no constan para 2026 en la página ni en el catálogo; se tomaron de la ficha 2027. Tracción delantera por el título de la ficha («HS FWD 2027»). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
@@ -2095,7 +2362,7 @@
             "potencia_hp": 274,
             "torque_lbpie": 248,
             "transmision": "Híbrida automática Duo Drive EDU3",
-            "traccion": null,
+            "traccion": "Delantera",
             "rendimiento_ciudad_kml": 109.7,
             "rendimiento_carretera_kml": 91.5,
             "rendimiento_combinado_kml": 100.7,
@@ -2146,12 +2413,18 @@
               "punto_ciego": false,
               "trafico_cruzado": false,
               "luces_altas_auto": false,
+              "camara_reversa": true,
               "camara_360": false,
+              "sensores_traseros": true,
               "sensores_delanteros": false,
+              "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "clima_automatico": true,
               "clima_bizona": false,
+              "salidas_aire_traseras": true,
               "vestiduras_piel": false,
               "asiento_electrico": false,
               "asientos_calefactables": false,
@@ -2171,9 +2444,19 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia combinada 274 HP @ 5,500 rpm; torque 248 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 110 kW / 120 Nm y motor eléctrico de tracción 135 kW / 340 Nm. Autonomía eléctrica 119 km y combinada +1,200 km (WLTP, según la tarjeta de la versión). Rendimiento publicado con batería cargada al 100%: ciudad 109.70, carretera 91.50 y combinado 100.70 km/l; en modo híbrido la página indica 22.3 km/l. Batería de 21 kWh según el catálogo; la página dice 21.4 kWh (LFP). Carga en corriente alterna con conector de 7 kW SAE J1772; no se publica carga rápida en corriente directa. Peso bruto vehicular 2,375 kg. Cajuela 441 L (1,291 L abatidos) según el catálogo; la página menciona «1,484L» al describir la cajuela eléctrica. Tracción y número de pasajeros no publicados. Las tarjetas de versión son breves y el catálogo no trae tabla de seguridad: ESP, TPMS, ISOFIX, sensores traseros y salidas de aire traseras quedan sin dato (la ficha 2027 los marca para todas). El catálogo marca llantas 215/60 R18 para Excite PHEV y no declara el material del rin; la página habla de rines de aluminio negro de 19\" sin distinguir versión. El Trophy Pack del catálogo no está marcado para Excite PHEV (claves en false). Sin barras de techo según el catálogo. tablero_digital por la pantalla dual de 24.6\" con clúster digital de 12.3\" que describe la página."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia combinada 274 HP @ 5,500 rpm; torque 248 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 110 kW / 120 Nm y motor eléctrico de tracción 135 kW / 340 Nm. Autonomía eléctrica 119 km y combinada +1,200 km (WLTP, según la tarjeta de la versión). Rendimiento publicado con batería cargada al 100%: ciudad 109.70, carretera 91.50 y combinado 100.70 km/l; en modo híbrido la página indica 22.3 km/l. Batería de 21 kWh según el catálogo; la página dice 21.4 kWh (LFP). Carga en corriente alterna con conector de 7 kW SAE J1772; no se publica carga rápida en corriente directa. Peso bruto vehicular 2,375 kg. Cajuela 441 L (1,291 L abatidos) según el catálogo; la página menciona «1,484L» al describir la cajuela eléctrica. Número de pasajeros no publicado. Las tarjetas de versión son breves y el catálogo no trae tabla de seguridad: ESP, TPMS, ISOFIX, sensores traseros y salidas de aire traseras se tomaron de la ficha 2027, que los marca para todas. El catálogo marca llantas 215/60 R18 para Excite PHEV y no declara el material del rin; la página habla de rines de aluminio negro de 19\" sin distinguir versión. El Trophy Pack del catálogo no está marcado para Excite PHEV (claves en false). Sin barras de techo según el catálogo. tablero_digital por la pantalla dual de 24.6\" con clúster digital de 12.3\" que describe la página. Tracción delantera por el título de la ficha («HS FWD 2027»). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         },
         {
           "nombre": "PHEV TROPHY AT",
@@ -2186,7 +2469,7 @@
             "potencia_hp": 274,
             "torque_lbpie": 248,
             "transmision": "Híbrida automática Duo Drive EDU3",
-            "traccion": null,
+            "traccion": "Delantera",
             "rendimiento_ciudad_kml": 109.7,
             "rendimiento_carretera_kml": 91.5,
             "rendimiento_combinado_kml": 100.7,
@@ -2244,11 +2527,16 @@
               "luces_altas_auto": true,
               "camara_reversa": true,
               "camara_360": true,
+              "sensores_traseros": true,
               "sensores_delanteros": true,
+              "control_estabilidad": true,
               "asistente_pendiente": true,
+              "tpms": true,
+              "isofix": true,
               "freno_mano_electrico": true,
               "clima_automatico": true,
               "clima_bizona": true,
+              "salidas_aire_traseras": true,
               "vestiduras_piel": true,
               "asiento_electrico": true,
               "asientos_calefactables": true,
@@ -2269,9 +2557,19 @@
               "tipo": "sitio",
               "detalle": "Preguntas frecuentes de MG Motor México, «¿Cuál es la cobertura de la garantía de los vehículos MG?»",
               "url": "https://www.mgmotor.com.mx/preguntas-frecuentes"
+            },
+            "traccion": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
+            },
+            "equipo": {
+              "tipo": "catalogo",
+              "detalle": "Ficha técnica rotulada 2027 que el sitio oficial enlaza para este modelo; incluye esta versión, que se vende como 2026",
+              "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf"
             }
           },
-          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027 y no se usó para esta entrada: los datos vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), por eso no hay tablas de seguridad y tecnología por versión. Potencia combinada 274 HP @ 5,500 rpm; torque 248 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 110 kW / 120 Nm y motor eléctrico de tracción 135 kW / 340 Nm. Autonomía eléctrica 119 km y combinada +1,200 km (WLTP, según la tarjeta de la versión). Rendimiento publicado con batería cargada al 100%: ciudad 109.70, carretera 91.50 y combinado 100.70 km/l; en modo híbrido la página indica 22.3 km/l. Batería de 21 kWh según el catálogo; la página dice 21.4 kWh (LFP). Carga en corriente alterna con conector de 7 kW SAE J1772; no se publica carga rápida en corriente directa. Peso bruto vehicular 2,375 kg. Cajuela 441 L (1,291 L abatidos) según el catálogo; la página menciona «1,484L» al describir la cajuela eléctrica. Tracción y número de pasajeros no publicados. Las tarjetas de versión son breves y el catálogo no trae tabla de seguridad: ESP, TPMS, ISOFIX, sensores traseros y salidas de aire traseras quedan sin dato (la ficha 2027 los marca para todas). trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. Rines de aluminio en color negro de 19\" según la página."
+          "notas": "Año modelo 2026 según la página del modelo y el cotizador oficial. La ficha técnica que enlaza el sitio está rotulada 2027; los datos base vienen del catálogo HS (sin año declarado; es el documento de url_ficha) y de la página del modelo (tarjeta de la versión), y los huecos se llenaron después con esa ficha. Potencia combinada 274 HP @ 5,500 rpm; torque 248 lb/ft @ 3,000-4,000 rpm; motor de gasolina 1.5 L turbo de 140 HP, motor eléctrico 110 kW / 120 Nm y motor eléctrico de tracción 135 kW / 340 Nm. Autonomía eléctrica 119 km y combinada +1,200 km (WLTP, según la tarjeta de la versión). Rendimiento publicado con batería cargada al 100%: ciudad 109.70, carretera 91.50 y combinado 100.70 km/l; en modo híbrido la página indica 22.3 km/l. Batería de 21 kWh según el catálogo; la página dice 21.4 kWh (LFP). Carga en corriente alterna con conector de 7 kW SAE J1772; no se publica carga rápida en corriente directa. Peso bruto vehicular 2,375 kg. Cajuela 441 L (1,291 L abatidos) según el catálogo; la página menciona «1,484L» al describir la cajuela eléctrica. Número de pasajeros no publicado. Las tarjetas de versión son breves y el catálogo no trae tabla de seguridad: ESP, TPMS, ISOFIX, sensores traseros y salidas de aire traseras se tomaron de la ficha 2027, que los marca para todas. trafico_cruzado por RCTB (frenado por tráfico cruzado trasero) dentro de BLIS. Rines de aluminio en color negro de 19\" según la página. Tracción delantera por el título de la ficha («HS FWD 2027»). Datos complementados con la ficha técnica rotulada 2027 (ver fuentes)."
         }
       ]
     },
