@@ -52,6 +52,24 @@
   const MODELOS = [];
   const POR_ID = new Map();
 
+  // Texto en el que busca el catálogo: nombre del vehículo (con y sin la marca), versiones, categoría, tipo y motorización.
+  // Se guarda también sin guiones ni espacios para que «cx5» encuentre «CX-5» y «tcross» encuentre «T-Cross».
+  const compacto = (s) => norm(s).replace(/[^a-z0-9]/g, '');
+  const COMO_SE_DICE = {
+    'SUVs y crossovers': 'camioneta suv crossover', Pickups: 'camioneta pickup pick-up troca', 'Vans, minivans y comerciales': 'camioneta van minivan comercial',
+    Autos: 'auto carro coche', Deportivos: 'deportivo auto carro coche',
+  };
+  const MOTOR_SE_DICE = { 'Eléctrico': 'electrico ev', 'Híbrido': 'hibrido', 'Híbrido enchufable': 'hibrido enchufable phev', 'Diésel': 'diesel', Gasolina: 'gasolina' };
+  function textoBusqueda(b, m, versiones) {
+    const tipo = TIPOS.includes(m.tipo) ? m.tipo : tipoComun(m.categoria);
+    const motores = [...new Set(versiones.map((v) => v.specs.tipo_motorizacion).filter(Boolean))];
+    const nombres = [b.marca, m.nombre, `${b.marca} ${m.nombre}`, ...versiones.map((v) => v.nombre)];
+    const texto = norm([...nombres, m.anio, m.categoria, tipo, COMO_SE_DICE[tipo], ...motores.map((x) => MOTOR_SE_DICE[x] || x)].join(' '));
+    return ` ${texto} ${texto.replace(/[-/(),.]+/g, ' ')} | ${nombres.map(compacto).join(' ')}`;
+  }
+  // Cada palabra escrita debe coincidir con el inicio de una palabra del vehículo («le» encuentra la versión LE, no «eléctrico»).
+  const coincide = (busca, t) => busca.includes(` ${t}`) || (compacto(t).length > 1 && busca.includes(` ${compacto(t)}`));
+
   for (const b of MARCAS) {
     for (const m of b.modelos || []) {
       const versiones = (m.versiones || []).map((v) => ({ ...v, specs: v.specs || {} }));
@@ -72,7 +90,7 @@
         potMax: potencias.length ? Math.max(...potencias) : null,
         motorizaciones: [...new Set(versiones.map((v) => v.specs.tipo_motorizacion).filter(Boolean))],
         ordenCat: (b.categorias || []).indexOf(m.categoria),
-        busca: norm([b.marca, m.nombre, m.anio, m.categoria, ...versiones.map((v) => v.nombre)].join(' ')),
+        busca: textoBusqueda(b, m, versiones),
       };
       MODELOS.push(mod);
       POR_ID.set(String(m.id), mod);
@@ -214,7 +232,8 @@
       if (estado.anios.size && !estado.anios.has(String(m.anio))) return false;
       if (estado.motores.size && !m.motorizaciones.some((x) => estado.motores.has(x))) return false;
       if (estado.rango && !m.versiones.some((v) => esNum(v.precio) && v.precio >= min && v.precio <= max)) return false;
-      return terminos.every((t) => m.busca.includes(t));
+      // Cada palabra debe aparecer; además, todo lo escrito junto puede coincidir con el nombre sin espacios («cx 5», «t cross»).
+      return terminos.every((t) => coincide(m.busca, t)) || (terminos.length > 1 && coincide(m.busca, terminos.join('')));
     });
   }
 
@@ -275,7 +294,7 @@
       <p class="bajada">${plural(MODELOS.length, 'modelo', 'modelos')} de ${marcas.join(', ')}, con las versiones, precios de lista y fichas técnicas que publica cada marca en su página oficial. Elige hasta ${MAX_COMPARAR} para compararlos lado a lado, ver en qué gana cada uno contra sus rivales y estimar la mensualidad.</p>
       <section class="filtros" aria-label="Filtros">
         <div class="filtros-fila">
-          <input class="buscar" id="buscar" type="search" placeholder="Buscar por marca, modelo o versión" value="${esc(estado.q)}" aria-label="Buscar">
+          <input class="buscar" id="buscar" type="search" placeholder="Buscar por nombre, marca, modelo o versión (ej. CX-5, camioneta, eléctrico)" value="${esc(estado.q)}" aria-label="Buscar">
           <label class="campo">Precio
             <select id="rango">${RANGOS.map(([v, t]) => `<option value="${v}" ${estado.rango === v ? 'selected' : ''}>${t}</option>`).join('')}</select>
           </label>
