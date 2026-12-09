@@ -96,6 +96,8 @@ Valores de `tipo`:
 - `sitio`: otra página del sitio oficial (configurador, cotizador, preguntas frecuentes, página de garantía).
 - `gobierno`: portal oficial del gobierno de México (dominio `.gob.mx`). Solo se usa para rendimiento de combustible.
 
+El campo puede ser cualquier clave de `specs`, `garantia` o `equipo` (cuando el equipamiento comparable sale de otro documento).
+
 Reglas de la pasada de huecos:
 
 - Solo se llenan campos vacíos. Un valor ya cargado no se sustituye; si el nuevo documento lo contradice, se anota la diferencia en `notas` y se reporta.

@@ -2,7 +2,7 @@
   'use strict';
 
   /* ---------- Utilidades ---------- */
-  const ORDEN_MARCAS = ['Toyota', 'Honda', 'BYD', 'Chevrolet', 'Nissan', 'Geely', 'Chirey'];
+  const ORDEN_MARCAS = ['Toyota', 'Honda', 'BYD', 'Chevrolet', 'Nissan', 'Geely', 'Chirey', 'Kia', 'Mazda', 'Volkswagen', 'MG'];
   const TIPOS = ['Autos', 'SUVs y crossovers', 'Pickups', 'Vans, minivans y comerciales', 'Deportivos', 'Electrificados', 'Otros'];
   const MOTORIZACIONES = ['Gasolina', 'Diésel', 'Híbrido', 'Híbrido enchufable', 'Eléctrico'];
   const MAX_COMPARAR = 4;
@@ -19,6 +19,8 @@
   const esNum = (n) => typeof n === 'number' && Number.isFinite(n);
   const fNum = new Intl.NumberFormat('es-MX', { maximumFractionDigits: 1 });
   const fMXN = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', maximumFractionDigits: 0 });
+  // «Mazda Mazda2» se lee mal: si el nombre del modelo ya empieza con la marca, no se repite.
+  const conMarca = (m) => (m.nombre.toLowerCase().startsWith(m.marca.toLowerCase()) ? m.nombre : `${m.marca} ${m.nombre}`);
   const precio = (n) => (esNum(n) ? fMXN.format(n) : 'Precio no publicado');
   const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
   const fecha = (iso) => {
@@ -29,7 +31,7 @@
   const SILUETA = '<span class="sin-img" aria-hidden="true"><svg viewBox="0 0 120 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34h8m22 0h46m22 0h10V25c0-3-2-5-5-5l-17-3-12-10c-2-1-4-2-6-2H45c-3 0-5 1-7 3L28 18l-17 3c-3 1-5 3-5 6v7"/><circle cx="25" cy="35" r="8"/><circle cx="93" cy="35" r="8"/></svg></span>';
   const imagen = (m) => {
     const u = window.SIN_FOTOS ? null : urlOk(m.imagen);
-    return u ? `<img src="${esc(u)}" alt="${esc(`${m.marca} ${m.nombre} ${m.anio}`)}" loading="lazy" referrerpolicy="no-referrer">` : SILUETA;
+    return u ? `<img src="${esc(u)}" alt="${esc(`${conMarca(m)} ${m.anio}`)}" loading="lazy" referrerpolicy="no-referrer">` : SILUETA;
   };
 
   // Agrupa los nombres de categoría de cada sitio oficial en tipos comunes para poder filtrar entre marcas.
@@ -103,7 +105,10 @@
       return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : base;
     };
     return {
+      // El enganche se escribe como porcentaje del precio o como cantidad fija en pesos.
+      modo: x.modo === 'monto' ? 'monto' : 'pct',
       enganche: entre(x.enganche, 0, 90, 20),
+      engancheMonto: Math.round(entre(x.engancheMonto, 0, 20000000, 100000)),
       plazo: PLAZOS.includes(Number(x.plazo)) ? Number(x.plazo) : 48,
       tasa: entre(x.tasa, 0, 80, 14),
       iva: x.iva !== false,
@@ -115,31 +120,44 @@
   // Crédito con pagos fijos sobre el precio de lista. El IVA se aplica a los intereses (16%).
   function mensualidad(precioLista) {
     if (!esNum(precioLista)) return null;
-    const { enganche, plazo, tasa, iva } = estado.fin;
-    const pagoInicial = (precioLista * enganche) / 100;
+    const { modo, enganche, engancheMonto, plazo, tasa, iva } = estado.fin;
+    const pagoInicial = modo === 'monto' ? Math.min(engancheMonto, precioLista) : (precioLista * enganche) / 100;
     const monto = precioLista - pagoInicial;
     const r = (tasa / 100 / 12) * (iva ? 1.16 : 1);
     const pago = r > 0 ? (monto * r) / (1 - (1 + r) ** -plazo) : monto / plazo;
-    return { pagoInicial, monto, pago, total: pagoInicial + pago * plazo };
+    return { pagoInicial, monto, pago, total: pagoInicial + pago * plazo, parte: precioLista > 0 ? (pagoInicial / precioLista) * 100 : null };
   }
+  const plazoTasaFin = () => {
+    const f = estado.fin;
+    return `${f.plazo} meses, tasa ${fNum.format(f.tasa)}% anual${f.iva ? ' más IVA de intereses' : ''}`;
+  };
   const supuestosFin = () => {
     const f = estado.fin;
-    return `${fNum.format(f.enganche)}% de enganche, ${f.plazo} meses, tasa ${fNum.format(f.tasa)}% anual${f.iva ? ' más IVA de intereses' : ''}`;
+    return `${f.modo === 'monto' ? fMXN.format(f.engancheMonto) : `${fNum.format(f.enganche)}%`} de enganche, ${plazoTasaFin()}`;
   };
   const NOTA_FIN = ' La mensualidad es un cálculo aproximado con los supuestos indicados, que puedes cambiar; no es una oferta de la marca ni incluye seguro, comisiones o promociones.';
   const panelFin = () => {
     const f = estado.fin;
+    const enPesos = f.modo === 'monto';
     return `
-      <details class="fin" ${estado.finAbierto ? 'open' : ''}>
-        <summary class="fin-tit"><strong>Mensualidad estimada</strong><span class="fin-resumen">${esc(supuestosFin())}</span><span class="fin-cambiar">Cambiar supuestos</span></summary>
-        <div class="fin-campos">
-          <label class="campo">Enganche <input type="number" min="0" max="90" step="1" inputmode="decimal" value="${f.enganche}" data-accion="fin" data-campo="enganche"> %</label>
-          <label class="campo">Plazo <select data-accion="fin" data-campo="plazo">${PLAZOS.map((p) => `<option value="${p}" ${p === f.plazo ? 'selected' : ''}>${p} meses</option>`).join('')}</select></label>
-          <label class="campo">Tasa anual <input type="number" min="0" max="80" step="0.1" inputmode="decimal" value="${f.tasa}" data-accion="fin" data-campo="tasa"> %</label>
-          <label class="interruptor"><input type="checkbox" data-accion="fin" data-campo="iva" ${f.iva ? 'checked' : ''}> Sumar IVA de los intereses (16%)</label>
+      <section class="fin" aria-label="Mensualidad estimada">
+        <div class="fin-cab">
+          <strong>Mensualidad estimada</strong>
+          <span class="campo fin-eng"><label for="fin-enganche">Enganche</label>
+            <input id="fin-enganche" type="number" min="0" ${enPesos ? 'step="1000"' : 'max="90" step="1"'} inputmode="decimal" value="${enPesos ? f.engancheMonto : f.enganche}" data-accion="fin" data-campo="${enPesos ? 'engancheMonto' : 'enganche'}">
+            <select aria-label="Cómo se escribe el enganche" data-accion="fin" data-campo="modo"><option value="pct" ${enPesos ? '' : 'selected'}>% del precio</option><option value="monto" ${enPesos ? 'selected' : ''}>pesos</option></select></span>
+          <span class="fin-resumen">${esc(plazoTasaFin())}</span>
         </div>
-        <p class="fin-nota">Cálculo aproximado de un crédito con pagos fijos sobre el precio de lista. La tasa es un supuesto que tú escribes: no es una oferta de la marca ni de una financiera. No incluye seguro, comisión por apertura, placas ni promociones. Pide la cotización formal al distribuidor.</p>
-      </details>`;
+        <details class="fin-mas" ${estado.finAbierto ? 'open' : ''}>
+          <summary class="fin-cambiar">Cambiar plazo y tasa</summary>
+          <div class="fin-campos">
+            <label class="campo">Plazo <select data-accion="fin" data-campo="plazo">${PLAZOS.map((p) => `<option value="${p}" ${p === f.plazo ? 'selected' : ''}>${p} meses</option>`).join('')}</select></label>
+            <label class="campo">Tasa anual <input type="number" min="0" max="80" step="0.1" inputmode="decimal" value="${f.tasa}" data-accion="fin" data-campo="tasa"> %</label>
+            <label class="interruptor"><input type="checkbox" data-accion="fin" data-campo="iva" ${f.iva ? 'checked' : ''}> Sumar IVA de los intereses (16%)</label>
+          </div>
+          <p class="fin-nota">Cálculo aproximado de un crédito con pagos fijos sobre el precio de lista. El enganche y la tasa son supuestos que tú escribes: no son una oferta de la marca ni de una financiera, y el enganche mínimo lo fija cada plan. No incluye seguro, comisión por apertura, placas ni promociones. Pide la cotización formal al distribuidor.</p>
+        </details>
+      </section>`;
   };
 
   const limpiarSeleccion = (lista) => (Array.isArray(lista) ? lista : [])
@@ -381,6 +399,7 @@
   // Fuente de un dato cuando no viene de la ficha técnica ni de la página del modelo.
   const ETIQUETAS = Object.fromEntries(SECCIONES.flatMap(([, campos]) => campos.map(([clave, etq]) => [clave, etq])));
   ETIQUETAS.garantia = 'Garantía';
+  ETIQUETAS.equipo = 'Equipamiento comparable';
   const TIPOS_FUENTE = { manual: 'Manual', catalogo: 'Catálogo', sitio: 'Sitio oficial', gobierno: 'Gobierno' };
   const fuenteValida = (f) => f && typeof f === 'object' && Object.hasOwn(TIPOS_FUENTE, f.tipo);
   const marcaFuente = (f) => (fuenteValida(f)
@@ -457,6 +476,7 @@
     const fin = precios.map((p) => mensualidad(p));
     const dinero = (v) => fMXN.format(v);
     const filasFin = fila('Enganche', fin.map((f) => f?.pagoInicial), dinero)
+      + (estado.fin.modo === 'monto' ? fila('Enganche como parte del precio', fin.map((f) => f?.parte), (v) => `${fNum.format(v)}%`) : '')
       + fila('Monto a financiar', fin.map((f) => f?.monto), dinero)
       + fila('Mensualidad estimada', fin.map((f) => f?.pago), (v) => `<strong>${dinero(v)}</strong> al mes`, comparar ? 'min' : null)
       + fila('Total a pagar', fin.map((f) => f?.total), dinero, comparar ? 'min' : null);
@@ -592,7 +612,7 @@
   let textosArgumentos = [];
   function tarjetaArgumentos(a, b, pos) {
     const r = argumentos(a, b);
-    const nom = (o) => `${o.m.marca} ${o.m.nombre} ${o.v.nombre}`;
+    const nom = (o) => `${conMarca(o.m)} ${o.v.nombre}`;
     const corto = (o) => o.m.nombre;
     const li = (i) => `<li><b>${esc(i.etq)}:</b> ${i.mejor} contra ${i.peor} <span class="arg-dif">${esc(i.cuanto)}</span>${i.nota ? `<small>${esc(i.nota)}</small>` : ''}</li>`;
     const liEquipo = (titulo, l) => (l.length ? `<li><b>${esc(titulo)}:</b> ${esc(l.join(', '))}</li>` : '');
@@ -772,7 +792,7 @@
     b.hidden = false;
     b.innerHTML = `<div class="bandeja-items">${estado.comparar.map((x, i) => {
       const m = POR_ID.get(x.id);
-      return `<span class="bandeja-item">${esc(m.marca)} ${esc(m.nombre)}<button data-accion="quitar-pos" data-pos="${i}" aria-label="Quitar ${esc(m.nombre)}">×</button></span>`;
+      return `<span class="bandeja-item">${esc(conMarca(m))}<button data-accion="quitar-pos" data-pos="${i}" aria-label="Quitar ${esc(m.nombre)}">×</button></span>`;
     }).join('')}</div>
       <a class="btn acento" href="#comparar">Comparar ${estado.comparar.length > 1 ? `los ${estado.comparar.length}` : ''}</a>
       <button class="enlace-btn" data-accion="vaciar">Vaciar</button>`;
@@ -793,7 +813,7 @@
       const id = r.arg;
       vista.innerHTML = vistaModelo(id);
       const m = POR_ID.get(id);
-      document.title = m ? `${m.marca} ${m.nombre} ${m.anio} · Comparativa de vehículos` : 'Comparativa de vehículos';
+      document.title = m ? `${conMarca(m)} ${m.anio} · Comparativa de vehículos` : 'Comparativa de vehículos';
     } else if (r.nombre === 'comparar') {
       // La selección y la pestaña solo se leen de la dirección al llegar por un enlace, no al repintar tras un cambio en pantalla.
       if (!conservarScroll) estado.modoComparar = r.modo;
@@ -910,7 +930,7 @@
 
   // Recuerda si el panel de financiamiento está abierto, para que no se cierre al recalcular.
   document.addEventListener('toggle', (e) => {
-    if (e.target.classList && e.target.classList.contains('fin')) estado.finAbierto = e.target.open;
+    if (e.target.classList && e.target.classList.contains('fin-mas')) estado.finAbierto = e.target.open;
   }, true);
 
   // Si una imagen oficial no carga, se muestra la silueta en su lugar.

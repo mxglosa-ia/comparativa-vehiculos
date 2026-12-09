@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const marca = process.argv[2];
-if (!marca) { console.error('Uso: node tools/huecos.mjs <marca>   (toyota, honda, byd, chevrolet, nissan, geely, chery)'); process.exit(1); }
+if (!marca) { console.error('Uso: node tools/huecos.mjs <marca>   (toyota, honda, byd, chevrolet, nissan, geely, chery, kia, mazda, volkswagen, mg)'); process.exit(1); }
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const d = JSON.parse(readFileSync(join(raiz, 'data', `${marca}.json`), 'utf8'));
 

@@ -256,16 +256,20 @@ table.comp th[title]:not([title=""]) { cursor: help; }
 
 /* Mensualidad estimada */
 .fin { margin: 0 0 14px; padding: 12px 16px; background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio); display: grid; gap: 8px; }
-.fin-tit { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; cursor: pointer; list-style: none; }
-.fin-tit::-webkit-details-marker { display: none; }
-.fin-cambiar { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--acento); text-decoration: underline; text-underline-offset: 3px; }
-.fin[open] .fin-cambiar { display: none; }
-.fin:not([open]) { gap: 0; }
-.fin-tit strong { font-size: 15px; }
+.fin-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.fin-cab strong { font-size: 15px; }
+.fin-eng { color: var(--tinta-2); }
+.fin-eng label { font-weight: 600; }
+.fin .fin-eng input[type="number"] { width: 112px; }
+.fin-eng select { padding: 7px 8px; border-radius: 9px; }
 .fin-resumen { font-size: 13px; color: var(--tenue); }
+.fin-mas { display: grid; gap: 8px; }
+.fin-cambiar { width: fit-content; font-size: 13px; font-weight: 600; color: var(--acento); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; list-style: none; }
+.fin-cambiar::-webkit-details-marker { display: none; }
+.fin-mas[open] .fin-cambiar { margin-bottom: 8px; }
 .fin-campos { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
 .fin-campos .campo { color: var(--tinta-2); }
-.fin-campos input[type="number"] { width: 76px; padding: 7px 8px; border-radius: 9px; border: 1px solid var(--linea-fuerte); background: var(--superficie-2); color: var(--tinta); font-variant-numeric: tabular-nums; }
+.fin input[type="number"] { width: 76px; padding: 7px 8px; border-radius: 9px; border: 1px solid var(--linea-fuerte); background: var(--superficie-2); color: var(--tinta); font-variant-numeric: tabular-nums; }
 .fin-nota { font-size: 12px; color: var(--tenue); max-width: 110ch; }
 
 /* Argumentario */
@@ -335,7 +339,7 @@ table.comp th[title]:not([title=""]) { cursor: help; }
 }
 
 @media print {
-  .barra, .bandeja, .herramientas, .filtros, .acciones, .ficha-acciones, .col-ctl, .interruptor, .aviso, .competencia, .pestanas, .fin-campos, .fin-cambiar, .arg-cab .btn { display: none !important; }
+  .barra, .bandeja, .herramientas, .filtros, .acciones, .ficha-acciones, .col-ctl, .interruptor, .aviso, .competencia, .pestanas, .fin-mas, .fin-eng select, .arg-cab .btn { display: none !important; }
   .arg { break-inside: avoid; }
   body { background: #fff; color: #000; font-size: 11px; }
   main { padding: 0; max-width: none; }
