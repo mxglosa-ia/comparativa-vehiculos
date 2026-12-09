@@ -2668,7 +2668,8 @@
               "cargador_inalambrico": true,
               "tablero_digital": true,
               "faros_led": true,
-              "rines_aluminio": true
+              "rines_aluminio": true,
+              "boton_encendido": false
             }
           },
           "fuentes": {
