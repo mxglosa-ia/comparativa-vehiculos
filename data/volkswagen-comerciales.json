@@ -96,10 +96,11 @@
               "tablero_digital": true,
               "faros_niebla": true,
               "rines_aluminio": true,
-              "faros_led": true
+              "faros_led": true,
+              "boton_encendido": true
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 452 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 956.91 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Rendimiento y CO2 de laboratorio según NOM-163. Motor 2.3 L (222 kW). En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Amarok»."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 452 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 956.91 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Rendimiento y CO2 de laboratorio según NOM-163. Motor 2.3 L (222 kW). En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Amarok». La ficha marca el enganche para remolque como no disponible de fábrica."
         },
         {
           "nombre": "Style 4x4 Diésel",
@@ -181,10 +182,11 @@
               "tablero_digital": true,
               "faros_niebla": true,
               "rines_aluminio": true,
-              "faros_led": true
+              "faros_led": true,
+              "boton_encendido": true
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 405 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 956.91 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor 2.0 L (125 kW). La ficha no publica rendimiento para esta versión."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 405 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 956.91 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor 2.0 L (125 kW). La ficha no publica rendimiento para esta versión. La ficha marca el enganche para remolque como no disponible de fábrica."
         },
         {
           "nombre": "Panamericana 4x4 V6 Diésel",
@@ -266,10 +268,11 @@
               "faros_niebla": true,
               "rines_aluminio": true,
               "vestiduras_piel": true,
-              "faros_led": true
+              "faros_led": true,
+              "boton_encendido": true
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 908.21 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor V6 3.0 L (184 kW)."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 908.21 kg. Peso bruto vehicular 3,350 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor V6 3.0 L (184 kW). La ficha marca el enganche para remolque como no disponible de fábrica."
         },
         {
           "nombre": "Aventura 4x4 V6 Diésel",
@@ -350,10 +353,11 @@
               "tablero_digital": true,
               "faros_niebla": true,
               "rines_aluminio": true,
-              "vestiduras_piel": true
+              "vestiduras_piel": true,
+              "boton_encendido": true
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 864.65 kg. Peso bruto vehicular 3,300 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor V6 3.0 L (184 kW). La ficha lista los faros Matrix LED IQ.LIGHT sin marcar serie/opcional en esta versión, por lo que no se registró faros_led."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 864.65 kg. Peso bruto vehicular 3,300 kg; capacidad de arrastre sin freno 750 kg; la marca no publica peso en vacío. Caja de carga 1,651 x 1,584 mm. Motor V6 3.0 L (184 kW). La ficha lista los faros Matrix LED IQ.LIGHT sin marcar serie/opcional en esta versión, por lo que no se registró faros_led. La ficha marca el enganche para remolque como no disponible de fábrica."
         }
       ]
     },
@@ -421,7 +425,7 @@
               "Faros Matrix LED IQ.LIGHT y antiniebla LED",
               "Climatizador Climatronic de 2 zonas",
               "Sonido Harman Kardon (8 bocinas, 640 W)",
-              "Tapizado \"Dark Label\" con microfibra ArtVelours y asientos delanteros eléctricos con calefacción",
+              "Tapizado \"Dark Label\" con microfibra ArtVelours, asiento del conductor eléctrico de 10 posiciones y asientos delanteros con calefacción",
               "Cubierta de caja flexible y Stylingbar en negro"
             ],
             "equipo": {
@@ -446,10 +450,11 @@
               "tablero_digital": true,
               "faros_niebla": true,
               "rines_aluminio": true,
-              "faros_led": true
+              "faros_led": true,
+              "boton_encendido": true
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Edición especial. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 846.92 kg; peso bruto vehicular 3,300 kg; la marca no publica peso en vacío. Motor 184 kW. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Amarok»."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Edición especial. Torque original 600 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Carga útil original 846.92 kg; peso bruto vehicular 3,300 kg; la marca no publica peso en vacío. Motor 184 kW. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Amarok». La ficha indica «sin enganche para remolque» de serie."
         }
       ]
     },
@@ -521,7 +526,8 @@
               "clima_automatico": false,
               "faros_led": false,
               "rines_aluminio": false,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
           "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Volumen de zona de carga 3.7 m³ (3,700 L). Peso bruto vehicular 2,220 kg; límite de carga sobre el techo 100 kg. Ancho con espejos 2,100 mm (la ficha no da el ancho sin espejos). Rendimiento de laboratorio, ciclo CVS75 + HFET. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Caddy»."
@@ -533,7 +539,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 102,
             "torque_lbpie": 206,
             "transmision": "Manual 6 vel.",
@@ -584,7 +590,8 @@
               "clima_automatico": false,
               "faros_led": false,
               "rines_aluminio": false,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
           "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Volumen de zona de carga 3.7 m³ (3,700 L). Peso bruto vehicular 2,220 kg; límite de carga sobre el techo 100 kg. Ancho con espejos 2,100 mm (la ficha no da el ancho sin espejos). Rendimiento de laboratorio, ciclo CVS75 + HFET. Cilindrada original 1,968 cm³."
@@ -665,7 +672,9 @@
               "llave_inteligente": false,
               "clima_automatico": false,
               "faros_led": true,
-              "rines_aluminio": true
+              "rines_aluminio": true,
+              "vestiduras_piel": false,
+              "salidas_aire_traseras": true
             }
           },
           "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. La ficha también publica motor diésel 2.0 L (102 hp) para Caddy Pasajeros, pero el listado de precios solo trae la versión Gasolina, por eso no se capturó el diésel. Peso bruto vehicular 2,300 kg; ancho con espejos 2,100 mm (sin dato sin espejos); 7 pasajeros; rendimiento de laboratorio, ciclo CVS75 + HFET. La ficha da \"Keyless Start\" (arranque sin llave) con llaves plegables con mando a distancia. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Caddy»."
@@ -689,7 +698,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 140,
             "torque_lbpie": 250,
             "transmision": "Manual 6 vel.",
@@ -742,10 +751,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "clima_automatico": true,
-              "freno_mano_electrico": false
+              "freno_mano_electrico": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter»."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter». Cilindrada original 1,968 cm³."
         },
         {
           "nombre": "3.5T MWB CARGO VAN + KA2 + 5V4",
@@ -754,7 +764,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 140,
             "torque_lbpie": 250,
             "transmision": "Manual 6 vel.",
@@ -807,10 +817,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "clima_automatico": true,
-              "freno_mano_electrico": false
+              "freno_mano_electrico": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Cilindrada original 1,968 cm³."
         },
         {
           "nombre": "3.5T MWB CARGO VAN + KA2 + 5V4 + 3R2 (TECHO ALTO)",
@@ -819,7 +830,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 140,
             "torque_lbpie": 250,
             "transmision": "Manual 6 vel.",
@@ -872,10 +883,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "clima_automatico": true,
-              "freno_mano_electrico": false
+              "freno_mano_electrico": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 11.3 m³."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 11.3 m³. Cilindrada original 1,968 cm³."
         },
         {
           "nombre": "3.5T LWB CARGO VAN + KA2 + 5V4",
@@ -884,7 +896,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 140,
             "torque_lbpie": 250,
             "transmision": "Manual 6 vel.",
@@ -937,10 +949,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "clima_automatico": true,
-              "freno_mano_electrico": false
+              "freno_mano_electrico": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Cilindrada original 1,968 cm³."
         },
         {
           "nombre": "3.5T LWB CARGO VAN + KA2 + 5V4 +9WJ +Z65 (CON MULTIMEDIA)",
@@ -949,7 +962,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 140,
             "torque_lbpie": 250,
             "transmision": "Manual 6 vel.",
@@ -1002,10 +1015,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "clima_automatico": true,
-              "freno_mano_electrico": false
+              "freno_mano_electrico": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Incluye paquete multimedia Z65; la ficha solo menciona \"preparación para radio\", sin detallar la pantalla."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. 3.5 t: peso bruto vehicular 3,500 kg; potencia 140 hp a 3,500-3,600 rpm; rendimiento de laboratorio CVS75 + HFET; alto interior 1,726 mm (MWB) / 1,961 mm (LWB). Ancho 2,040 mm sin espejos (2,427 mm con espejos). Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Incluye paquete multimedia Z65; la ficha solo menciona \"preparación para radio\", sin detallar la pantalla. Cilindrada original 1,968 cm³."
         },
         {
           "nombre": "4.7T LWB EXT CARGO VAN TECHO ALTO + KA2 + IS2 + 9HC",
@@ -1014,7 +1028,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1066,12 +1080,12 @@
               "asistente_pendiente": true,
               "faros_led": false,
               "rines_aluminio": false,
-              "clima_automatico": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,700 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 16.4 m³. Potencia 163 hp a 3,600 rpm."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,700 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 16.4 m³. Potencia 163 hp a 3,600 rpm. Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual."
         },
         {
           "nombre": "4.7T LWB EXT CARGO VAN TECHO SUPER ALTO (ZD3) + KA2 + IS2 + 9HC",
@@ -1080,7 +1094,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1132,12 +1146,12 @@
               "asistente_pendiente": true,
               "faros_led": false,
               "rines_aluminio": false,
-              "clima_automatico": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,700 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo superalto: 18.4 m³. Potencia 163 hp a 3,600 rpm."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,700 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo superalto: 18.4 m³. Potencia 163 hp a 3,600 rpm. Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual."
         },
         {
           "nombre": "4.8T LWB CARGO VAN TECHO ALTO +KA2 + IS2 + 9HC",
@@ -1146,7 +1160,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1198,12 +1212,12 @@
               "asistente_pendiente": true,
               "faros_led": false,
               "rines_aluminio": false,
-              "clima_automatico": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,800 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 14.4 m³. Potencia 163 hp a 3,600 rpm."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Peso bruto vehicular 4,800 kg; alto interior 1,961 mm (techo alto) a 2,189/2,196 mm (techo superalto); la ficha no publica rendimiento. Ancho 2,040 mm sin espejos (2,427 mm con espejos). Tracción trasera con llanta trasera Super Single. Volúmenes de carga de la ficha (m³): MWB 3.5 t 9.9 techo normal / 11.3 techo alto; LWB 3.5 t 14.4 techo alto / 16.1 techo superalto; LWB 4.8 t 14.4 / 16.1; LWB Ext 4.7 t 16.4 / 18.4. cajuela_l se llena solo cuando el nombre de la versión indica el techo. Techo alto: 14.4 m³. Potencia 163 hp a 3,600 rpm. Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual."
         }
       ]
     },
@@ -1224,7 +1238,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1269,7 +1283,8 @@
               "Elevadores eléctricos de cristales",
               "Preparación para radio",
               "Asientos individuales en tela Austin",
-              "Enchufes de 12 V en cabina"
+              "Enchufes de 12 V en cabina",
+              "Climatizador con regulación electrónica en cabina y segundo evaporador"
             ],
             "equipo": {
               "control_estabilidad": true,
@@ -1277,10 +1292,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Versión LWB Ext 4.7 t, techo alto. Peso bruto vehicular 4,700 kg; potencia 163 hp a 3,600 rpm; ficha: 2 plazas de fábrica (opcional 3); los asientos del área de carga los instala un carrocero local. Volumen de zona de carga 16.4 m³ (16,400 L) con techo alto; no se registró en cajuela_l por no ser una cabina de pasajeros. Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter». Número de pasajeros sin dato: la ficha solo indica 2 plazas de fábrica (los asientos traseros los instala un carrocero)."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Versión LWB Ext 4.7 t, techo alto. Peso bruto vehicular 4,700 kg; potencia 163 hp a 3,600 rpm; ficha: 2 plazas de fábrica (opcional 3); los asientos del área de carga los instala un carrocero local. Volumen de zona de carga 16.4 m³ (16,400 L) con techo alto; no se registró en cajuela_l por no ser una cabina de pasajeros. Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter». Número de pasajeros sin dato: la ficha solo indica 2 plazas de fábrica (los asientos traseros los instala un carrocero). Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual."
         },
         {
           "nombre": "4.7T LWB EXT PASAJEROS TECHO ALTO + KA2 + IS2 + 9HC +92J + 9WJ + (Z65 CON MULTIMEDIA)",
@@ -1289,7 +1305,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1334,7 +1350,8 @@
               "Elevadores eléctricos de cristales",
               "Preparación para radio",
               "Asientos individuales en tela Austin",
-              "Enchufes de 12 V en cabina"
+              "Enchufes de 12 V en cabina",
+              "Climatizador con regulación electrónica en cabina y segundo evaporador"
             ],
             "equipo": {
               "control_estabilidad": true,
@@ -1342,10 +1359,11 @@
               "faros_led": false,
               "rines_aluminio": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Versión LWB Ext 4.7 t, techo alto. Peso bruto vehicular 4,700 kg; potencia 163 hp a 3,600 rpm; ficha: 2 plazas de fábrica (opcional 3); los asientos del área de carga los instala un carrocero local. Volumen de zona de carga 16.4 m³ (16,400 L) con techo alto; no se registró en cajuela_l por no ser una cabina de pasajeros. Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento. Incluye paquete multimedia Z65; la ficha solo menciona \"preparación para radio\". Número de pasajeros sin dato: la ficha solo indica 2 plazas de fábrica (los asientos traseros los instala un carrocero)."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Versión LWB Ext 4.7 t, techo alto. Peso bruto vehicular 4,700 kg; potencia 163 hp a 3,600 rpm; ficha: 2 plazas de fábrica (opcional 3); los asientos del área de carga los instala un carrocero local. Volumen de zona de carga 16.4 m³ (16,400 L) con techo alto; no se registró en cajuela_l por no ser una cabina de pasajeros. Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento. Incluye paquete multimedia Z65; la ficha solo menciona \"preparación para radio\". Número de pasajeros sin dato: la ficha solo indica 2 plazas de fábrica (los asientos traseros los instala un carrocero). Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual."
         }
       ]
     },
@@ -1366,7 +1384,7 @@
           "specs": {
             "tipo_motorizacion": "Diésel",
             "motor": "4 cilindros TDI, 2.0 L",
-            "cilindrada_l": 1.97,
+            "cilindrada_l": 2,
             "potencia_hp": 163,
             "torque_lbpie": 302,
             "transmision": "Manual 6 vel.",
@@ -1397,7 +1415,6 @@
             "bolsas_aire": 1,
             "seguridad": [
               "ABS, control de estabilidad (ESP) y bloqueo electrónico del diferencial (EDL)",
-              "Asistencia de viento lateral",
               "Asistente de arranque en pendientes",
               "Bolsa de aire para el conductor",
               "Bloqueo electrónico de marcha con alarma de pánico",
@@ -1405,7 +1422,6 @@
             ],
             "equipamiento": [
               "Cuadro de instrumentos digital",
-              "Puerta lateral corrediza",
               "Rines de acero 16\"",
               "Faros delanteros dobles de halógeno",
               "Elevadores eléctricos de cristales",
@@ -1418,12 +1434,12 @@
               "asistente_pendiente": true,
               "faros_led": false,
               "rines_aluminio": false,
-              "clima_automatico": false,
               "freno_mano_electrico": true,
-              "llave_inteligente": false
+              "llave_inteligente": false,
+              "vestiduras_piel": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Chasis cabina 5.0 t LWB, tracción trasera con doble rodado; peso bruto vehicular 5,000 kg; potencia 163 hp a 3,600 rpm; alto 2,327 mm (exterior). Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento para esta versión. El carrozado no está incluido. El encabezado de la página muestra \"desde $925,000\" (versión 3.5 t, año modelo 2025). En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter»."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Chasis cabina 5.0 t LWB, tracción trasera con doble rodado; peso bruto vehicular 5,000 kg; potencia 163 hp a 3,600 rpm; alto 2,327 mm (exterior). Ancho 2,040 mm sin espejos (2,427 mm con espejos). La ficha no publica rendimiento para esta versión. El carrozado no está incluido. El encabezado de la página muestra \"desde $925,000\" (versión 3.5 t, año modelo 2025). En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Crafter». Cilindrada original 1,968 cm³. La ficha indica «climatizador con regulación electrónica en la cabina» y marca el Climatronic como no disponible; no se registró ni como aire acondicionado automático ni como manual. La ficha marca la asistencia de viento lateral como no disponible en chasis cabina."
         }
       ]
     },
@@ -1448,7 +1464,7 @@
             "potencia_hp": 110,
             "torque_lbpie": 229,
             "transmision": "Manual 6 vel.",
-            "traccion": "Delantera",
+            "traccion": null,
             "rendimiento_ciudad_kml": 13.2,
             "rendimiento_carretera_kml": 17.5,
             "rendimiento_combinado_kml": 14.8,
@@ -1509,7 +1525,7 @@
               "rines_aluminio": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 310 Nm (81 kW). Ancho 1,910 mm sin espejos (2,208 mm con espejos). Peso bruto vehicular 3,060-3,230 kg. La ficha no publica volumen de carga. Techo alto opcional. El encabezado de la página muestra \"desde $731,900\" (año modelo 2025); el listado MY 2026 trae $765,000. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Transporter»."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Torque original 310 Nm (81 kW). Ancho 1,910 mm sin espejos (2,208 mm con espejos). Peso bruto vehicular 3,060-3,230 kg. La ficha no publica volumen de carga. Techo alto opcional. El encabezado de la página muestra \"desde $731,900\" (año modelo 2025); el listado MY 2026 trae $765,000. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Transporter». Tracción sin dato: ni la ficha ni la página ni el folleto de Cargo Van la publican (la ficha solo dice «sin bloqueo del diferencial del eje delantero»)."
         }
       ]
     },
@@ -1648,7 +1664,7 @@
               "Cuadro de instrumentos digital de 13.2\"",
               "Faros y luces traseras LED",
               "Climatizador de cabina manual",
-              "Puertas corredizas en ambos lados y puerta trasera de dos hojas",
+              "Puertas corredizas en ambos lados",
               "Tapizado en tela y asientos del conductor y acompañante de 4 posiciones",
               "Rines de acero 16\"",
               "2 USB en cabina y 2 USB en habitáculo"
@@ -1669,7 +1685,7 @@
               "rines_aluminio": false
             }
           },
-          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Motor 110 kW, torque original 360 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Masa máxima autorizada 3,125-3,300 kg. La ficha no publica carga útil."
+          "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Motor 110 kW, torque original 360 Nm. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Masa máxima autorizada 3,125-3,300 kg. La ficha no publica carga útil. La ficha da de serie la puerta trasera de dos hojas, pero el listado de precios distingue esta versión de la que dice «con puerta trasera doble»; no se afirma el tipo de puerta trasera."
         },
         {
           "nombre": "2.0T TDI 9 PASAJEROS 150 H.P. TRANSMISIÓN AUT 8 VEL CON PTA TRAS DOBLE",
@@ -1903,7 +1919,9 @@
               "android_auto": true,
               "tablero_digital": true,
               "faros_led": true,
-              "rines_aluminio": true
+              "rines_aluminio": true,
+              "boton_encendido": true,
+              "salidas_aire_traseras": true
             }
           },
           "notas": "Precio de lista publicado en el listado de precios del sitio (MY 2026), vigente del 1 al 31 de diciembre de 2026, con IVA. Motor 125 kW, torque original 390 Nm. Nivel de equipamiento interior Style. Ancho 1,910 mm sin espejos (2,208 mm con espejos). Masa máxima autorizada 3,125-3,300 kg. La ficha no publica carga útil ni número de bolsas de aire. En el sitio de Volkswagen Vehículos Comerciales aparece en la familia «Caravelle»."
