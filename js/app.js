@@ -376,12 +376,27 @@
     ? `${dec ? v.toLocaleString('es-MX', { minimumFractionDigits: dec, maximumFractionDigits: dec }) : fNum.format(v)} ${u}`
     : esc(v));
   const lista = (v) => (Array.isArray(v) && v.length ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : esc(v));
+  // Junto a cada potencia en kW se pone su equivalencia en hp, calculada aquí (no la publica la marca).
+  const KW_A_HP = 1.341;
+  const motorTexto = (v) => esc(v).replace(/(\d+(?:[.,]\d+)?)\s*kW(?!h)/g, (t, num) =>
+    `${t} <span class="equiv" title="Equivalencia calculada: 1 kW = ${KW_A_HP} hp">≈ ${Math.round(Number(num.replace(',', '.')) * KW_A_HP)} hp</span>`);
+
+  // Explicaciones cortas junto al nombre de algunos renglones.
+  const AYUDAS = {
+    Motor: 'Los hp que aparecen con «≈» junto a los kW son una conversión calculada (1 kW = 1.341 hp), no una cifra de la marca.',
+    'Rendimiento en ciudad': 'Cifra que publica cada marca. Las marcas pueden medirla con pruebas distintas; para comparar entre marcas usa la cifra de la CONUEE, más abajo.',
+    'Rendimiento en carretera': 'Cifra que publica cada marca. Las marcas pueden medirla con pruebas distintas; para comparar entre marcas usa la cifra de la CONUEE, más abajo.',
+    'Rendimiento combinado': 'Cifra que publica cada marca. Las marcas pueden medirla con pruebas distintas; para comparar entre marcas usa la cifra de la CONUEE, más abajo.',
+    Combinado: 'Cifra del catálogo oficial de la CONUEE: se obtiene con la misma prueba de laboratorio para todas las marcas, por eso es la más comparable en México.',
+  };
+  const ayuda = (etq) => (AYUDAS[etq]
+    ? ` <span class="ayuda" tabindex="0" role="note" aria-label="${esc(AYUDAS[etq])}" data-ayuda="${esc(AYUDAS[etq])}">?</span>` : '');
 
   // [clave, etiqueta, formato, criterio de "mejor"]
   const SECCIONES = [
     ['Motor y desempeño', [
       ['tipo_motorizacion', 'Motorización', texto],
-      ['motor', 'Motor', texto],
+      ['motor', 'Motor', motorTexto],
       ['cilindrada_l', 'Cilindrada', conUnidad('L', 1)],
       ['potencia_hp', 'Potencia', conUnidad('hp'), 'max'],
       ['torque_lbpie', 'Torque', (v) => (esNum(v) ? `${fNum.format(v)} lb-pie (${Math.round(v * 1.3558)} Nm)` : esc(v)), 'max'],
@@ -469,7 +484,7 @@
       let mejor = null;
       const nums = valores.filter(esNum);
       if (criterio && n > 1 && nums.length > 1 && new Set(nums).size > 1) mejor = criterio === 'max' ? Math.max(...nums) : Math.min(...nums);
-      return `<tr${clase ? ` class="${clase}"` : ''}><th scope="row">${esc(etq)}</th>${valores.map((v, i) => (vacio(v)
+      return `<tr${clase ? ` class="${clase}"` : ''}><th scope="row">${esc(etq)}${ayuda(etq)}</th>${valores.map((v, i) => (vacio(v)
         ? '<td><span class="nd">—</span></td>'
         : `<td${mejor != null && v === mejor ? ' class="mejor"' : ''}>${fmt(v, i)}${clave ? marcaFuente(vs[i].fuentes?.[clave]) : ''}</td>`)).join('')}</tr>`;
     };
@@ -587,7 +602,8 @@
         <div class="col-img">${imagen(m)}</div>
         <span class="col-marca">${esc(m.marca)} · ${esc(m.anio)}</span>
         <a class="col-modelo" href="#modelo-${esc(m.id)}">${esc(m.nombre)}</a>
-        <div class="col-ctl">${selector}<button class="btn sec mini" data-accion="quitar-pos" data-pos="${pos}" aria-label="Quitar ${esc(m.nombre)} de la comparación">Quitar</button></div>
+        <button class="quitar-x" data-accion="quitar-pos" data-pos="${pos}" aria-label="Quitar ${esc(m.nombre)} de la comparación" title="Quitar de la comparación">×</button>
+        <div class="col-ctl">${selector}</div>
       </th>`;
     }).join('');
 
@@ -714,11 +730,11 @@
     const lado = (it) => ({ m: it.m, v: it.m.versiones[it.vi] || it.m.versiones[0] });
     const tira = `<div class="tira">${items.map((it, pos) => `
       <div class="tira-item ${pos === 0 ? 'mio' : ''}">
+        <button class="quitar-x" data-accion="quitar-pos" data-pos="${pos}" aria-label="Quitar ${esc(it.m.nombre)}" title="Quitar">×</button>
         <span class="col-marca">${pos === 0 ? 'Tu vehículo' : `Rival ${pos}`} · ${esc(it.m.marca)} ${esc(it.m.anio)}</span>
         <a class="col-modelo" href="#modelo-${esc(it.m.id)}">${esc(it.m.nombre)}</a>
         <div class="col-ctl">${selectorVersion(it, pos)}
-          ${pos > 0 ? `<button class="btn sec mini" data-accion="hacer-mio" data-pos="${pos}">Poner como mío</button>` : ''}
-          <button class="btn sec mini" data-accion="quitar-pos" data-pos="${pos}" aria-label="Quitar ${esc(it.m.nombre)}">Quitar</button></div>
+          ${pos > 0 ? `<button class="btn sec mini" data-accion="hacer-mio" data-pos="${pos}">Poner como mío</button>` : ''}</div>
       </div>`).join('')}</div>`;
     if (items.length < 2) {
       return `${tira}<div class="vacio"><h2>Agrega al menos un rival</h2><p>El primero de la lista es tu vehículo; agrega con el selector de arriba los modelos contra los que quieres argumentar.</p></div>`;
