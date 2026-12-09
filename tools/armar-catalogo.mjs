@@ -134,9 +134,22 @@ try {
   if (e.code !== 'ENOENT') errores.push(`Llamados a revisión: ${e.message}`);
 }
 
+// Fecha de la última revisión y de la próxima actualización, que la página muestra al público.
+let actualizacion = null;
+try {
+  const a = JSON.parse(readFileSync(join(carpeta, '_actualizacion.json'), 'utf8'));
+  const iso = /^\d{4}-\d{2}-\d{2}$/;
+  if (!iso.test(a.ultima ?? '') || !iso.test(a.proxima ?? '')) errores.push('_actualizacion.json: «ultima» y «proxima» deben ser fechas AAAA-MM-DD');
+  else if (a.proxima <= a.ultima) errores.push('_actualizacion.json: «proxima» debe ser posterior a «ultima»');
+  else actualizacion = { ultima: a.ultima, proxima: a.proxima };
+} catch (e) {
+  if (e.code !== 'ENOENT') errores.push(`Actualización: ${e.message}`);
+}
+
 const seguro = (x) => JSON.stringify(x).split('<').join(String.fromCharCode(92) + 'u003c');
 const extras = `window.FUENTE_GOBIERNO = ${seguro(fuenteGobierno)};
 window.FUENTE_LLAMADOS = ${seguro(fuenteLlamados)};
+window.ACTUALIZACION = ${seguro(actualizacion)};
 window.EQUIPO = ${seguro(equipo)};`;
 
 const salida = `// Generado por tools/armar-catalogo.mjs. No editar a mano: edita data/<marca>.json y vuelve a generar.\nwindow.CATALOGO = ${JSON.stringify(catalogo)};\n${extras}\n`;

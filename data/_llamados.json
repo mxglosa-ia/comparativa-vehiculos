@@ -1,19 +1,39 @@
 {
   "fuente": {
-    "nombre": "Red de Alerta Rápida de Profeco",
-    "url": "https://alertas.gob.mx/archivo",
+    "nombre": "Alertas Rápidas de Profeco",
+    "url": "https://www.gob.mx/profeco/documentos/alerta-rapida-profeco-2026",
     "capturado": "2026-12-09",
-    "alcance": "Alertas automotrices de 2026 publicadas en alertas.gob.mx con su página de detalle. El archivo histórico de 2025 del mismo sitio muestra columnas que no coinciden entre sí (marca, modelo y descripción de alertas distintas en el mismo renglón), por eso no se usó."
+    "alcance": "Alertas de 2026 publicadas por Profeco en gob.mx (documentos «Alerta Rápida Profeco 2026») y en alertas.gob.mx, ligadas solo cuando el documento nombra el modelo y su rango de años incluye el año modelo del catálogo. No se encontró una lista equivalente de 2025 en gob.mx, y el archivo histórico de 2025 de alertas.gob.mx muestra columnas de alertas distintas en un mismo renglón, por eso no se usó."
   },
   "buscadores": {
-    "Toyota": { "url": "https://www.toyota.mx/propietarios-toyota/servicios/consulta-de-acciones-de-servicio/" },
-    "Honda": { "url": "https://www.honda.mx/recall" },
-    "Chevrolet": { "url": "https://www.chevrolet.com.mx/ownercenter/recalls" },
-    "Nissan": { "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/llamados-a-revision.html" },
-    "Geely": { "url": "https://www.geelymexico.com/campanas-de-servicio" },
-    "Kia": { "url": "https://www.kia.com/mx/owners/warranty-recalls/recalls.html" },
-    "Mazda": { "url": "https://www.mazda.mx/servicio-mazda/agenda-tu-cita/llamado-a-revision" },
-    "Volkswagen": { "url": "https://www.appsvolkswagen.com.mx/recall/llamado-revision.html", "detalle": "Sitio de Volkswagen de México que citan las alertas de Profeco" }
+    "Toyota": {
+      "url": "https://www.toyota.mx/propietarios-toyota/servicios/consulta-de-acciones-de-servicio/"
+    },
+    "Honda": {
+      "url": "https://www.honda.mx/recall"
+    },
+    "Chevrolet": {
+      "url": "https://www.chevrolet.com.mx/ownercenter/recalls"
+    },
+    "Nissan": {
+      "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/llamados-a-revision.html"
+    },
+    "Geely": {
+      "url": "https://www.geelymexico.com/campanas-de-servicio"
+    },
+    "Kia": {
+      "url": "https://www.kia.com/mx/owners/warranty-recalls/recalls.html"
+    },
+    "Mazda": {
+      "url": "https://www.mazda.mx/servicio-mazda/agenda-tu-cita/llamado-a-revision"
+    },
+    "Volkswagen": {
+      "url": "https://www.appsvolkswagen.com.mx/recall/llamado-revision.html",
+      "detalle": "Sitio de Volkswagen de México que citan las alertas de Profeco"
+    },
+    "MG": {
+      "url": "https://www.mgmotor.com.mx/campanas-de-servicio"
+    }
   },
   "alertas": [
     {
@@ -25,7 +45,46 @@
       "falla": "El anclaje de la hebilla del cinturón del pasajero trasero central podría no enganchar bien por una condición de fabricación.",
       "remedio": "La agencia revisa el anclaje y, si hace falta, cambia la hebilla.",
       "url": "https://alertas.gob.mx/alerta/15",
-      "modelos": ["kia-k3-hatchback-2027", "kia-k4-hatchback-2027"]
+      "modelos": [
+        "kia-k3-hatchback-2027",
+        "kia-k4-hatchback-2027"
+      ]
+    },
+    {
+      "numero": "9/2026",
+      "empresa": "SAIC International México (MG)",
+      "fecha": null,
+      "afecta": "MG3 2024, 2025 y 2026",
+      "falla": "En una prueba de choque de Euro NCAP el asiento del conductor (ajuste manual de 6 vías) se recorrió 11.5 mm hacia adelante. La empresa dice que no es un riesgo inmediato en manejo normal.",
+      "remedio": "La agencia instala un kit en el asiento del conductor, sin costo.",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1078088/Alerta_009-2026_SAIC_INTERNATIONAL_ME_XICO__S._DE_R.L._DE_C.V._MG3_2025.pdf",
+      "modelos": [
+        "mg-mg3-2026"
+      ]
+    },
+    {
+      "numero": "65/2026",
+      "empresa": "Nissan Mexicana",
+      "fecha": null,
+      "afecta": "X-Trail e-POWER 2023 a 2027",
+      "falla": "El controlador de la batería puede detectar por error una falla y activar el modo de seguridad, con pérdida repentina de potencia y, en casos extremos, que el vehículo se detenga.",
+      "remedio": "La agencia reprograma el software del controlador de la batería, sin costo.",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1103448/Alerta_065-2026_Vehi_culos_X-Trail_e-POWER__2023-2027_.pdf",
+      "modelos": [
+        "nissan-x-trail-e-power-2027"
+      ]
+    },
+    {
+      "numero": "66/2026",
+      "empresa": "Geely Auto México",
+      "fecha": null,
+      "afecta": "Emgrand (SS11) 2024, 2025 y 2026",
+      "falla": "Ventilación insuficiente del tapón del tanque de gasolina; con el uso prolongado el tanque podría deformarse y, en casos extremos, haber fuga de combustible.",
+      "remedio": "La agencia cambia tapón, tubo de ventilación y canister; si hay deformación o fuga, también tanque y bomba. Sin costo.",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1099008/Alerta_066-2026_Vehi_culos_Emgrand_SS11-AI__2024-2026_.pdf",
+      "modelos": [
+        "geely-emgrand-2026"
+      ]
     }
   ]
 }

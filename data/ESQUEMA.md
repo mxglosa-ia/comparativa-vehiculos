@@ -142,6 +142,11 @@ Segunda excepción de gobierno, autorizada el 2026-12-09. `data/_llamados.json` 
 - `falla` y `remedio` se redactan con palabras propias y cortas; el texto completo queda en el enlace.
 - Las quejas de Profeco (Datos Abiertos, Buró Comercial) no se integran: no traen marca ni modelo del auto y casi todas son contra agencias o financieras.
 - El archivo histórico de 2025 de alertas.gob.mx muestra marca, modelo y descripción de alertas distintas en un mismo renglón; no se usa sin confirmar cada alerta en otra página de Profeco.
+- La lista más completa es la de gob.mx, «Alerta Rápida Profeco 2026» (https://www.gob.mx/profeco/documentos/alerta-rapida-profeco-2026), con un PDF por alerta. `fecha` puede ir en `null` cuando el PDF no trae la fecha legible.
+
+## Próxima actualización
+
+`data/_actualizacion.json` guarda `ultima` (fecha de la revisión publicada) y `proxima` (fecha prometida para la siguiente), en formato AAAA-MM-DD. La página las muestra bajo el título del catálogo y al pie; si la fecha `proxima` ya pasó, el aviso dice que la actualización está pendiente. Al publicar cada actualización se cambian las dos fechas.
 
 ## Equipamiento comparable
 

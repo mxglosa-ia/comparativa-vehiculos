@@ -97,7 +97,17 @@
     }
   }
 
-  const ESPECIAL = ' <span class="marca-esp" title="La marca no publica precio de lista para esta versión; este es el único precio que muestra su página.">precio especial</span>';
+  // Aviso de cuándo se revisaron los datos y cuándo toca la próxima actualización (data/_actualizacion.json).
+  function avisoActualizacion() {
+    const a = window.ACTUALIZACION;
+    if (!a || !a.ultima || !a.proxima) return '';
+    const hoy = new Date().toLocaleDateString('en-CA');
+    return hoy > a.proxima
+      ? `Datos revisados el ${fecha(a.ultima)}. La actualización prevista para el ${fecha(a.proxima)} está pendiente: precios y versiones pueden haber cambiado.`
+      : `Datos revisados el ${fecha(a.ultima)} · Próxima actualización: ${fecha(a.proxima)}.`;
+  }
+
+  const ESPECIAL =' <span class="marca-esp" title="La marca no publica precio de lista para esta versión; este es el único precio que muestra su página.">precio especial</span>';
   const desdeEspecial = (m) => (m.versiones.some((v) => v.precio_especial && v.precio === m.precioDesde) ? ESPECIAL : '');
 
   const versionBase = (m) => {
@@ -291,6 +301,7 @@
     const anios = [...new Set(MODELOS.map((m) => String(m.anio)))].sort();
     return `
       <h1 class="titulo">Autos nuevos 2026 y 2027 en México</h1>
+      ${avisoActualizacion() ? `<p class="nota-fuente actualizacion">${avisoActualizacion()}</p>` : ''}
       <p class="bajada">${plural(MODELOS.length, 'modelo', 'modelos')} de ${marcas.join(', ')}, con las versiones, precios de lista y fichas técnicas que publica cada marca en su página oficial. Elige hasta ${MAX_COMPARAR} para compararlos lado a lado, ver en qué gana cada uno contra sus rivales y estimar la mensualidad.</p>
       <section class="filtros" aria-label="Filtros">
         <div class="filtros-fila">
@@ -541,7 +552,7 @@
         if (!it.m.llamados.length) return `<td><span class="nd">Ninguna encontrada para este modelo y año (revisado el ${fecha(LL.capturado)})</span></td>`;
         return `<td><ul class="fuentes">${it.m.llamados.map((a) => {
           const u = urlOk(a.url);
-          return `<li><b>Alerta ${esc(a.numero)}</b> (${fecha(a.fecha)}): ${esc(a.falla)} ${esc(a.remedio || '')}<br><span class="nd">Abarca: ${esc(a.afecta)}.</span>${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ver alerta ↗</a>` : ''}</li>`;
+          return `<li><b>Alerta ${esc(a.numero)}</b>${a.fecha ? ` (${fecha(a.fecha)})` : ''}: ${esc(a.falla)} ${esc(a.remedio || '')}<br><span class="nd">Abarca: ${esc(a.afecta)}.</span>${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ver alerta ↗</a>` : ''}</li>`;
         }).join('')}</ul></td>`;
       }).join('')}</tr>`;
       const niv = `<tr><th scope="row">Revisa tu auto por número de serie (NIV)</th>${items.map((it) => {
@@ -995,6 +1006,12 @@
     const p = document.createElement('p');
     p.innerHTML = `Rendimiento según el gobierno: <a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.nombre)}</a>, consultado el ${fecha(g.capturado)}. Son valores de prueba de laboratorio, iguales en método para todas las marcas y no ajustados al uso real. Algunas marcas publican esta misma cifra y otras una ajustada, más baja; por eso el rendimiento de gobierno solo debe compararse contra el de gobierno de otro vehículo. No todos los modelos aparecen en el catálogo oficial y solo se muestra cuando el registro corresponde al mismo año modelo y a la misma versión.`;
     pie.after(p);
+  }
+
+  if (pie && avisoActualizacion()) {
+    const p = document.createElement('p');
+    p.innerHTML = `<b>${avisoActualizacion()}</b>`;
+    pie.before(p);
   }
 
   const ll = window.FUENTE_LLAMADOS;
