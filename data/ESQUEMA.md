@@ -123,6 +123,26 @@ El rendimiento del catálogo oficial de la CONUEE no se mezcla con el que public
 
 El generador solo aplica los cruces con `confianza: "alta"` y cuyo `anio` coincide con el año modelo. Un registro de 2026 no se usa para un modelo 2027.
 
+## Llamados a revisión (Profeco)
+
+Segunda excepción de gobierno, autorizada el 2026-12-09. `data/_llamados.json` guarda las alertas automotrices de la Red de Alerta Rápida de Profeco (alertas.gob.mx) y el enlace al buscador por NIV del sitio oficial de cada marca:
+
+```json
+{ "fuente": { "nombre": "Red de Alerta Rápida de Profeco", "url": "https://alertas.gob.mx/archivo", "capturado": "2026-12-09" },
+  "buscadores": { "Kia": { "url": "https://www.kia.com/mx/owners/warranty-recalls/recalls.html" } },
+  "alertas": [
+    { "numero": "023/2026", "empresa": "Kia México", "fecha": "2026-09-15", "publicada": "2026-10-15",
+      "afecta": "K3 Hatchback 2024 a 2027 y K4 Hatchback 2026 y 2027",
+      "falla": "…", "remedio": "…", "url": "https://alertas.gob.mx/alerta/15",
+      "modelos": ["kia-k3-hatchback-2027", "kia-k4-hatchback-2027"] }
+  ] }
+```
+
+- Una alerta solo se liga a un modelo cuando su página de detalle nombra ese modelo y su rango de años incluye el año modelo del catálogo. Las fechas de vigencia de la campaña no cuentan como año modelo.
+- `falla` y `remedio` se redactan con palabras propias y cortas; el texto completo queda en el enlace.
+- Las quejas de Profeco (Datos Abiertos, Buró Comercial) no se integran: no traen marca ni modelo del auto y casi todas son contra agencias o financieras.
+- El archivo histórico de 2025 de alertas.gob.mx muestra marca, modelo y descripción de alertas distintas en un mismo renglón; no se usa sin confirmar cada alerta en otra página de Profeco.
+
 ## Equipamiento comparable
 
 `specs.equipo` guarda, por versión, el equipamiento de la lista fija de `data/_equipo.json` (los mismos renglones para todas las marcas, cada uno con su criterio):

@@ -64,6 +64,8 @@
         marca: b.marca,
         sitio: b.sitio,
         capturado: b.capturado,
+        buscadorNiv: b.buscador_niv || null,
+        llamados: Array.isArray(m.llamados) ? m.llamados : [],
         tipo: TIPOS.includes(m.tipo) ? m.tipo : tipoComun(m.categoria),
         precioDesde: precios.length ? Math.min(...precios) : null,
         precioHasta: precios.length ? Math.max(...precios) : null,
@@ -513,6 +515,23 @@
       if (titulo === 'Consumo y autonomía') cuerpo += seccionGobierno();
     }
 
+    // Llamados a revisión de Profeco: son del modelo y año, no de la versión. Van aparte, con su fuente.
+    const LL = window.FUENTE_LLAMADOS;
+    if (LL) {
+      const alertas = `<tr><th scope="row">Alertas de Profeco</th>${items.map((it) => {
+        if (!it.m.llamados.length) return `<td><span class="nd">Ninguna encontrada para este modelo y año (revisado el ${fecha(LL.capturado)})</span></td>`;
+        return `<td><ul class="fuentes">${it.m.llamados.map((a) => {
+          const u = urlOk(a.url);
+          return `<li><b>Alerta ${esc(a.numero)}</b> (${fecha(a.fecha)}): ${esc(a.falla)} ${esc(a.remedio || '')}<br><span class="nd">Abarca: ${esc(a.afecta)}.</span>${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ver alerta ↗</a>` : ''}</li>`;
+        }).join('')}</ul></td>`;
+      }).join('')}</tr>`;
+      const niv = `<tr><th scope="row">Revisa tu auto por número de serie (NIV)</th>${items.map((it) => {
+        const u = urlOk(it.m.buscadorNiv?.url);
+        return u ? `<td><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Buscador de ${esc(it.m.marca)} ↗</a>${it.m.buscadorNiv.detalle ? `<br><span class="nd">${esc(it.m.buscadorNiv.detalle)}</span>` : ''}</td>` : '<td><span class="nd">—</span></td>';
+      }).join('')}</tr>`;
+      cuerpo += `<tr class="sec sec-gob"><th colspan="${n + 1}">Llamados a revisión · Profeco, Red de Alerta Rápida</th></tr>${alertas}${niv}`;
+    }
+
     let extra = fila('Notas', vs.map((v) => v.notas), texto);
     if (comparar) {
       extra += fila('Garantía', items.map((it) => it.m.garantia), texto, null, null, 'garantia');
@@ -957,6 +976,13 @@
     const p = document.createElement('p');
     p.innerHTML = `Rendimiento según el gobierno: <a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.nombre)}</a>, consultado el ${fecha(g.capturado)}. Son valores de prueba de laboratorio, iguales en método para todas las marcas y no ajustados al uso real. Algunas marcas publican esta misma cifra y otras una ajustada, más baja; por eso el rendimiento de gobierno solo debe compararse contra el de gobierno de otro vehículo. No todos los modelos aparecen en el catálogo oficial y solo se muestra cuando el registro corresponde al mismo año modelo y a la misma versión.`;
     pie.after(p);
+  }
+
+  const ll = window.FUENTE_LLAMADOS;
+  if (pie && ll && urlOk(ll.url)) {
+    const p = document.createElement('p');
+    p.innerHTML = `Llamados a revisión: <a href="${esc(ll.url)}" target="_blank" rel="noopener noreferrer">${esc(ll.nombre)}</a>, consultada el ${fecha(ll.capturado)}. Se muestran las alertas automotrices de 2026 que abarcan el mismo modelo y año. La reparación de un llamado a revisión se hace en la agencia autorizada; para saber si un auto en particular está incluido, consulta su número de serie (NIV) en el buscador de la marca. Los buscadores son de los sitios oficiales de cada marca.`;
+    (document.querySelector('#pie-fuentes ~ p:last-of-type') || pie).after(p);
   }
 
   render(false);

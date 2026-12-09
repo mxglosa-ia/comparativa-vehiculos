@@ -107,8 +107,36 @@ try {
 } catch (e) {
   if (e.code !== 'ENOENT') errores.push(`Rendimiento de gobierno: ${e.message}`);
 }
+// Llamados a revisión de Profeco (data/_llamados.json): cada alerta dice a qué modelos del catálogo aplica, y cada marca
+// puede tener el enlace a su buscador por NIV. Van en sección aparte, con la fuente declarada.
+let fuenteLlamados = null;
+try {
+  const ll = JSON.parse(readFileSync(join(carpeta, '_llamados.json'), 'utf8'));
+  const porId = new Map(catalogo.flatMap((b) => b.modelos.map((m) => [m.id, m])));
+  for (const [marca, bus] of Object.entries(ll.buscadores ?? {})) {
+    const b = catalogo.find((x) => x.marca === marca);
+    if (!b) { avisos.push(`_llamados.json: no existe la marca ${marca}`); continue; }
+    if (bus?.url) b.buscador_niv = { url: bus.url, detalle: bus.detalle ?? null };
+  }
+  let aplicadas = 0;
+  for (const a of ll.alertas ?? []) {
+    const datos = { numero: a.numero, fecha: a.fecha, afecta: a.afecta, falla: a.falla, remedio: a.remedio, url: a.url };
+    for (const id of a.modelos ?? []) {
+      const m = porId.get(id);
+      if (!m) { avisos.push(`_llamados.json: alerta ${a.numero} cita un modelo que no existe (${id})`); continue; }
+      (m.llamados ??= []).push(datos);
+      aplicadas++;
+    }
+  }
+  fuenteLlamados = { nombre: ll.fuente?.nombre, url: ll.fuente?.url, capturado: ll.fuente?.capturado };
+  console.log(`Llamados a revisión aplicados a ${aplicadas} modelos.`);
+} catch (e) {
+  if (e.code !== 'ENOENT') errores.push(`Llamados a revisión: ${e.message}`);
+}
+
 const seguro = (x) => JSON.stringify(x).split('<').join(String.fromCharCode(92) + 'u003c');
 const extras = `window.FUENTE_GOBIERNO = ${seguro(fuenteGobierno)};
+window.FUENTE_LLAMADOS = ${seguro(fuenteLlamados)};
 window.EQUIPO = ${seguro(equipo)};`;
 
 const salida = `// Generado por tools/armar-catalogo.mjs. No editar a mano: edita data/<marca>.json y vuelve a generar.\nwindow.CATALOGO = ${JSON.stringify(catalogo)};\n${extras}\n`;

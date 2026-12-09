@@ -1,0 +1,31 @@
+{
+  "fuente": {
+    "nombre": "Red de Alerta Rápida de Profeco",
+    "url": "https://alertas.gob.mx/archivo",
+    "capturado": "2026-12-09",
+    "alcance": "Alertas automotrices de 2026 publicadas en alertas.gob.mx con su página de detalle. El archivo histórico de 2025 del mismo sitio muestra columnas que no coinciden entre sí (marca, modelo y descripción de alertas distintas en el mismo renglón), por eso no se usó."
+  },
+  "buscadores": {
+    "Toyota": { "url": "https://www.toyota.mx/propietarios-toyota/servicios/consulta-de-acciones-de-servicio/" },
+    "Honda": { "url": "https://www.honda.mx/recall" },
+    "Chevrolet": { "url": "https://www.chevrolet.com.mx/ownercenter/recalls" },
+    "Nissan": { "url": "https://www.nissan.com.mx/duenos-nissan/respaldo-nissan/llamados-a-revision.html" },
+    "Geely": { "url": "https://www.geelymexico.com/campanas-de-servicio" },
+    "Kia": { "url": "https://www.kia.com/mx/owners/warranty-recalls/recalls.html" },
+    "Mazda": { "url": "https://www.mazda.mx/servicio-mazda/agenda-tu-cita/llamado-a-revision" },
+    "Volkswagen": { "url": "https://www.appsvolkswagen.com.mx/recall/llamado-revision.html", "detalle": "Sitio de Volkswagen de México que citan las alertas de Profeco" }
+  },
+  "alertas": [
+    {
+      "numero": "023/2026",
+      "empresa": "Kia México",
+      "fecha": "2026-09-15",
+      "publicada": "2026-10-15",
+      "afecta": "K3 Hatchback 2024 a 2027 y K4 Hatchback 2026 y 2027",
+      "falla": "El anclaje de la hebilla del cinturón del pasajero trasero central podría no enganchar bien por una condición de fabricación.",
+      "remedio": "La agencia revisa el anclaje y, si hace falta, cambia la hebilla.",
+      "url": "https://alertas.gob.mx/alerta/15",
+      "modelos": ["kia-k3-hatchback-2027", "kia-k4-hatchback-2027"]
+    }
+  ]
+}
